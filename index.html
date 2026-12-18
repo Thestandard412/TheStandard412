@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Standard412 Command Center</title>
+<meta name="theme-color" content="#0b0b0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Standard412">
+<meta name="robots" content="noindex,nofollow">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top" id="top"></header>
+<main id="app"><div id="view"></div></main>
+<button class="fab" data-a="quick" aria-label="Quick actions">+</button>
+<nav class="bot" id="bot"></nav>
+<noscript>This app needs JavaScript.</noscript>
+<script src="core.js"></script>
+<script src="ui.js"></script>
+<script>
+/* quick-action sheet */
+ACT.quick = function () {
+  modal(`<div class="tt">Quick actions</div><div class="grid2" style="margin-top:10px">
+  <button class="btn" data-a="nav" data-to="#/studio">✎ Create a post</button>
+  <button class="btn" data-a="nav" data-to="#/news">📰 Research a story</button>
+  <button class="btn" data-a="nav" data-to="#/leads">🤝 Find a partnership</button>
+  <button class="btn" data-a="nav" data-to="#/analytics">📈 Review analytics</button></div>
+  <button class="btn pri block" style="margin-top:10px" data-a="quickRun">🤖 Run all agents</button>`);
+};
+ACT.quickRun = function () { closeModal(); go('#/agents'); ACT.runAll(); };
+</script>
+</body>
+</html>
