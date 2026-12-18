@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-18T10:46:27.803512+00:00",
+ "updated": "2026-12-18T11:43:06.016308+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "0c162b9c0b3e",
+   "title": "Ravens vs. Steelers scouting report: Are turnovers the elixir? - Baltimore Sun",
+   "summary": "Ravens vs. Steelers scouting report: Are turnovers the elixir? &nbsp;&nbsp; Baltimore Sun",
+   "source": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc00zN0VHZE1LZGQzN2w5MWhfWDhMQTQ0c1YzNXQ4WlBnMDc5ZDZ0RVg4azIteHNYNnF0RExQbkVqN1lPck5MUHppSlFnS3ZfMVJTM3VKZS1XS0NtcmtONmhtSEItSWhYamlqTHBySVNVMWRud1FMREtaeVB6VG1iWUhrZ2luM243VUE?oc=5",
+   "time": "2026-12-18T11:30:41+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "832db6ad845e",
+   "title": "Scouting the Ravens: Game vs. Steelers doesn\u2019t feature John Harbaugh, Mike Tomlin for 1st time in 19 years - TribLIVE.com",
+   "summary": "Scouting the Ravens: Game vs. Steelers doesn\u2019t feature John Harbaugh, Mike Tomlin for 1st time in 19 years &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0wNlNRUmdTeWVWNTBqa3N3dFNOOFpTRmFxNC1uRVZNZ1RZTmtyVFFwTGQ5bFpQcHdzTzhPeGRvTG9DMU9EU3YxNW5vb3FxUTkzTTBxNHR3?oc=5",
+   "time": "2026-12-18T11:22:54+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "4cdac3b908c9",
+   "title": "Ravens vs Steelers Prediction & Odds | Week 15 - Compare.bet",
+   "summary": "Ravens vs Steelers Prediction & Odds | Week 15 &nbsp;&nbsp; Compare.bet",
+   "source": "Compare.bet",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTJnekZkQ3hZVEE2RWd6c09oT3phTkx3UWlqV1R6RjZrUGpVd3c1WFJlUzJMN3FDbzhJYlZmVk43X2UtdE5ESVdBVkFtWFAzN0xHa19qMnNfSkVvQWtwMDRlRm5pM0g4S3ctWmhFX013bW1wOUZnYzZyaUlFSnZweDl4elp6M3ZUTFRCNGdvQjA5ZS1lTllB?oc=5",
+   "time": "2026-12-18T11:11:30+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "49bdd71f81a9",
+   "title": "Ravens beat writer answers 5 biggest questions for Week 15 vs. Steelers - Baltimore Sun",
+   "summary": "Ravens beat writer answers 5 biggest questions for Week 15 vs. Steelers &nbsp;&nbsp; Baltimore Sun",
+   "source": "Baltimore Sun",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODluNUpvajY1NGtlQk12QW52Zkg0ckdMVHBRLThCaDRwcTV4WnZUY3FvalJTZUpWVEFmX0JGVnpFQVhtN0pBNXdSWDY0YV9vMU5SV1d5d0FzVlJ3SVhMYm5aODNaUi1haE5zYXpOWUtZNTFPSks3ZVU3U280V29jb1M1QUFiZGstbDhRZl8xR2xrNUpkOXY0a1h3?oc=5",
+   "time": "2026-12-18T11:03:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2ad598f320e3",
+   "title": "If playoff push falters, Steelers need to test young QBs - ESPN",
+   "summary": "If playoff push falters, Steelers need to test young QBs &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzFoUWQwdG9oOWNhSkluRGxFbmpTX0poMzVELUJWeElfa19reVIxUVdwcm5aOWtHS1dyclJNWFA0YkpxcWRrSExkYUFfamQ0b2lVNk55bjlsbU5iOExKUFk4bnZ1dVp6VjNMLWhXNjdKVGpES2Y5RzFIMXBURVBod0tXcFZkal9ySVd4SmxzVmZURmtXdjc5TlJpd1JpZmJGVmc?oc=5",
+   "time": "2026-12-18T11:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "07b80d27bf56",
    "title": "Expert predictions for Ravens vs. Steelers: Who wins in Week 15? - The Baltimore Banner",
@@ -12,6 +67,17 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGllNUxOSWVRblNrWEp0cEctTk5JM0FQX0pNMGdYbHgxSDgzM2NIZ1pxSUhnd3dKa1liNVk4RWtWWFVHN2ZDampNSld1N0lmN3NWbkJJbTBuWEc5UFNIdEdjMzVJMGgxRTdFeWx0VWFuLURHS1Jaa2h5VGdkTWM4ampnMTRPWEF3Zm03YjNaMkY1ZWxBblJtcmU3WGJYSjky?oc=5",
    "time": "2026-12-18T10:30:00+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a4d8e5e67d61",
+   "title": "Carolina Panthers @ Pittsburgh Steelers: Live game updates, stats, play-by-play - Yahoo",
+   "summary": "Carolina Panthers @ Pittsburgh Steelers: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHRNU2Z2SmcySkM0LVBGQUZhaG9oSDdsTWRkVUVuZUQtSExXcHY5UTRJbk03MGxkYk54WndoUkJnRHpZQWlKVkZlWWtJMGtNWjh4WVV4cTF5UnZ4NXBsWnNOeTNtYi1tNXlYVVY5N0cxdVRVNGRNQUg5VTJ0c0g4NmJqb2dEQkN6VFM3T2FFLVV3Sk85OURSbDkyOA?oc=5",
+   "time": "2026-12-18T10:29:29+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
