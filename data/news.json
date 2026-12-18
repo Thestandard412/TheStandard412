@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T08:55:36.827105+00:00",
+ "updated": "2026-12-18T09:50:45.501571+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
@@ -1289,6 +1289,17 @@
    "time": "2026-12-16T18:59:57+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "fe8686344fc7",
+   "title": "The Steelers are stuck in neutral - Behind the Steel Curtain",
+   "summary": "The Steelers are stuck in neutral &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTUxzVFBfY1liWlBDTHlRa3VPTlBDMGo0TmZpYWNPeGhaWUZUM2lkQThxMUxVZUZnOEhwOWtmQ1htNE83amp2QlRWRmVUcll5TkdDUlpCblNacmdoXzlKWC1nQmpfUGZWMlpwRUFXTkdFOTBKWjY2c1hoNUxGY0ZsQTZ2aWZ6cUZfb3RNcjR6Q3NWY1N1QlNOWUs3Smd3SGxFb29fVGd3?oc=5",
+   "time": "2026-12-16T16:29:44+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
    "importance": "low"
   },
   {
