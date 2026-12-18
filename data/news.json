@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-18T13:55:42.190525+00:00",
+ "updated": "2026-12-18T14:50:26.586103+00:00",
  "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
+  "Google News \u2014 Steelers: HTTP Error 503: Service Unavailable"
  ],
  "items": [
   {
@@ -387,6 +387,17 @@
    "time": "2026-12-18T01:54:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9a42d23730b3",
+   "title": "Steelers' Metcalf explains root of MNF sideline frustration: 'I hate losing'",
+   "summary": "Steelers wide receiver DK Metcalf on Thursday explained the root of his frustrations Monday night and downplayed the tense moment.",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50811905/steelers-dk-metcalf-explains-root-mnf-sideline-frustration",
+   "time": "2026-12-18T01:52:44-05:00",
+   "cat": "Players",
+   "verification": "Official",
    "importance": "low"
   },
   {
