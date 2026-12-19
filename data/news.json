@@ -1,9 +1,18 @@
 {
- "updated": "2026-12-19T07:50:01.937313+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-19T08:43:08.004281+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "a70c2e5afe79",
+   "title": "Ravens\u2019 Tyler Loop To Return From Injury At Steelers - dallassportsjournal.com",
+   "summary": "Ravens\u2019 Tyler Loop To Return From Injury At Steelers &nbsp;&nbsp; dallassportsjournal.com",
+   "source": "dallassportsjournal.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPSWFaTTJVdjlFR3ppTnAwQ08taWhxWGx2dkVBVDJGV2pYQUdrT3Q4RWV0SF9SRHNIU05zd1lfR09iM2UyUl9pNjh3bi0xU2toLV9SYjNveTlENzNvWTVhVktJSjBHbldhMDJ0aVdGTmtMRjgxaVI3OTdSb25rdzhWVmotU2N2S3loTlN5eWJGRQ?oc=5",
+   "time": "2026-12-19T07:55:19+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "9f8f80f5ded3",
    "title": "Steelers list 1 player as questionable for Week 15 vs. Ravens - Centre Daily Times",
@@ -2190,17 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSktTcVBQcjRodFUxR3h2OW9zdkdoNFNEWUl1WEJ2OFUzSFI0N2tmLU1kUEt0R3VfSkZqX09uVTFqQWs5N1dLUmxCRVN6TGtUM2k0VmlyaEk4ZVZqLTVGeVFXY3NWNER6ZmNHOF9QRmxkTlBRZkF3TXVGelEtQ1ZXdmNtYnNyTUx1X3dhM2lFbk5wVDZlek9ibmRUaVpFMXhS?oc=5",
    "time": "2026-12-18T13:26:51+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9cc75e3deea2",
-   "title": "Beat Writer Predicts Major Shakeup At Wide Receiver For Steelers In Offseason - Steelers Depot",
-   "summary": "Beat Writer Predicts Major Shakeup At Wide Receiver For Steelers In Offseason &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0loRk42dTJkVXhOOXpRckdiZG13cU9ucFREXzdLZjBtajl0d1NkVVV2T2luNzFybWt5ZlFwakxqRUJ6QW91OGFsOTNmc01pdWtmdmY0OEhtRWhfQnRaYW13Tm9QR3NZRDB4c2hieXpNT0hTVHBIdVE0MU0xdVRRWF95RnpRcjVuV3pMODdMOE5heXdldUZ0bTR4SGlEM21zTTU5VXRXOGtwb3VjdXVVVlR3?oc=5",
-   "time": "2026-12-18T13:03:15+00:00",
-   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   }
