@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-19T22:36:00.567074+00:00",
- "errors": [],
+ "updated": "2026-12-19T23:31:47.279459+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
   {
    "id": "6dde826f07ac",
@@ -267,6 +269,28 @@
    "importance": "low"
   },
   {
+   "id": "f817b374e2a2",
+   "title": "Steelers make roster moves ahead of Ravens game - Steelers.com",
+   "summary": "Steelers make roster moves ahead of Ravens game &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMUVTUzJqVklfSE55b1drRGdlNW1GLXc5SlVxTEdkQzNkZ2c5czVtcXdTckI5QmZMazUycnJXX2xlRUt5bXEtOEdRT212a0Z0enRDamxSN1oxQS1kLUxaNmctLTkwQkRsQmozbngwMzl4VjZXZ011U1RsX0ltVjJzR2J4dkRkYmZMVmdN?oc=5",
+   "time": "2026-12-19T20:49:54+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "fb86e673c3b9",
+   "title": "\u2018It should be played at night in an alley\u2019: Steelers-Ravens rivalry has its own distinct feel - TribLIVE.com",
+   "summary": "\u2018It should be played at night in an alley\u2019: Steelers-Ravens rivalry has its own distinct feel &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnZmczNCaGM3VjRVZXZxUm9COTZNOGJPelJ1akFBd0FhOFNJbEg4a1FIekFzdGRxN1UzRUVoaDRiWlh0TEJIcVo3QjN4YXhzNmJOYmdB?oc=5",
+   "time": "2026-12-19T20:49:11+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "c35041bc98ae",
    "title": "Eight Steelers Among Leaders in Pro Bowl Votes - Steelers Now",
    "summary": "Eight Steelers Among Leaders in Pro Bowl Votes &nbsp;&nbsp; Steelers Now",
@@ -283,6 +307,17 @@
    "summary": "Steelers Thoughts Week 15: Even in Down Years, This Rivalry is Electric &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNTTRkQ2hqY0hyTEVBMXBSbHJYdVc4SHFDY3ZpUFo1ZEdNQUtmbTlOdjhEbkM5aTBILUFaMWN1RTcxYWJIUWFWWXRkQmFaRWF2dk9sbGc1VklWMmF3T05Wd1FCLVBEU2dFZTdkOUhTYW1ubzlxU01ianNFRC1PdEVablZqai15czJYdmxDbk81akZPZEpkUWdsRHVQSUcwcWc?oc=5",
+   "time": "2026-12-19T20:10:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fe06c1162393",
+   "title": "Steelers Thoughts Week 15: Even in Down Years, This Rivalry is Electric - Yahoo Sports",
+   "summary": "Steelers Thoughts Week 15: Even in Down Years, This Rivalry is Electric &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNakx0M0dhUnBELWZFY3FSOXNvd01ZNlpQenp5ZWlScGVGbm9STTFEXzBaUzI2UlhDVVg0SWV1Y3U4b2lhNkk3aXNyQVBCMEtCLVdxa1ZhdHlGTU1HM05VcFNqVDRpc0sxSEtDMURSVU8wMms4bEc3OVQtaEVYZmMyTjdWbmNIR2NMOWtJ?oc=5",
    "time": "2026-12-19T20:10:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
@@ -2168,39 +2203,6 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "e5010e33574b",
-   "title": "Steelers Afternoon Drive: Ravens Preview & Predictions - Yahoo Sports",
-   "summary": "Steelers Afternoon Drive: Ravens Preview & Predictions &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV3dFRHJ1S1pVNlV6cE5TLVk3eHgtUno2a19qY19BU1pDT00tQVJScC1sdXUzc002UkhWTHZpRzVGZEZBcGxIT040MEdONUZERVJHVUVHZURCZk5VX3lKSnJjSlFza2R0aVlVQnRhVGdiMUs3bnR3RklHTXB4SnZwZHlrNi12WHo1aVdLdHVhLWFEcFRyb05F?oc=5",
-   "time": "2026-12-18T21:12:46+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a21f9471596d",
-   "title": "Steelers pick Pittsburgh high school senior to represent them at upcoming NFL FLAG showcase in LA - Yahoo Sports",
-   "summary": "Steelers pick Pittsburgh high school senior to represent them at upcoming NFL FLAG showcase in LA &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOLTIwbFdBMVh0V0lTOFh0R3ZtV3g2dG1qbDlVYVo0MWVZMGkxUEhhNDhnYTZHQ29zYUVzR2htUUVCYkgzdlRSZzA2VTVDSDZnQWRrYVZqZVpubFZGeGM2WmxUOHlJYktjcTlHZXM1aGluR0kycmtweUZXbTFnTEI3QUZ2QlAtSUw0YW5SWkZqMkZ0Ym9iX1pXZ1hTSXhtcHZxaDBSTE16OA?oc=5",
-   "time": "2026-12-18T21:11:37+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0e7d1a71cf6d",
-   "title": "Steelers pick Pittsburgh high school senior to represent them at upcoming NFL FLAG showcase in LA - WPXI",
-   "summary": "Steelers pick Pittsburgh high school senior to represent them at upcoming NFL FLAG showcase in LA &nbsp;&nbsp; WPXI",
-   "source": "WPXI",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdm12clBRR0dfbUFiOV9tN2Qwblpqb1A5cEpBXzlDa21XMmN5VWtycVpCN3FweEtzN0JKN0NoQ1VsX0wzenRCVFZvMkI0U2hSaDdMa3VibXBvajNfUmlITU9kNk02U2FZMTF3MmZQdkh1WmM2dU1WdWNaNUtCZi1wMVUwbk95d1hrYXplWVFZQUdsMzdENWcwLWdqbkFuYS11NUgxS2Q5eTVwQVMzRGZuTVFFWWc2b2RNU1NBaHBfTVdMZXlGOHA3UVU3MVdSUXNQak5TbFhnbUtiWlNKR0JjNmxR0gH2AUFVX3lxTE9aTlB2c3FKdDZFdm0xVEY0WUhLdTQyNmMwX0xnUFFuNG9DNUpzdUhKSDBUMjRJSEp6ODNadVd6Y2lUa3VhUmlYT0JkLXhta2JWQVZkQTZPQXY1aHl4YkJHZmZHN282V2RhTlhwb25ZQTY0TnJXTVpiWDJoTEZacld6NDM4eGRjRXJZQVpLSHBMdnUxSTNjOHlKdjVtOU5xdGpscTZOWTRwNXlzZEN1V0p6bUMwc1VlMG1tTW9BdERlUU1hNDl0a25fa25OSG5CakgwN3JGSkZ1V2NCWF9SLU9LRERaVWtsMkVSWFZRMWtNcFBDNTdjQQ?oc=5",
-   "time": "2026-12-18T21:11:37+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
