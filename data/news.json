@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-19T01:55:20.991778+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-19T02:46:21.524334+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "71a8de1ca06b",
+   "title": "Ravens Week 15 injury report vs. Steelers: Zay Flowers managing foot issue - Yahoo Sports",
+   "summary": "Ravens Week 15 injury report vs. Steelers: Zay Flowers managing foot issue &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPa2VpdG9NZW1RTHVCRnRzNHRkMG9YY3pfOXNjSFlYRXBrYUhkaWh6Tjg4cEhUYVlwUTJodUdPVDQtaDhFWlY5ZnMyYUFsLUJpZmFWdWhUT3NIZVd5NWgyNEl3RVdZYWMyZlpHV21sUkk1czVkU2lUOERoblBIeGRmak9jNzh0QjNP?oc=5",
+   "time": "2026-12-19T02:32:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "0adee4e9e468",
+   "title": "Steelers could catch major break against injury-plagued Ravens defense - Yahoo Sports",
+   "summary": "Steelers could catch major break against injury-plagued Ravens defense &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPelRzZ3diOFVTaERQeURPMXlQbTUyVXlnUmZTel9yS2oyQThuYmY5M0ZLajVDNDRvMnA4LTJjRE5VRU91WG5uTnVzQVVMTE1GMjRoUnFQYTEwS3NMeUphb3MydmotN3Ztdkx2UWlrbnpOWUFvWHR5TjNhM1UzSXAweGgxUFJnbmZvU1JibnRB?oc=5",
+   "time": "2026-12-19T02:07:00+00:00",
+   "cat": "Injuries",
+   "verification": "Rumor",
+   "importance": "med"
+  },
   {
    "id": "b0f950ba78b3",
    "title": "A former Packers running back signs to the Steelers' practice squad - Milwaukee Journal Sentinel",
@@ -25,6 +45,17 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
+  },
+  {
+   "id": "09ec35e6f3f9",
+   "title": "Steelers look to ramp up pressure on opposing QBs as sack totals dwindle - TribLIVE.com",
+   "summary": "Steelers look to ramp up pressure on opposing QBs as sack totals dwindle &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVkU4cHhYaEtLS21ZWEl6R2E3a2pyckhyMUtiV3V3RS1GbmlsTzVHTFJwd0RPdzRpNFdiZWd2cDVKajIzc0xRMFF6cUJyVTN1cmZKODU3dXNFcFR2WDlCQVJXMXRoMVh6X0FuMDVnMmtKZm9GYmtPYU1sN2ZzTkJQTk1XbzNsM1pkakhuczc2N0U3dmVPOUMwSDlhY0pDMjVKSlRr?oc=5",
+   "time": "2026-12-19T01:19:41+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "aa638f4e0083",
@@ -189,6 +220,17 @@
    "time": "2026-12-18T22:37:00+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "64ca518d9294",
+   "title": "Steelers Have 5 Offensive Touchdowns in 5 Games Heading Into Ravens Game in Pittsburgh - Yahoo Sports",
+   "summary": "Steelers Have 5 Offensive Touchdowns in 5 Games Heading Into Ravens Game in Pittsburgh &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVVBNSElhWWlkcDE4WVZRREt2NjMtTlBPN2Rna2xqbHNJb3d6c08xT2hzRzYzUHpSaHl5dlJjMlNGaE1DY1M3MWIzUE9fTDQxcm5UUHhsSjY5VVd2RUh2S0lNV0d5SHdPN2xMbUlMZVdNVWVLTVlMQkFpOTFpWVJydVIySC1yeVVoak1DWXAtTQ?oc=5",
+   "time": "2026-12-18T22:37:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -2157,50 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGllNUxOSWVRblNrWEp0cEctTk5JM0FQX0pNMGdYbHgxSDgzM2NIZ1pxSUhnd3dKa1liNVk4RWtWWFVHN2ZDampNSld1N0lmN3NWbkJJbTBuWEc5UFNIdEdjMzVJMGgxRTdFeWx0VWFuLURHS1Jaa2h5VGdkTWM4ampnMTRPWEF3Zm03YjNaMkY1ZWxBblJtcmU3WGJYSjky?oc=5",
    "time": "2026-12-18T10:30:00+00:00",
    "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a4d8e5e67d61",
-   "title": "Carolina Panthers @ Pittsburgh Steelers: Live game updates, stats, play-by-play - Yahoo",
-   "summary": "Carolina Panthers @ Pittsburgh Steelers: Live game updates, stats, play-by-play &nbsp;&nbsp; Yahoo",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOeHRNU2Z2SmcySkM0LVBGQUZhaG9oSDdsTWRkVUVuZUQtSExXcHY5UTRJbk03MGxkYk54WndoUkJnRHpZQWlKVkZlWWtJMGtNWjh4WVV4cTF5UnZ4NXBsWnNOeTNtYi1tNXlYVVY5N0cxdVRVNGRNQUg5VTJ0c0g4NmJqb2dEQkN6VFM3T2FFLVV3Sk85OURSbDkyOA?oc=5",
-   "time": "2026-12-18T10:29:29+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "58f9ae3d7e20",
-   "title": "DK\u2019s Daily Shot of Steelers: What I\u2019d like to see - BVM Sports",
-   "summary": "DK\u2019s Daily Shot of Steelers: What I\u2019d like to see &nbsp;&nbsp; BVM Sports",
-   "source": "BVM Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPcHVHY1lWOVZycThXUVJ0RTRsZGp4eVdxc1V3OEU5Y2dBUENLTnp1elRjaklYX0p1R05xRG1kLUNaSzVXZkN2QnV4ZmtudEctXzBsTkZUcV9tbU9ISGJVRFNVMTdZeExRcWVrNTV0RGhhU0VGOWNzQTVadE9FeTgxOHNmNExHUXRTNGc?oc=5",
-   "time": "2026-12-18T10:11:38+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e93def81fb6f",
-   "title": "Cleveland Browns vs Pittsburgh Steelers box score and players stats: scoring, yards, tackles... - Diario AS",
-   "summary": "Cleveland Browns vs Pittsburgh Steelers box score and players stats: scoring, yards, tackles... &nbsp;&nbsp; Diario AS",
-   "source": "Diario AS",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbW8tV2VtMnZWaVRZajFFRTNRREJuM1FWbjF3MV9XYmJkTkVFYXFkRjhNN0ozX1pGTmxya29XYlBPZTM4Z2FGYmpLa2tuTUNCWF90UW93OUo5c3hxWXdneW1yM3FKRVMyNW93el8tUV95SmxFZ3drY3hvTGpVZWR1VVgyaldwZDNnR2VSTlBFUFpKakU?oc=5",
-   "time": "2026-12-18T10:10:41+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d1ef8a08f4d5",
-   "title": "Steelers legend reveals hilarious QB plan featuring Darnell Washington - Yahoo Sports",
-   "summary": "Steelers legend reveals hilarious QB plan featuring Darnell Washington &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNRlRULXJHeUdFQV9xdlhmOERFX1lBMkhPRUhXR0llQldLZERVakNub2dDOU5KcnZybjdLazB5WXQ2VUxHYS1hN1NmT3Y5SjVOYTVGTTI2ZzY3dzh0NUhwc3QtSkdfSzRzRHBacjFIVzRXS1p0MjJQbk1xUF9kLVN5aHhNVXR5NS16MlJFc0lYVk55NEk?oc=5",
-   "time": "2026-12-18T10:06:15+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
