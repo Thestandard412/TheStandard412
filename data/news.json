@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-19T16:40:49.570573+00:00",
- "errors": [],
+ "updated": "2026-12-19T17:33:23.822885+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "272197d86463",
+   "title": "Most Outstanding Canadian Tyson Philpot to work out for Pittsburgh Steelers: sources - 3DownNation",
+   "summary": "Most Outstanding Canadian Tyson Philpot to work out for Pittsburgh Steelers: sources &nbsp;&nbsp; 3DownNation",
+   "source": "3DownNation",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZGZsOWR5TEdLd2ZaQTRlem9qS1hiWGpveVk1NkFtbVFza09DSVJtUmtLekxHRUVFVUhoV0lQZ2xMak9vRjJ2VjFnSmZ2UlhjR2lxTWRXbWYydUJyLWU3UTlIQlpiVVZtanVoQ2dqRHk4X2tVc3pYZVpfQmxQaE5HUVpPWHgydmktbWF2MWZjRDRzLW42V1kwdEhsMnBTV0Q4MWJMcjRscm5NTXhReFl5U2dJSjZhZ2FpM1V3?oc=5",
+   "time": "2026-12-19T17:29:56+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "cc6320c76c84",
+   "title": "Pittsburgh Steelers\u2019 T.J. Watt Sends Message to Struggling Offense - Yardbarker",
+   "summary": "Pittsburgh Steelers\u2019 T.J. Watt Sends Message to Struggling Offense &nbsp;&nbsp; Yardbarker",
+   "source": "Yardbarker",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOQ2NSc280d0w2Q1dsWFJoSlozci1yRENSWk9sZURwWE1nZHZ6QWVwME03SURxTTFCY2JsdXpnclljdDJLd2VCNnM4ZEpjaDR1dDFFZklmeVd3ZVRVOWJQbmJtTEVvdjJqWVlzSnNlYVd5ajBYa2Z5WXJMck1hVTVRbVcyOUJNRXNqbUVxdjdHR1BnYlJaVksxRzZyLVlRUm1oZWJOeWpiUU1wa3FHSE1rbDcySlNkWUJ5Rk9PekdR?oc=5",
+   "time": "2026-12-19T17:17:10+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5c1437780b2f",
+   "title": "NFL Week 15 Best Bets (Predictions for Falcons vs. Commanders, Ravens vs. Steelers on Sunday) - Sports Illustrated",
+   "summary": "NFL Week 15 Best Bets (Predictions for Falcons vs. Commanders, Ravens vs. Steelers on Sunday) &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPSnBsYnF0RHFjUTduZ0NXcUw2TF9VaGk3TlBqQllocUVJLUc3LVZLLWRxT0hZT0ZZSHpzWEdrcWdVZlZmb0JFbzB6TG0xc0l0dXIwLUlCRmN4Y0pMbUlnTEUyR1dvZXZJMV84TnVIZU93RVpRUUV4alpFcHphTk5oVENnU21LZ0h5OWZaSThLaUxJcDZlUWw0UlBtbXVKRmpMY3BFd0ZkZUtWWnRMVWtaN2hjRloxR0dxWTFlUQ?oc=5",
+   "time": "2026-12-19T17:00:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4e3e44fb1cfd",
+   "title": "Ravens-Steelers Week 15 brings Tyler Loop back to the scene of heartbreak - Ebony Bird",
+   "summary": "Ravens-Steelers Week 15 brings Tyler Loop back to the scene of heartbreak &nbsp;&nbsp; Ebony Bird",
+   "source": "Ebony Bird",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcTJ3b01ETUl6OU51Z09VU0EtUU5NUWZ1MWt3QVNjcjBLeXJiUlBNM3U2WWptdXRoUzcwaUlMMmpzUUxqZjhKaDBnOVh1UWJCNHJOWU1yaTJhWUZiSUd6S3ZRamxSTUpjVG1kS2N6TnhGMmRXUDRXaDV5U3hMQmpaaXlzV3Ftc284Wm1FNDlEZnVORVNubmd4eF9RSDlkRDJ4Rl9mcmQyd3E5NkVEZ3BmWkh2MTZ2bVE?oc=5",
+   "time": "2026-12-19T17:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "093bd2ab2b5d",
+   "title": "T.J. Watt Addresses Steelers Struggling Offense Before Ravens Rivalry Showdown - Heavy.com",
+   "summary": "T.J. Watt Addresses Steelers Struggling Offense Before Ravens Rivalry Showdown &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNb2RuVVIzQUVDbHlyRGJMQjdGakZrdUIxS0w4XzZWeVl4X3Z6UV9kN1YyNWZHVDNENGxJQ2hCUWJSWi1jd0hoNjZ3Y0hCTnhhMjhfNDZvUGFsNmdwYU1UeHZOTnBFRl8tanZrWHlpWmxrQkV2UTB4MzhfRjZ2eFc4bWxfS09Ca2VTZGRuYm1zMGV3dTg?oc=5",
+   "time": "2026-12-19T16:55:25+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3858107260df",
+   "title": "How to watch, stream Pittsburgh Steelers game against the Baltimore Ravens - Mahoning Matters",
+   "summary": "How to watch, stream Pittsburgh Steelers game against the Baltimore Ravens &nbsp;&nbsp; Mahoning Matters",
+   "source": "Mahoning Matters",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE93dElBNnBVVWhEb1o4TlBYaGZ4dHlaUlA2LWtUbGd4RHVaYVA4ak1xRXZxQWZRRXhHVmdmcFQ1cUhDZzlHVzlxTl9MaGZZUF9laGRGVzBIM2YyYlppOV9Sei16eHlZZTY1cTNIZg?oc=5",
+   "time": "2026-12-19T16:55:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "cfda5b0cad06",
    "title": "Steelers Vs Ravens X Factor: WR DK Metcalf - Steelers Depot",
@@ -157,6 +225,17 @@
    "importance": "low"
   },
   {
+   "id": "795be268d7cd",
+   "title": "Terry Bradshaw Recalls Unfair Media Treatment After Losing the Steelers' Starting QB Job Before Winning Super Bowls - NewsBreak: Local News & Alerts",
+   "summary": "Terry Bradshaw Recalls Unfair Media Treatment After Losing the Steelers' Starting QB Job Before Winning Super Bowls &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxObUQxRE5VenZqNVZCcFBwQ1Q3SHNJaGttY01pUm5qbkVaVHY1QTVWZUdmeWVURE9TaTZsYnYtNGhxZ0hqQkZsOW5sMGtTTldOSlN2RjE3UV9wVXYwbWpkNTVBc0w2TVFIWkhzQkxoOUV6eHI1b0dGbTNjNVY0OWFPUVdlc3d4UEhocXV4WFluNjV4YWJUWE51OTFrTjlxaXd1aEJJMnFodHNOLVBsYmQ4UHc1a3hQQTRkOVlPNzZsVXZWRnNEQ3lnODBZTTktNXNyWGlmUHJvWjRhQkxtQlFVeF9RN2NpeUcxaEwzTjlUZk9VTVRLUDMwUERUMEpBZlMxMFlhRjdNcE03X0ZGcDBySg?oc=5",
+   "time": "2026-12-19T14:36:07+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "2f2e59a664fb",
    "title": "Predicting the Steelers inactive list vs. the Ravens in Pittsburgh - Steel Curtain Network",
    "summary": "Predicting the Steelers inactive list vs. the Ravens in Pittsburgh &nbsp;&nbsp; Steel Curtain Network",
@@ -223,6 +302,17 @@
    "importance": "med"
   },
   {
+   "id": "02c65846b8ef",
+   "title": "Ravens' Injury Report Just Handed the Steelers a Huge Week 15 Opening - Yahoo Sports",
+   "summary": "Ravens' Injury Report Just Handed the Steelers a Huge Week 15 Opening &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUnl3NmZQb190akU3ZEVXUENYRk12b0dCdU9zSDZ5eFlzUEVTNDZZcENEUlhvT0xoaUVtV0VVZnpuemY2eFJ6NWR0TDI2TXRmRGVVRnpqRkFhZFQyTnF5bTYwM3c4bGtWdzdtQ2J5QjRaalpfUEp5bmF1YnhZT0ZEaHk0MFVueWUzcG1aU3F3?oc=5",
+   "time": "2026-12-19T13:50:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "3910a7debc9d",
    "title": "Steelers Spin: Birds Of A Different Feather - Steelers Depot",
    "summary": "Steelers Spin: Birds Of A Different Feather &nbsp;&nbsp; Steelers Depot",
@@ -274,6 +364,17 @@
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPUUJCM3RjLUxwT0R3NnR0NGNjTndfQkFjdF9FbWl0WkxscHJWT0l6TG92dXNIVkM1eWhlejVKd050dHF5cnF5OWFKZ1JWQlRva1Y0SFYzckZxdkNDcU0zLURMN3gzcTY3LWpRNHFadW9ZMVpicXgybTFxYjJwUE9uc19rbmduSkdlMnZNNHQ3QXpJdTRocldpT3hR?oc=5",
    "time": "2026-12-19T13:05:20+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e72d1d24e206",
+   "title": "Steelers' rookie stock is shifting as the season enters its final month - Yahoo Sports",
+   "summary": "Steelers' rookie stock is shifting as the season enters its final month &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPY2VRQVR3SnBGZ1pJZmJLVDE1QWZ5QkxWVzlPTTRoSTV3SHdkT1l1bDlBV2R3SG9yNXFJSUtnbGItaTk1alRSRkQ2b1ZISlVMNWRzVGVDWER3TnBJWW8zZURyUDV1d2U2VjloZzFCNVBNLTRFb3V5OUx3M2NxSDdhQUJ2Sm9VczNROGVRQUc4SUMtTGdh?oc=5",
+   "time": "2026-12-19T13:00:06+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -540,6 +641,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "2320ec2fe936",
+   "title": "Baltimore Ravens @ Pittsburgh Steelers Odds - FanDuel Sportsbook",
+   "summary": "Baltimore Ravens @ Pittsburgh Steelers Odds &nbsp;&nbsp; FanDuel Sportsbook",
+   "source": "FanDuel Sportsbook",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQX0F0RUplN01EV2tmUTFYcFZiTktWY1BONWk1X2tlQTQ1U003V05ZX0xXMWtDNElaTE8wUXFEMFg1MVpOeWJMWWxfajhxZGdvdlU2TnRBb0pPT2lVXzZsbEM2VG5kdjJGZHZfaFJDdU5wQklyZmd6OGgtY3VlYjAzUGJibTJBakpNWHp5NkI1Xy1aODg?oc=5",
+   "time": "2026-12-19T07:47:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "33ae7af8f781",
@@ -2089,116 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPY2RId1VXVnEzX2VoeDVJaHk0RHpWWXJhSHhBR2pYTmVKdldiWk9kaU5MVjc2WERfSy1VdmsxNUZ6aVhCcGFXRmw4VVA0TGN1RzF4cDFLTndSNW9Wd3V5TDJ5VThRa1BFTU9BTWVlN1hQekI4YmJuUExsaFpfSGNLMkVMeHFRMlJZVDFkQWdLNA?oc=5",
    "time": "2026-12-18T18:01:35+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f632d7dae32a",
-   "title": "Football Footnotes: A Steelers Christmas wish list for this weekend - TribLIVE.com",
-   "summary": "Football Footnotes: A Steelers Christmas wish list for this weekend &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNZFlYQVd1YU1QUlRCTENaWUhtVjhaeThfR2hkMDJ4OUowakQyUmRsOUVJUllXWDJ1N2F6VVhXUGxielItY1hyYUhzdmI5SDF1d2RlTTdkVDBHN2hQMTA0NWtqVVFJWk41ZklSR2hFcTM0TC1WTmEtLVdnY1IxVE81UEtBZ2o1dGVTMnFTOUpJcUFtSnIwUWd5Yk95TQ?oc=5",
-   "time": "2026-12-18T17:58:50+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "344429b13c5a",
-   "title": "Former Steelers Tight End Becomes High School Head Coach - Steelers Now",
-   "summary": "Former Steelers Tight End Becomes High School Head Coach &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSVRORHRtYWtCMS1UQk1va2djZGtlVlhvd3JNWW84cWF6TlZYWFpLbXgzbXp5bi01LUhaX2VwQndOVmlzNl81alNaQUdkV3UxcmI1a3NFMHZTVENXUmppYzZMbUk3YUhtM0pYUlpNa0pWczR0bzRYZXBlel9Vb2FFUlZIWk9oeFlL?oc=5",
-   "time": "2026-12-18T17:57:11+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "0c46da89f3a7",
-   "title": "\u2018Likely Enough To Justify a Move\u2019 \u2014 ESPN Analyst Envisions Steelers Parting Ways With DK Metcalf After WR\u2019s Inconsistent 2026 Season - Yahoo Sports",
-   "summary": "\u2018Likely Enough To Justify a Move\u2019 \u2014 ESPN Analyst Envisions Steelers Parting Ways With DK Metcalf After WR\u2019s Inconsistent 2026 Season &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTkY2YW1CczR2RFJ4QzI0UGg3UUpTN185WlZxUXRNNFhUT1h3TC1kUUZXbWZab0ZJY1VOSnRWM3BvbE9YQ09GYXd6ZHVJdzBxMDE0S0RINVdDQm12Q1h0T3loT2QyQkZPbnhST2sydTgxTldMTVhjWk5NZjVmV1BTeHdUQ1c4NDc0QkdheA?oc=5",
-   "time": "2026-12-18T17:54:38+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "164593836ad9",
-   "title": "Former Steelers Tight End Becomes High School Head Coach - Yahoo Sports",
-   "summary": "Former Steelers Tight End Becomes High School Head Coach &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONkk2aUxubHZwVkF4a1M2OVV0bEZGSTJmdEROa1NhTWJYeVBPZk9aZy1UMGR1R192SExwaUp6U3hRNnU3Z2dEYW5iUjhVVm9URkRyOXM1aFZ5bXB1b2dJdjBocEJFWEQ4NW1OanN4V0pVTDlLb3hqTktBUWVKNUZnb2MzUlQ0RE43RHcwdXNUQW9nMlhtaFg0Qk5oUGxJMnJOYWlZ?oc=5",
-   "time": "2026-12-18T17:54:28+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "8cef5398a5fe",
-   "title": "Ravens cutting Riley Patterson, Tyler Loop will kick Sunday vs. Steelers",
-   "summary": "The Ravens are making a change at kicker for Sunday's game against the Steelers.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/ravens-cutting-riley-patterson-tyler-loop-will-kick-sunday-vs-steelers",
-   "time": "2026-12-18T17:46:14-05:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "451ce1c303f0",
-   "title": "Steelers Expected to Make Tough Decision on DK Metcalf After Rough 2026 Season - Yahoo Sports",
-   "summary": "Steelers Expected to Make Tough Decision on DK Metcalf After Rough 2026 Season &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPV05SUW1vX0JCUG5ZYjZfclpXQkwzb0gyRE5lblg0UzRfWWxmdDVpSFdOenQtdXRteUI5S2V1NldZTzJvUkxwREJ2VGpxMXVRTUxrSnVXcGUwYVlUTm9rQWpwTVdUMnhqeF9PU1VyMi1IRC1hRWpyQjItd05SWnBVc0dpeHZxUDd3a2JndTZaQ1g3UQ?oc=5",
-   "time": "2026-12-18T17:40:51+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "99836f6e70fb",
-   "title": "Steelers\u2019 DK Metcalf gives his side of sideline argument with Mason Rudolph vs. Jaguars - ClutchPoints",
-   "summary": "Steelers\u2019 DK Metcalf gives his side of sideline argument with Mason Rudolph vs. Jaguars &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZjQ1RGs1LXBidk1uRnJ2MUViUnZvTHZwTWtsVW51WVBOTXRHZnZkRUdGcHBkYVo0RFgtVzZHUzllVmxIRF9CckJYUEplZ1dFVm9ueXZFQ3o5VXR4MDRRSVlaZ0ZxeDVESlZWQmhEX2VBMkRNZTRZV1Fsb0otN1lTNUx1MUVicU4tYkF2R3dFd0xwMThCVjdHWGZFZHFOTTQ4ZnFwX1BrZGdFOFppU2ZjdVd1a1k0MmxMVlFLT3NidHZ0dw?oc=5",
-   "time": "2026-12-18T17:37:32+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8329c802d350",
-   "title": "Way Out of Playoff Purgatory? | Steelers Morning Rush - Yahoo Sports",
-   "summary": "Way Out of Playoff Purgatory? | Steelers Morning Rush &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOWlFVLXhkeGI2UUd0LTRaNWpHZVBzMFBkR3hzS05HY1BDTTRzaHhiRDg3YlJQN1huMDdpbUY1UmVfZFl2X0dkd2tPdnIyM2xSa0FEUTQ2d2prQ0N5M3F4OXRNXzJGMTcwVzF3cUZSU25KYUdDMWt0UHdna0VYOXc1aDN3RmpZWElQMkFBOW1IdHNuejBPa3c?oc=5",
-   "time": "2026-12-18T17:37:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8c1a27877690",
-   "title": "The Ravens-Steelers rivalry renews with 2 new faces at the helm - The Baltimore Banner",
-   "summary": "The Ravens-Steelers rivalry renews with 2 new faces at the helm &nbsp;&nbsp; The Baltimore Banner",
-   "source": "The Baltimore Banner",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOQUxVUTNOQ0FUYjhVR0VrUi0xNkNmS1l6ZFZoeldsa19oV1Q3OHNaMHI4aWN0TXhEQy12cURnbTFNSGE0NDMzZjdyQUFSbTd1c0VwdFk3dFlZYm9TOXJQWjdXTFlNVGZqZUJ5SS1QVmxVNUdhLUpDa1Zod2dhU1hmNHNMeGE0V1gzQl8xT2tFYzlNQWE1c3BTR0dSc29QY3RqbGVBTC1YakNHTFpvS2FPVXp4c1ZwbTQ3bmdyNm1EQQ?oc=5",
-   "time": "2026-12-18T17:33:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1d248699340b",
-   "title": "Cosell: Wilson, Queen Among League\u2019s Best Linebacking Duos - Steelers Depot",
-   "summary": "Cosell: Wilson, Queen Among League\u2019s Best Linebacking Duos &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOUk16d3k5a1Q4RC1vaWN4d2VMRkczd1RvVVBPaUwxTW1YV3ZXZmNSQnVkV0tXamc2eEMyek5zMXVDQkl2b1JpWHJBTFBveVBRNThCMlB4UWtkREFVQjZjTEprRUYyWGdCY0p0d2JHaEczOEQ1X1FOb3VEREFreVlycGUxSFJSanFLWFdKYTB2VjdyUlI5?oc=5",
-   "time": "2026-12-18T17:18:15+00:00",
-   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   }
