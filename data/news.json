@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-19T08:43:08.004281+00:00",
- "errors": [],
+ "updated": "2026-12-19T09:40:11.774259+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
   {
    "id": "a70c2e5afe79",
@@ -657,6 +659,17 @@
    "summary": "Steelers sign kicker as Chris Boswell deals with back injury &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXAxTG5MRlphY2h5WHM2SEZXOWlwSGZtTmV5OXY4QUY3YVBna0h1MkxUdGFDYlA4djYzLXQyR2FVY3JhdnUzX3dlckZEM0xjb0ppTHlzV09ySFdOakNXSTR4M1dNVVpVNkhKU1JPY2h2ZDBpSm5RNUl1TEYxSzRSVDVrdFdfbllGRDdPSHBQaEk?oc=5",
+   "time": "2026-12-18T21:28:20+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "ec327f7b0d2a",
+   "title": "Steelers sign kicker as Chris Boswell deals with back injury - WTAJ",
+   "summary": "Steelers sign kicker as Chris Boswell deals with back injury &nbsp;&nbsp; WTAJ",
+   "source": "WTAJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOWWdmYm1OVS1vUjhkdXdxdm13WFc1Mmg4N0JvcnhUTFkzQ0J3bklNb21BWlM2bU1scV9sY0ZHOUxPN2RvLUVPUkhURjI3eE4wdzliZjZZN29GbmJoZlVCc0g3TkRneUxKV1h4WHg3dDBFbkRwZldpcXRSbExHYWFNbmpHeU9LeHZwbVV3OEtOZXZjTEJZWmRadFlNZkdCSUFCMUZOS1VLUGlBc1NS0gGyAUFVX3lxTFA1V0FMd1JoODFrUm1RNElrczczVEJCWHRVMEJFLXgzWXN3Y1ROdldObzFlLVFrSmNNajcycG9vRm1hQ0U2ckFZcU5XTC0zVXc4OGlMOW5KejNTcU00WUFDdDNVaEhINDM1WjhHTmdNaGRvdHZzZ29LY1o4VHpTVk9aOWNpYzFxN1htU3hKZzNzajJWSFZGSFh0anNHRFdHaGw0cHhIRVNqTFBEbHNIZXV6UFE?oc=5",
    "time": "2026-12-18T21:28:20+00:00",
    "cat": "Injuries",
    "verification": "Reported",
@@ -2187,17 +2200,6 @@
    "source": "Steelers Depot",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSjlicmtfaERXY0ZZTFVTRE1Ya1I2TFJLa0dyYk1FUUpQN0ZNalkwY0p3dEpZVk11bFpyaGJjdHdvSDRaYnlkRlNPUnRMdXNsd095a0RfSmZkTDJlbG9KWGI3aVgxUk9tek5sSWJVVjZsVUJlZzJMYmpJM2NXVjVJTUdGV3JlRTExMXo4aFFWNWQ1Q3k5OFp6OEpwb1ZNTC1zZXJzQ2llU203dw?oc=5",
    "time": "2026-12-18T13:33:15+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a98d386702c3",
-   "title": "If playoff push falters, Pittsburgh Steelers need to test young QBs - TSN",
-   "summary": "If playoff push falters, Pittsburgh Steelers need to test young QBs &nbsp;&nbsp; TSN",
-   "source": "TSN",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSktTcVBQcjRodFUxR3h2OW9zdkdoNFNEWUl1WEJ2OFUzSFI0N2tmLU1kUEt0R3VfSkZqX09uVTFqQWs5N1dLUmxCRVN6TGtUM2k0VmlyaEk4ZVZqLTVGeVFXY3NWNER6ZmNHOF9QRmxkTlBRZkF3TXVGelEtQ1ZXdmNtYnNyTUx1X3dhM2lFbk5wVDZlek9ibmRUaVpFMXhS?oc=5",
-   "time": "2026-12-18T13:26:51+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
