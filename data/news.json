@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T02:46:21.524334+00:00",
- "errors": [],
+ "updated": "2026-12-19T03:43:44.293248+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "0983b608304a",
+   "title": "Ravens star defender gets big injury update ahead of Week 15 game vs. Steelers - Yahoo Sports",
+   "summary": "Ravens star defender gets big injury update ahead of Week 15 game vs. Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWHBKVWs3Q2M0b1Y0Vnd6RVlRZy10SGtPZjdWVU9YTUI1Rjl1dGZBWUl0bVRObHhWbGI3WXNvUDNyUjNvTExzc3RjYnB4OGI5bGkySWVoOUlQbmhjcEZCd2s3cnU2LUtvcG5IdlF0TXJNaWZra0hqVnJtNmEybzJOOXF4WURfOWl6NkE?oc=5",
+   "time": "2026-12-19T03:00:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "71a8de1ca06b",
    "title": "Ravens Week 15 injury report vs. Steelers: Zay Flowers managing foot issue - Yahoo Sports",
@@ -42,6 +55,17 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOWEp3WnBpeEhoZG9ZZXBsamRjYnYzSWI3N0FEbjBrOFlYRmJpcXRzMGRIYWVvN2ROWV9yNE5XWlZMWTZOSHRBZS1DQ0M2b1Fsa1BtZmx0QjZ4S1pCaUtJUENqTHZSTDRlM2ppQVZvdHVUbU5uLWJYazFnemk3NGt3NkRnX1RJUzc5RWFncDBLRQ?oc=5",
    "time": "2026-12-19T01:32:00+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "f187c21f640d",
+   "title": "Steelers sign new kicker to the practice squad - Yahoo Sports",
+   "summary": "Steelers sign new kicker to the practice squad &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVlWUG82Z19jNmkzQ0hyNDJDeld6TWxqQnRuR1ZHZTFUYUNLQVNWbGQ4dkV2a1d4dkJ4Z25HMVRtZWdaYy1OOGpfMWpxVHcwRTdyNkdIUWd4Q3JSSV80TllDYm9UMnlGdGd2WHBuQmdZNjdxcFZyX2cyeVhtR0hnbkNZRFVGbmFiTGtITVlRaTdsQQ?oc=5",
+   "time": "2026-12-19T01:22:00+00:00",
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
@@ -518,6 +542,28 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "6164a2f43fc3",
+   "title": "Steelers Fans\u2019 Christmas Wish: Franchise QB - Steelers Now",
+   "summary": "Steelers Fans\u2019 Christmas Wish: Franchise QB &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tVDUwZU02RnZMZjFGSkxLZmdrdzNyZWZWU09ySDR3b1dMemJrNXhCMnh5NG5NN1FFTEgtdk9EQjdXdllLOS1lZ3Y3enh6bE02cnJXTTY1WVgtRU94ZzlsMEZaMnBLTDdqQnZyTkd6NVhJOVNn?oc=5",
+   "time": "2026-12-18T21:22:11+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fb339d7469b4",
+   "title": "Steelers Sign Kicker after Chris Boswell Injury - Steelers Now",
+   "summary": "Steelers Sign Kicker after Chris Boswell Injury &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE56dXdWYTJkaFFRN0JxNG40Z1ZBZVZRa2RQSG5ETFNLU2tVYkxaSmFlaFRvRTJvY1JYeHprUjBYMFZrMUhBdFBPXzBrdFNfb2xvLXlneFpxeThCa2h2ZlQ4UlVpMWZpYkpUaHR1Z19jS0trLWM0QVlsLTBEcW8?oc=5",
+   "time": "2026-12-18T21:22:11+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "high"
   },
   {
    "id": "70d28381003a",
@@ -1741,6 +1787,17 @@
    "importance": "low"
   },
   {
+   "id": "f2a8638a8c8d",
+   "title": "Steelers Offense Called a Work in Progress in Year 10 of Drought - Centre Daily Times",
+   "summary": "Steelers Offense Called a Work in Progress in Year 10 of Drought &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HbG9JeVB1bUMyTXdQZE9yNFMwREtiRWE3Y1MwcmxqejFhRUlva3lwenFmQV9MNkxLSlhnZ01vZ3NYOTFVWXJSeHB5MmZoUzloNHpZcnhBUkoxd01QdmlkODU2ekRXeUk?oc=5",
+   "time": "2026-12-18T15:22:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "1c53a9d0daf3",
    "title": "5 Steelers to Watch Against the Baltimore Ravens in Week 15 - Steel City Underground",
    "summary": "5 Steelers to Watch Against the Baltimore Ravens in Week 15 &nbsp;&nbsp; Steel City Underground",
@@ -2143,61 +2200,6 @@
    "source": "Compare.bet",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPSTJnekZkQ3hZVEE2RWd6c09oT3phTkx3UWlqV1R6RjZrUGpVd3c1WFJlUzJMN3FDbzhJYlZmVk43X2UtdE5ESVdBVkFtWFAzN0xHa19qMnNfSkVvQWtwMDRlRm5pM0g4S3ctWmhFX013bW1wOUZnYzZyaUlFSnZweDl4elp6M3ZUTFRCNGdvQjA5ZS1lTllB?oc=5",
    "time": "2026-12-18T11:11:30+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d9ec60986009",
-   "title": "Scouting the Ravens: Game vs. Steelers doesn\u2019t feature John Harbaugh, Mike Tomlin for 1st time in 19 years - TribLIVE.com",
-   "summary": "Scouting the Ravens: Game vs. Steelers doesn\u2019t feature John Harbaugh, Mike Tomlin for 1st time in 19 years &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNNXZSR01qTlZYY01vTDBYVV9jbEJHTEFDVWw4Z0xFQ0lqcXR0eWhsVTVucEx5T2lNNE9GbkNSTVpPN1N4WmNiTFZPVHNVbnNMbnZxWjB4dDdZcm9mZHJRNlR2TVpRdjhNQy1sSDFSRF8zSDFjRW45eWhNMkdxNnJ4WWRKUElJdjJKLWhSejhLVGxWc0ZNdmJMSW13LTlFeTV0RHV2b1BJSE5GMXNlU2FvUTc3elhKVDZWdTdWTkp1TTdMQUY2VWFUcURWbw?oc=5",
-   "time": "2026-12-18T11:03:46+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "49bdd71f81a9",
-   "title": "Ravens beat writer answers 5 biggest questions for Week 15 vs. Steelers - Baltimore Sun",
-   "summary": "Ravens beat writer answers 5 biggest questions for Week 15 vs. Steelers &nbsp;&nbsp; Baltimore Sun",
-   "source": "Baltimore Sun",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOODluNUpvajY1NGtlQk12QW52Zkg0ckdMVHBRLThCaDRwcTV4WnZUY3FvalJTZUpWVEFmX0JGVnpFQVhtN0pBNXdSWDY0YV9vMU5SV1d5d0FzVlJ3SVhMYm5aODNaUi1haE5zYXpOWUtZNTFPSks3ZVU3U280V29jb1M1QUFiZGstbDhRZl8xR2xrNUpkOXY0a1h3?oc=5",
-   "time": "2026-12-18T11:03:01+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "57122dd38091",
-   "title": "If playoff push falters, Steelers need to test young QBs - ESPN",
-   "summary": "If playoff push falters, Steelers need to test young QBs &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMmw4TGpIVjlPM0V1LTZnUFBzUC1aZE4yMmc0MDFSNWc4b3hXWmtZd0l6ZDF1OHRhRHoxblo0bTEtTVNUWERKSzlyOVlPMVZoeTExUGpfSEZZSjJHNnl0XzhCQW93NFlTNmstRm0zc3h0d3lGTlI0aVprWFRpLVhEczRxQmNjN2t6VnVySEFFanR6WkJMZDVONnpJUXJXUDBsbTJpUEN3?oc=5",
-   "time": "2026-12-18T11:02:03+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2ad598f320e3",
-   "title": "If playoff push falters, Steelers need to test young QBs - ESPN",
-   "summary": "If playoff push falters, Steelers need to test young QBs &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQdzFoUWQwdG9oOWNhSkluRGxFbmpTX0poMzVELUJWeElfa19reVIxUVdwcm5aOWtHS1dyclJNWFA0YkpxcWRrSExkYUFfamQ0b2lVNk55bjlsbU5iOExKUFk4bnZ1dVp6VjNMLWhXNjdKVGpES2Y5RzFIMXBURVBod0tXcFZkal9ySVd4SmxzVmZURmtXdjc5TlJpd1JpZmJGVmc?oc=5",
-   "time": "2026-12-18T11:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "07b80d27bf56",
-   "title": "Expert predictions for Ravens vs. Steelers: Who wins in Week 15? - The Baltimore Banner",
-   "summary": "Expert predictions for Ravens vs. Steelers: Who wins in Week 15? &nbsp;&nbsp; The Baltimore Banner",
-   "source": "The Baltimore Banner",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNGllNUxOSWVRblNrWEp0cEctTk5JM0FQX0pNMGdYbHgxSDgzM2NIZ1pxSUhnd3dKa1liNVk4RWtWWFVHN2ZDampNSld1N0lmN3NWbkJJbTBuWEc5UFNIdEdjMzVJMGgxRTdFeWx0VWFuLURHS1Jaa2h5VGdkTWM4ampnMTRPWEF3Zm03YjNaMkY1ZWxBblJtcmU3WGJYSjky?oc=5",
-   "time": "2026-12-18T10:30:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
