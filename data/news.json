@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-19T06:52:56.378947+00:00",
- "errors": [],
+ "updated": "2026-12-19T07:50:01.937313+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "9f8f80f5ded3",
+   "title": "Steelers list 1 player as questionable for Week 15 vs. Ravens - Centre Daily Times",
+   "summary": "Steelers list 1 player as questionable for Week 15 vs. Ravens &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16RWFnU29pcFRNcmFkWXJxUHR3cDN6NFFVekFfcDFJNl8xTkdadkVvMmRyaVY3dDBpQkItQmEyU0h6VEkxVHczblE1bVpyOFRlcEwwQXdYR3ZIMUh5ODZ4OGxiSGJqRXc?oc=5",
+   "time": "2026-12-19T06:52:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "8f540505c5fe",
    "title": "Steelers And Ravens Face Off With New Faces On The Sideline, But The Same Old Intensity - The Intelligencer",
@@ -9,6 +22,17 @@
    "source": "The Intelligencer",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNYWRtNnZKazVGRVViZUdHTGYzTU9ReXh6cVd5TmdsWnl0RG5FZEtfZ2pQempjc3ljU21BNU9zeU9aUGs3Z0U3eGZBZnVHQmVFYXNpeVdXOGpITWpwMW1ZSENtTDhUREtydjRLRUJQT1h6VUgxdkZFYUVkZWRhZm9OcG9kS0JnYTc2eTJlbEViTzBDQTJ0VWlVc1V3OFc1dDRXM1g5NnNVd1lRakZCZURqVUJJN0xzTHkwMkVIaXRQOTFkcC1rd01GMF81RTlYTnBmOVBWMnJDZ1h6UUdHN1NZ?oc=5",
    "time": "2026-12-19T06:22:51+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a7754d1b0744",
+   "title": "Steelers WR DK Metcalf Knows He Plays With Passion. How That Looks On Camera Is Not His Problem - www.timesleaderonline.com",
+   "summary": "Steelers WR DK Metcalf Knows He Plays With Passion. How That Looks On Camera Is Not His Problem &nbsp;&nbsp; www.timesleaderonline.com",
+   "source": "www.timesleaderonline.com",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQRjVEOWZYZ2N5blEzN1BVQVdCTE9ZWXFxZVZYTkw3ZDlWcVoxYkJFM2ZKRHBqdDh0MW5EUm9rUEI1LVhhbFI2TllWY0lkTldJSmdkTXhXM1RsekJHT3otZ3VGX0VHWVFqYmduQVdNUHhNMDlQWUY3OS0tR0k3ZVV1dzl4VFpOY1Qwb3JWWjBrTkpiMU81UXIweFlnRmRoSnJxWGZyOGFYenhSWnFmYmN2Q1I5VDBvRG45VThnOXk2VE5TaUFvODc0WEVMLUdQNHQ1akJ5UW5vbXcyZ29ZTVh3QWp4N0lMQW1aWFB1QVVn?oc=5",
+   "time": "2026-12-19T06:10:14+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -1290,6 +1314,17 @@
    "importance": "low"
   },
   {
+   "id": "098a68cca1ce",
+   "title": "Ravens vs. Steelers: Where both teams rank in every major NFL category - Yahoo Sports",
+   "summary": "Ravens vs. Steelers: Where both teams rank in every major NFL category &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPM2dhNjhfaGZJbGozX2p3UnRnMnRiZ2doLURGdWpqX1d4R2hUem5lRFR2bEFQZ2hKTTlGMFczV3NZZklSMkFRZHdaQ2lFcDBKTkJfdmEzOUtQR3RwQ2lzVkhLYXlVNnNyNGZPcGNoVWlPdEVURTY1RG44VnNsYTF3Qk50SGtiZS1xUEE?oc=5",
+   "time": "2026-12-18T18:33:10+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "ccb99e1d4974",
    "title": "Ravens vs. Steelers: Where both teams rank in every major NFL category - Ravens Wire",
    "summary": "Ravens vs. Steelers: Where both teams rank in every major NFL category &nbsp;&nbsp; Ravens Wire",
@@ -2166,39 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPS0loRk42dTJkVXhOOXpRckdiZG13cU9ucFREXzdLZjBtajl0d1NkVVV2T2luNzFybWt5ZlFwakxqRUJ6QW91OGFsOTNmc01pdWtmdmY0OEhtRWhfQnRaYW13Tm9QR3NZRDB4c2hieXpNT0hTVHBIdVE0MU0xdVRRWF95RnpRcjVuV3pMODdMOE5heXdldUZ0bTR4SGlEM21zTTU5VXRXOGtwb3VjdXVVVlR3?oc=5",
    "time": "2026-12-18T13:03:15+00:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3583144fdfa4",
-   "title": "Ex-Steelers 315-Pound Starter Signs With NFC Foe - Heavy.com",
-   "summary": "Ex-Steelers 315-Pound Starter Signs With NFC Foe &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOa0VPZERjRkhYUW9aNmpwZ1dCTXM2NFc5a2NvcEJNa09RanpxbzJPYU5kS0VEZkd2ZVdMY05XSkUzZmZwb2kyRjBpbVpyNy1zY0JsUzdhNUpITmsxNFdBaFQzQWZkMFNRYW9XcjVXLU5zTDJVeV9KYXAtQUM2V0JEVm9zMFU2REIxMGQ1b1lwV3hLVGM1QkZ3WmVn?oc=5",
-   "time": "2026-12-18T13:01:06+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "7f460773b02b",
-   "title": "4 Steelers who should be benched immediately (and who should replace them) - Still Curtain",
-   "summary": "4 Steelers who should be benched immediately (and who should replace them) &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOOEZFdUdpRkJ6QkJ4eU9NbXl6anNHalA4a3phR2M2LW5xOERLQTExOTZXT09mSnAtUzlVR0RneUEyeHQyb2lvR3k2aFdaUE9oXzBDTENRdkt5OHBMdW16R29SbXVBRFFSUG42ZzlXejk2MDZKT1lDaHVWNm4zZ204Ri1Wdl9LZmpoVmQ4Y0szUXA2aENNNDFwNkRIZDRsbVQ3SFl4eVZfVngxTzEwSlF3MA?oc=5",
-   "time": "2026-12-18T13:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "57f2e8dc17ad",
-   "title": "Steelers and Ravens face off - huntingdondailynews.com",
-   "summary": "Steelers and Ravens face off &nbsp;&nbsp; huntingdondailynews.com",
-   "source": "huntingdondailynews.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQc1pHTC1LOXdlS3VWbDZRTGtqMU1ZeUNtRm9Vc2R4LThzeXNmNlpGSmFQMzhaTF9KLVROVG90eU9jN2VpeEpIbUp1ZHY1SE5nYVo2RUNaVzhZaTJxNUFYMUJGMjd5LUN1aGdfZU9EOWhBZXZYWnEtVHMtcVA2UXlzSzRpMWVGVzl2NUNuM2tpRWhqT3l1a01MaHRiTWY1YzcwR0t5YTZxeVNjTFE3bklrZmNDeUpRYVlfYXpnUm9FUUZ1QQ?oc=5",
-   "time": "2026-12-18T13:00:00+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
