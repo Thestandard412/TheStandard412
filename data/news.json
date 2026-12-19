@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-19T13:42:27.058553+00:00",
+ "updated": "2026-12-19T14:37:03.201877+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "2f2e59a664fb",
+   "title": "Predicting the Steelers inactive list vs. the Ravens in Pittsburgh - Steel Curtain Network",
+   "summary": "Predicting the Steelers inactive list vs. the Ravens in Pittsburgh &nbsp;&nbsp; Steel Curtain Network",
+   "source": "Steel Curtain Network",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNdjk5eDRKM3dBLTk4bHNxQW1GRThQTVVXN0J0ZjFqVzhXbG5yeUlPdnNpTUJ1R0FtRUN0SjVNamhCZGNwWHEzR2xVSzhhajVaRWpmVE1zWnJCNlpGZWNUemh1emF5eUUweW1US0JzRzlxNk1GTU01dWZnR1hRbk9qOVg2YXNXTHRhQjhPanVVdXBjM19rTnBGQmNXRllHNFktYmUwYjRGRDZhZw?oc=5",
+   "time": "2026-12-19T14:35:11+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "75a453253a4d",
+   "title": "Carney: Four Key Matchups In Steelers-Ravens - Steelers Depot",
+   "summary": "Carney: Four Key Matchups In Steelers-Ravens &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZGFLOVBDSWRZQWplNWkxbHJZeGw3STI0WEg3N3l1WnhNZmxXZDBXWUZjcldaR0ZkUnJraThLS0RaMlJkNFVwNkpOekRjdEdMbklCU0VaY2lPY2l3UmYxRExyNjJtdlMxZk5WTExKa2x5VXlNUm9wOExDQUtDWFIyMTJhUk95ZTA?oc=5",
+   "time": "2026-12-19T14:33:31+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ea2bb051eb13",
+   "title": "Will Steelers K Chris Boswell play in Week 15 vs. Ravens after back injury? - Yahoo Sports",
+   "summary": "Will Steelers K Chris Boswell play in Week 15 vs. Ravens after back injury? &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOd1Q2VjJGOTFuM3JjdFdBTG1HNmtWWjJyVGRLWVhPbTdobXQ2b3YyU0VUZHhFNWtCVGtVOV9DLXh2Qm9LMG1qRnJRZG9YMlEzSFh2TzhfZkxpeC04STNZYVFBdF9VeXdVeVVTUElsLTVtTkEwbEdrUGY1YnhSUUo2eE8wbDBlS0k0Rnc?oc=5",
+   "time": "2026-12-19T14:15:22+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "03537ebefc54",
+   "title": "Ravens\u2019 Injury Report Just Handed the Steelers a Huge Week 15 Opening - Athlon Sports",
+   "summary": "Ravens\u2019 Injury Report Just Handed the Steelers a Huge Week 15 Opening &nbsp;&nbsp; Athlon Sports",
+   "source": "Athlon Sports",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNVXV5ekFvLWNfN0NWWTcwOHZKX2NBVWRhQm1ZTXRUekk1Y1FvdFIzdGY2ekwwZ0MyTmc5UnMxRXV5S18wOVRITGdLT1lDRlM0a3p0aE9LVmV6Z043YVFZdGlTUnplQlFDRXNTVHlpbVhYeHk5YTJqX2czT2lGUWtQSmluR1cxUk90QXAySlpYamhqcDN1WFVGWmpmSTl5UQ?oc=5",
+   "time": "2026-12-19T13:50:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "3910a7debc9d",
+   "title": "Steelers Spin: Birds Of A Different Feather - Steelers Depot",
+   "summary": "Steelers Spin: Birds Of A Different Feather &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNNExINTVrV0hIRGxRT1hyTVJaOS1ISmZGSWFoeGZDN2hzUVVTSzd2d0xEQlVoOUgtY1B2Rm9mUk5Qc2syQVdRZEoteGJ3ZEhJOEQtN0hJSzhtS0pxd3huWXFBaFpRQk5rRnRDR0x0Zm4tTllSeTRhNXVvQTBpSWlyUXU5eF9xQQ?oc=5",
+   "time": "2026-12-19T13:48:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "9e11c6368a1d",
    "title": "Ravens vs. Steelers: 5 things to watch in Week 15 matchup - The Baltimore Banner",
@@ -101,6 +156,17 @@
    "time": "2026-12-19T12:09:00+00:00",
    "cat": "Game Day",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "b26817f72f8d",
+   "title": "Steelers latest move spells bad news for Chris Boswell - Yahoo Sports",
+   "summary": "Steelers latest move spells bad news for Chris Boswell &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxONU1XcF95MF9tWG5CQkM4ZEhibFVBeWNjVy1LalBzYzJhSWZXZmNFdDFSMFViV2ROVTduWnZCZDRCMTRfbUhiU0pZZVZadEdEek5qVWZKZnZ3c1lTbVNVV0pncVRvWkw1UjVXeGYweEFiNW5seWlJN3htZEMyTERLNWFQSEdpd08zUV9oYQ?oc=5",
+   "time": "2026-12-19T12:04:46+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -2136,72 +2202,6 @@
    "time": "2026-12-18T16:25:41+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "ffa26f7448c0",
-   "title": "Five Things to Know About the Pittsburgh Steelers - Baltimore Ravens",
-   "summary": "Five Things to Know About the Pittsburgh Steelers &nbsp;&nbsp; Baltimore Ravens",
-   "source": "Baltimore Ravens",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQzhBOUJ4VUxhYVRYOEhQSktWdkdNeGZZQUJvcTRocE5EOG1mZ3Rxa25sLWJodnE1aENjNnFCRTJjZWNTMG1LdmpJekhka3ZlUUNKRWl2S25GdERHY3UwdWplLS1vd2NqSHVLRkgxdUFNY2xHR0ZabjhSc0hKVWZOb21sXzQ2aFJhSkd6TGZGTVlXN0t3MWJicjkwSDg1M3ZON2o2Z1hoT2tTRy1P?oc=5",
-   "time": "2026-12-18T16:16:55+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8a20712194dc",
-   "title": "Steelers quarterback Drew Allar represents Penn State THON through themed cleats - TribLIVE.com",
-   "summary": "Steelers quarterback Drew Allar represents Penn State THON through themed cleats &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPUzJ6M29HUnhLY2doMi1VTVk1OV80cm5WNjdwTkZ3OXhkOXNSRDJaeUprMEhZUFgyRE9vcFRqY0I3RDh5SmpWYVFYQVBpeFFzc0IzOVl6ZnJqN1hMTDlzdWljSkVmT1J2aUlNTnV6TnpFTmtYdE1USHVnN1NjQlRTV3FtTUtWMVUwMm1zUzdfNkJKTk5CX0tQR3JpX1BzQWJGQTl2VDdhdS1lMFR1N2c?oc=5",
-   "time": "2026-12-18T16:14:45+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "772348c1480f",
-   "title": "Steelers Should Have 'Capable' Germie Bernard Play Deebo Samuel Role, Says Former Lineman - Steelers Depot",
-   "summary": "Steelers Should Have 'Capable' Germie Bernard Play Deebo Samuel Role, Says Former Lineman &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbExUMjhBTGF3eWMtVXBscmVQU0lIR1c3Y05tcFBLU243cDZjdkR1bGF1dmxVTms4UGE4aFVXZ1dxbWtRMGw2ZUR4WnRmOTFnYld2M3ZNcER0M3lfNFZfMWxyYVVvbTVnRGxuNW10dXZGY25xSHNMLUx3bGJOYVBEZGM2NUVrVlVXTlNZT0hlamJOdnh1SWhjNjJKWUY0Mm9WZFg5QXlEVVFtNDJYNWR2dDlXY1hJWVY4eEhoOG53?oc=5",
-   "time": "2026-12-18T16:03:15+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d0414f1ff32e",
-   "title": "Bruising Blueprint: Steelers Bent On Bringing Bygone Brutality vs. Baltimore - Steelers Now",
-   "summary": "Bruising Blueprint: Steelers Bent On Bringing Bygone Brutality vs. Baltimore &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOQkE4UHpnbGs1X0VDNmNRUURDV01sM1Z2RDgyM2JlUUJHaFVUUDZ2UWloMUtZUkhpanFsdk03RWVOQlRqLUVldmNDUWlfeE1XTlRRZ093cUROcC1SRmFLLU1BeWJkcVZtRl9QNzRlNER3b1RPVzVoa3pTdExjRGhvcHI3Rm03b3dvdXR6ZW9ScndVZlVLNGUwd2RrWjVuUUs3?oc=5",
-   "time": "2026-12-18T16:02:11+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3f07ce524a2e",
-   "title": "Steelers Add Depth With Pierre Strong After Homer Injury - Yahoo Sports",
-   "summary": "Steelers Add Depth With Pierre Strong After Homer Injury &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVTUyd1NyQXdmUnVoSk9SWE9pT2RLTDlUVlFENFFaLU1Dc3ZLR01PemdaUFNwV25xY1AzMkJYazVaTWdHeHVpWE04RFppRXJKbFZEbWNYRGM3RlFrWTlRajBCaE4wVWxCanVoUnF6YUxBRTJlLVNqSDEySkVYdkRWR0tuaG5tTXVCdHZZaE5B?oc=5",
-   "time": "2026-12-18T16:01:50+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "fcc11e0e1e18",
-   "title": "Ravens vs. Steelers Score Prediction for NFL Week 15 (Can Pittsburgh Get Back on Track?) - Sports Illustrated",
-   "summary": "Ravens vs. Steelers Score Prediction for NFL Week 15 (Can Pittsburgh Get Back on Track?) &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUk53RVJnWmVMU2VJb1lDZ2pIci0tYVVnMzhlLXVWTkRhbGpmMXprNU9ZcFF0cTFqQlJ5RDRMX2hSa1pMT3ZZV1M3dWd3Ym9nZlg2ZTZmM0d3cmRYYURNdlVkU2RKSzJjd0lFeWd5NGJjdlBMUlJ0X0tBVkh2ajNIUWxyRWxqZXh2T1ZVNnM0NWd4Ml90eXUzYkJBbXNtU0Fqa0ktTW4tMkRNNlBCVXJNMEE2LXlJU2c?oc=5",
-   "time": "2026-12-18T16:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
    "importance": "low"
   }
  ]
