@@ -1,9 +1,40 @@
 {
- "updated": "2026-12-20T08:45:31.718015+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-20T09:39:08.820647+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "c9f22b2168cb",
+   "title": "Ravens vs. Steelers: 6 keys to snapping an eight-game losing streak - Ravens Wire",
+   "summary": "Ravens vs. Steelers: 6 keys to snapping an eight-game losing streak &nbsp;&nbsp; Ravens Wire",
+   "source": "Ravens Wire",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQb3ZtdjVFanNfcEQzaGhDVVVLZjgzZnN6bWZNQUZTaGlhcnZBVEtadlRjRlZTVloxTjVFQVpLNFVXTkprMTB1VTZIdHRORzFKaWRaUHFQWVhBdjU4RWcyWHlvLTVDU3BNT0xnNmc4NU9YaUFHSzRPY3kxalE4WlRIZVJ2SEEtSy04OWpUMEtDMEhKaFRjUzlyWldiN1dOdTgtWDBvZDVmNGNDVHZ6cFRuWWs1elZvT2loX1ZIcTFabkhwTlduMTJKd3hIcV9oenMzVEhrV2RINHN6djc2aFlj?oc=5",
+   "time": "2026-12-20T09:22:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e25f322ec88a",
+   "title": "5 biggest storylines surrounding Ravens-Steelers showdown in Week 15 - Ravens Wire",
+   "summary": "5 biggest storylines surrounding Ravens-Steelers showdown in Week 15 &nbsp;&nbsp; Ravens Wire",
+   "source": "Ravens Wire",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPTXVieUFsS3ZzNEVFaWR2emRHT3AtRWhkRDNIeUFDX0JhNUhOelgxSkp5eGtOSW4tcW5ybTMtU010Qk5VQnhSeHpxdnlHaWM5N1lqM29ucEJoczNHbTNGTEhfZVN3T0Z0S21lSG15dnV0U2FfMU1sYnlVSGZQNXdQSzVnak1iMTVBSC1NRDFNZXNhbWdMV1ZGeDZuNEVEVkxFYU1FTFFQa2lPR2ozXzUwUXRrYlZodmNRY2VhWWJzNDJ5alpxOXhpY0FwLWN0T2gtbjhKQ1pIQ09RUHJ6UUE?oc=5",
+   "time": "2026-12-20T09:09:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d2fb99756b83",
+   "title": "Noah Hiles: Like it or not, Mason Rudolph is the Steelers\u2019 only option this year - Pittsburgh Post-Gazette",
+   "summary": "Noah Hiles: Like it or not, Mason Rudolph is the Steelers\u2019 only option this year &nbsp;&nbsp; Pittsburgh Post-Gazette",
+   "source": "Pittsburgh Post-Gazette",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQdXUwc2hXSE9TaU5hZTRDYWwzRUZPTWZKQ3FmSnRtMmVSOHhqTTFURHZEMUZGVmpReldoNFdLOGxMM1BhRnphSDRJQkNkS0tqTmNrMjJONG9BS3dpRFdZSVJHRmVCZV9pSlpsMi11UnNBMXpkQnJlTld4dGhmdWpKQW80VnZ0QUo2UkhVbnFPclUzOU5JekI2M1MzQTJzYUQ0RXlheExKbTJaQUVMZTR5dzF1c1c?oc=5",
+   "time": "2026-12-20T09:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "2be2becdc150",
    "title": "How to watch today's Steelers vs. Ravens Week 15 matchup - Yahoo Sports",
@@ -43,6 +74,17 @@
    "summary": "Steelers Jaguars Football &nbsp;&nbsp; Idaho State Journal",
    "source": "Idaho State Journal",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPWmdFN1FwMEhZcmpnMy1CeHI5eEktbnNINURxaFNIUVhnM1U4ckhraWVGcUNOalE0LVAwcEdPNnhUcGstRUw3N3pXSFdzSVVYRm9VVVFVYTA3OVFSc2gwN2hiYWhySHQtaGJ3bUE4cTdkbmc5YjZnTGthaVBIVWI3b0FWX1FYMHVNYmFSTXpySU1MMHg3LWNENEdNZ1F6MUVRVjh4cGt4dlNIR3RQcVJKWWlpMUJZZ3FsR0huaERhNzc?oc=5",
+   "time": "2026-12-20T07:00:09+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "03d67c18af94",
+   "title": "Steelers Jaguars Football - Idaho State Journal",
+   "summary": "Steelers Jaguars Football &nbsp;&nbsp; Idaho State Journal",
+   "source": "Idaho State Journal",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRWFiMXVPSWxxRWpwSXpPdnl5MS1GTnZPUFI1VzdfdUczTm9vcUVONzJVLWZPUThUNTJ6T1hyeXJnTEVDNXdjVFFiY3phaFBpZ2RKMTYwblZRSUVQWi0tQ2tUc0l1eTV1NWhqYkFFYlF3TzY4WEhsMlNlZEw0d0QyeEtMV2pONHhJQ2hVUllpcUp6LWFWZDZSU2o4LWY0bm1TNmdGbDlRVXdFV3ZfQnNwTVo5dVZyYXVkZGNLdWVlbkU?oc=5",
    "time": "2026-12-20T07:00:09+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -2156,50 +2198,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObnlwZk9VTGJOSDQ4Nmo1VkNISkhGb0xVSWtrUWlIdFU0Q0VVSjJXSERhd01hUk5hWS05bHpPWVdVSFhVSWdaVW1ZOWkycUJnRkEyX1Q4T1NuWjdqb2VHWUo1dXhQVUVhakozWjllellKcWlteHAxS21ZNmw1RkN3TW5MUGs2dmt4ZGlLaG1keldlZw?oc=5",
    "time": "2026-12-18T23:05:38+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "bef102995fec",
-   "title": "How The National Media Is Picking Steelers Vs Ravens - Steelers Depot",
-   "summary": "How The National Media Is Picking Steelers Vs Ravens &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPS2Q5X3J3dVpRSnZfWWFnODlfOFowak9vWXpuRUlYMnNjeHRwVW5yUmZOS185OC1nZlRFdXBnUWxid2ZIT1VNOTFXTC1yQnIwV3M5N0RBMzFLajRzd2k3SzdERXRSQk01Y3M2OTg0TUh0RmZEVzMxOHpsWThTOHhrcndDRGNvLVlqTVV3N0tzV1Y1YkU?oc=5",
-   "time": "2026-12-18T23:03:15+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1727003cacbc",
-   "title": "Ravens vs. Steelers Week 15 Picks & Predictions | Pittsburgh's AFC North Trap Game? - Yahoo Sports",
-   "summary": "Ravens vs. Steelers Week 15 Picks & Predictions | Pittsburgh's AFC North Trap Game? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQ3NzQlBtQUhWdjVOMnMxQVYwQjhLQVJUcGxya1RjeG5OOTU2aWV2dWNoY3UzS1RJeWdwNVVMS0lKdXVGYnpLVV8xdS1zWXRhS3BGcDJyZy1PLUd2SEk5RXVHUkhVRndDY0RfRWczT1o4dmRWQV9ibHhaWmI3Y2s0dE1ENFJLUHRk?oc=5",
-   "time": "2026-12-18T23:03:01+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6eb2a74b5690",
-   "title": "Biggest Factors in Steelers vs. Ravens Outcome - Yahoo",
-   "summary": "Biggest Factors in Steelers vs. Ravens Outcome &nbsp;&nbsp; Yahoo",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMUhuNmdUVkprUjd3dmt0bkw0eW5MVEkzUGx4YUZkRkx2TjRJU2FCWXRHYTlUbkZXZFZpUUhETDl0czhzY0dCTWlwMVVISUd6SkV3bjE2MUFwWU5xRFZVaGFTbVlYLV9sem9aNEtxbGstc0hpb3FseFpTd2hpLXVlazE1RGNUTTRmTEE?oc=5",
-   "time": "2026-12-18T23:00:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "081de8e4f331",
-   "title": "Biggest Factors in Steelers vs. Ravens Outcome - Sports Illustrated",
-   "summary": "Biggest Factors in Steelers vs. Ravens Outcome &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPZXIyZGhCX2tsdEVfZ3BSLW16LWE3cDFkRFNJZTZQODBYaThYUWtDbVhSQjhtX3ZWWHo3SHVqNlNoTEVnUmlEZGxQZVcxdk02dUhCc1JIZnk4Tmp0LXlqZzNQQjllQ19lTzZvc1pXaDVMWmUzRVpvNVFJLUdMclB1VzY4Wlp0bG5uMUt2emEtSG01b093bV82VnVpeUVQZw?oc=5",
-   "time": "2026-12-18T23:00:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
