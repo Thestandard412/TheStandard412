@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-20T00:55:56.576330+00:00",
- "errors": [],
+ "updated": "2026-12-20T01:49:08.514720+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "8d90368a2dae",
+   "title": "NFL Fines Steelers RB Jaylen Warren $11,941 for Taunting in Loss to Jaguars - Yahoo Sports",
+   "summary": "NFL Fines Steelers RB Jaylen Warren $11,941 for Taunting in Loss to Jaguars &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcU1QS3hpaG9KNnNoT2NwTDFIaGVkRGNJcXdQdkpnNFRSNHc5Wi1iSWp3RlpKSC1TM2I2Q3ZFWWJReHpqcEpHSGNtZTZEQXpSdXZDS3JCT1Jab3dTbTVrWXdqTVl5Z25UUnNJVll2N1c0WENWZHduamRGcTVjdmJLWlBGMTRaU3JT?oc=5",
+   "time": "2026-12-20T01:29:43+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "535eeb9b1cfa",
+   "title": "Pregame Week 15: Five Steelers Thoughts Ahead Of The Ravens Game - Steelers Depot",
+   "summary": "Pregame Week 15: Five Steelers Thoughts Ahead Of The Ravens Game &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYlcxRVo2aV9oaU5UcmFSSU9sUF8xZEI5LU5FeHFBVXNvYWtJU0JKRm1tdHZSN2tYTXFCRVg1TzAxTkxHN3dWVXJkZDd5VEV4bE1KR2tjMG9VWmJGb0lCOW1FdlpCRzd4cWR4clUtcVVPaURmQUhaMW9qZkl3Q2drb1p6Q0c2akNxN2s1dFpnWkd5b1ZWeVpnT3VnRkdRQUU?oc=5",
+   "time": "2026-12-20T01:03:16+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0ada769d3e8a",
+   "title": "NFL Hands Down Punishment on Steelers RB Jaylen Warren Before Ravens Game - Yahoo Sports",
+   "summary": "NFL Hands Down Punishment on Steelers RB Jaylen Warren Before Ravens Game &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNX2NEZkpUbV9hTFhuaWNRYUlXWVV2aldSSEZLWHl1U3poYXJ6VHc1WUJXS2EtZndaYkZ1cVVPTXV6eUR6TkdWdU51TXdGUGRDR2FyOE0tNHB6Zm53QW5BYXdBdDBlV2ZRWkQyNGwtQ2JVcmpBekdpTUY2WVRjS2JfUklPRnROWmR6NzZicnc4TDA?oc=5",
+   "time": "2026-12-20T00:32:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "e25e24f26118",
    "title": "\u2018Those Guys Have To Win More\u2019: Fittipaldo Places Blame On Steelers\u2019 Struggling Pass Rush - Steelers Depot",
@@ -36,6 +71,17 @@
    "importance": "med"
   },
   {
+   "id": "a3c34c8ce8b1",
+   "title": "NFL fines Steelers RB Jaylen Warren $11,941 for taunting vs. Jaguars - Centre Daily Times",
+   "summary": "NFL fines Steelers RB Jaylen Warren $11,941 for taunting vs. Jaguars &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UcElpUlV6WF96ZVhiLUY3RU5DLWVsb2hVMXNYb0VSQUZSZ0FQMzBwbG5USjFQNi1DWmZlSm9CcGRGSDNXOUlUd3ZhQUhubkJ3V2Z1b29kQ2J3a3VzU2tHdjRYNC16Ykk?oc=5",
+   "time": "2026-12-19T23:15:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "a0b5e2b2363a",
    "title": "Steelers Can Take Another Step Towards Franchise History at Home Against the Ravens - Yardbarker",
    "summary": "Steelers Can Take Another Step Towards Franchise History at Home Against the Ravens &nbsp;&nbsp; Yardbarker",
@@ -67,6 +113,17 @@
    "cat": "Players",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "8bb15b0b118b",
+   "title": "Steelers Elevate Michael Badgley After Chris Boswell Injury Update - Yahoo Sports",
+   "summary": "Steelers Elevate Michael Badgley After Chris Boswell Injury Update &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQXo4aVBaT1dnd3d1N3JhaDVUQ3VfVzI0STNSdWpZN2lWUFFuUWZnU1huekpRQ2RCOV9lR1V0NkxYU21tS2kxajU2ZlFtREdVdTRWbm5IUjl0dXhmUkpkY1ZGekcxNDBBS05PdElKLTRNdWlvTGx0ZGM5OVJfajN0aDZrV3pLdUFpUy0zQ05ua19sM3hQVlE?oc=5",
+   "time": "2026-12-19T22:19:53+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "f98b949cb898",
@@ -140,6 +197,17 @@
    "summary": "Steelers Can Take Another Step Towards Franchise History at Home Against the Ravens &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOV1VXZzBzZ3U4MTJ2alJra2V6RjBvWTBYUldQUUJoWHhkcnlZU1Z2cjZ2NUxYdEVVT29RaS1MWXBVQXpCM2Y2MlNJZmMzaDh5ek4yMDBZSHc5MEVZM2pCclNBRW5pZm1BLXlxcFJ3NHVwYmxjOE9kQ1ROLUtqU1RGS1ZabVpGSWhKdEtsRVVOdHlGWi1jejloZTVSaG5MdGU2ODlGVWZMQ0RmdEFMOHpTc1JR?oc=5",
+   "time": "2026-12-19T22:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6caaeebacc31",
+   "title": "Steelers Can Take Another Step Towards Franchise History at Home Against the Ravens - Yahoo Sports",
+   "summary": "Steelers Can Take Another Step Towards Franchise History at Home Against the Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUEpjYUR0WjJCZGZHMEpKSGczOENYTTBLTk9YN3UwVlpySHhuVFNUdU1HakVraGk5ZEhXVmFGUXc1bXZhaDk4RzVuTUh6U2FvMU96cTdkZGgxcVlvVVRpZWFKSTQwMzFjQzdrNEFfbzlmSmZFb1VoYVNZS01yblU0T0t5Yy13NUVtSFdkc3RadDZoc19TbkdV?oc=5",
    "time": "2026-12-19T22:00:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -597,6 +665,17 @@
    "importance": "low"
   },
   {
+   "id": "9e1a79e05121",
+   "title": "Eli Heidenreich Excited to Be Part of Steelers-Ravens Rivalry - Steelers Now",
+   "summary": "Eli Heidenreich Excited to Be Part of Steelers-Ravens Rivalry &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbnVOVEloNkY0MWtuZ290bDM0aFlfRjNGUGJiY2xWZjE2clBMcDlWZ3V0bXRPQkJQWkltSHdQNkZndUtMSWF3YWRxOVh2NzNrU1ZGV09rSXJGbTVxSDV0dGdzTjNkMjdOTWVfbHRmcFJMVWg0WmZJMHpIX1RSNGdRWW9LakV1cXY2RnhzNkdSQQ?oc=5",
+   "time": "2026-12-19T18:59:34+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "7d835cf64b65",
    "title": "Eli Heidenreich Excited to Be Part of Steelers-Ravens Rivalry - Yahoo Sports",
    "summary": "Eli Heidenreich Excited to Be Part of Steelers-Ravens Rivalry &nbsp;&nbsp; Yahoo Sports",
@@ -966,6 +1045,17 @@
    "source": "Pro Football Network",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1NNE9adF9qZ0pSbUpjYkR5UWlqcl9qNVJFU0FMTWVMRHJDVEM4cFkxZXVMcFplMl9jYmRYZVBucVFYTHFXOFpJQ1BJNTlndm9fVkZTQWVZb0VjMUN4YXdFa0pBUQ?oc=5",
    "time": "2026-12-19T15:01:55+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0685c4469fbd",
+   "title": "DK Metcalf's blunt honesty is exactly what the Steelers offense needed to hear - Yahoo Sports",
+   "summary": "DK Metcalf's blunt honesty is exactly what the Steelers offense needed to hear &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNcnJsMHQ5WmtOU2NydDc5Zy1rLXlWd2VBTWlHSkpXbFowUVJyekNyMVJoYUxWVjViMWJBVDRRejBzWTBGR3REd3E5WVZqeGduOUJLSUFNU3JyenBNaElvNmVyOEE1TW5ZaTlnbHJjV19XdE1oUHU2TmQ0bVBmX0JVQXM1Vk15RVRoNVdEM2ZwZw?oc=5",
+   "time": "2026-12-19T15:00:05+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2113,94 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "44186cded56d",
-   "title": "Steelers Give Bad Injury Update Before Ravens Showdown - heavy.com",
-   "summary": "Steelers Give Bad Injury Update Before Ravens Showdown &nbsp;&nbsp; heavy.com",
-   "source": "heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPU3FYeFlGc0lkQUVCUUNXYVNGZ29EOGx4QmdhRGw1LTgzQmQ2TlhPbkNzVE92VUd1aW42dGNnNU5oY1podkpwOG01SXlmU1Bqc3pBNUgyYzY1YkZuWWlKRnpIQW8yalBiNFV0c3R3YWVCblJBdTZETmdDSnJUZ3BPZXBWUzFNMXBMTmxDblg3MzlZWWMydmc?oc=5",
-   "time": "2026-12-18T21:39:22+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "833009e08e7a",
-   "title": "How to watch Pittsburgh Steelers vs Baltimore Ravens NFL game LIVE: Steelers aim to maintain their playoff push and home win streak, online streams, TV channels, and kick-off time - Goal.com",
-   "summary": "How to watch Pittsburgh Steelers vs Baltimore Ravens NFL game LIVE: Steelers aim to maintain their playoff push and home win streak, online streams, TV channels, and kick-off time &nbsp;&nbsp; Goal.com",
-   "source": "Goal.com",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZ3g2aEduOHozQVpaT09TaEpaSFV1eTMzY0drQXRJZk1JVUVaRzNVMWFBWEVPZExIRGFPVVVkYmc4NWFZR0FKckpWTXdKOXFuY3VfS0o1SlluYWV6MnNYZVIxbk9pVkFsUGpWOExqU2dUempvWWprUXRONUN0OWJQUW5wQWpMM2N5WWJwdkRhZ3JLNFZvb2s5VHBZSk5LeFdkYVhyMWhuakpfd29Pam1JUnk5a3g1cG9Nc014djlKbXBIZw?oc=5",
-   "time": "2026-12-18T21:37:28+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "83a61c9c39bb",
-   "title": "Steelers Throw Out The Records Ahead Of Latest Ravens Battle - Steelers Depot",
-   "summary": "Steelers Throw Out The Records Ahead Of Latest Ravens Battle &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPMlUyd3kyd3ZKSlBpWkwzMUw5Y19iRTJsYlNpMXZQbnVlY2RlUXY5QUFsUnhvMzBiUURhRFQ4ODhHa0dma1U0OERJX1hkTmxGTDNqdXFtbXZJbjhSM09DdUNKdjhGenZxSEVmX2JrNTJJblQ4LVI5cjhfMWlOS19YNWo2NkFyQ0pPQ21FaGstektQZENoR2t1Z1JDcw?oc=5",
-   "time": "2026-12-18T21:33:27+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8a8d5bcef920",
-   "title": "After Steelers Bring in 3 Kickers For Workout, Chris Boswell Appears to Miss Practice - Yahoo Sports",
-   "summary": "After Steelers Bring in 3 Kickers For Workout, Chris Boswell Appears to Miss Practice &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQdldONW9OYzJUTlR6VmtoZ1c2UW8tV2dlakY0TDZkNFM5b3FMNGN2NGNaQVJlVDNFeWpFSnZKY1NzRlQyNndmdkh3Wnd3QTc1WWhnbHhnbkFqaXRHTk5rc3NjS2tjSk55a0otS0JkcFhMcTRMd1JZdy1fOXpqa0Q0cFJKYkhHeXNYQXNzLVJR?oc=5",
-   "time": "2026-12-18T21:33:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "22f5fe9717df",
-   "title": "Steelers sign K Michael Badgley to the practice squad - Yahoo Sports",
-   "summary": "Steelers sign K Michael Badgley to the practice squad &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbFp5OGpYa3k1X2NXX1dnQWNITHBuMGZFdjZ0ZnpuTUEtZ04xOFNkX3o2ZS1HWnEyaFUxdWRMOGFyT2VuS1g4XzdKTUpTTzlldDhjMEdXTXZzNGNGQU0xMmU3b3lWQ3duM3dkV0xNSnBjeFp3QUhoREphMUtxX3I0X0JQZmk4Vkc3STVrUA?oc=5",
-   "time": "2026-12-18T21:31:19+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "fd76ce115f14",
-   "title": "NFL analyst predicts bad news for Steelers in Week 15 - Centre Daily Times",
-   "summary": "NFL analyst predicts bad news for Steelers in Week 15 &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oaWJ5eFRuaWlyamNfVHhKQU5fb2UtSlJ5MTR4V0NQUlNkQmhEUGsxWGFxTy1NVnR3UTgxbnE0eDhocThfb19rbi1XdzBYaFF4MXBzQ0luaWxWZ2tzQXVlWFR2RE9VNm8?oc=5",
-   "time": "2026-12-18T21:30:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ee3bfeadb8a5",
-   "title": "Ravens Face Steelers Twice in Final 4 Weeks With Pittsburgh Holding AFC's No. 7 Seed - Yahoo Sports",
-   "summary": "Ravens Face Steelers Twice in Final 4 Weeks With Pittsburgh Holding AFC's No. 7 Seed &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQd1lNWjlqU2o1YVNiV2ROSlh4OEh4OTY3WlE3MFVacHhMcVJhajNMZGFGQkhndTRxTmhlZC1kbUhxaDdjRk1xMjZjM3IxeVNOSmJuUzZ6ZzhtbEExSWZ4Qk5sZWZ6b2tpeDE3V21teGh4Zkk4SU9mLXNfVVItRHBkTVlNSU9CZUxDdzJacVZR?oc=5",
-   "time": "2026-12-18T21:30:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "12cc11075388",
-   "title": "Steelers sign kicker as Chris Boswell deals with back injury - Yahoo Sports",
-   "summary": "Steelers sign kicker as Chris Boswell deals with back injury &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOOXAxTG5MRlphY2h5WHM2SEZXOWlwSGZtTmV5OXY4QUY3YVBna0h1MkxUdGFDYlA4djYzLXQyR2FVY3JhdnUzX3dlckZEM0xjb0ppTHlzV09ySFdOakNXSTR4M1dNVVpVNkhKU1JPY2h2ZDBpSm5RNUl1TEYxSzRSVDVrdFdfbllGRDdPSHBQaEk?oc=5",
-   "time": "2026-12-18T21:28:20+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "high"
   }
  ]
 }
