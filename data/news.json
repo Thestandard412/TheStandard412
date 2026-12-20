@@ -1,15 +1,202 @@
 {
- "updated": "2026-12-20T22:48:24.196134+00:00",
+ "updated": "2026-12-20T23:43:43.530024+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "2e7764ffd442",
+   "title": "Neither victory nor defeat: Ravens' playoff hopes end after tie with Steelers - WMAR 2 News Baltimore",
+   "summary": "Neither victory nor defeat: Ravens' playoff hopes end after tie with Steelers &nbsp;&nbsp; WMAR 2 News Baltimore",
+   "source": "WMAR 2 News Baltimore",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3lSRGx5T1hzc0pFekMwaEJEQ2Z4ekFtNEI0WHpwRDg2MS04WTBoTW9sX0VONW1lQ2l6TW9zbTZqSXlDMWtiWlBUc2hHM01UYVR6RWdrbXhNd3VIbnZUZ3k0MklrblFrVVlpV1A4ZjQtQjhvU0hraXAzUFRjWXNOUVJfZjZENzVBOGJRZVJzeW1tV0VsYUdCeVFBaDBvdVh1eERESVBjRzE1eUpD?oc=5",
+   "time": "2026-12-20T23:36:08+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9c435bfb5055",
+   "title": "Steelers Now Postgame: Steelers 13, Ravens 13 - Steelers Now",
+   "summary": "Steelers Now Postgame: Steelers 13, Ravens 13 &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9xeVNsRm80QXdTazNfVDN3dXdwZGlEaXhkdUNFdkdEdWFmR3BYcG1Zai1lc1M2dTFyZTV2YllVWkVIckZvZ0xVOWJ3MnpidDFnSUp0QVgwSXN3Ym9RTi1sNlJwVWF0aDFBNEgyY3NUT2tOYlhGU2xF?oc=5",
+   "time": "2026-12-20T23:32:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "49df681507a4",
+   "title": "Steelers star RB says what many won\u2019t about the team\u2019s struggling offense, and the answer stings - PennLive.com",
+   "summary": "Steelers star RB says what many won\u2019t about the team\u2019s struggling offense, and the answer stings &nbsp;&nbsp; PennLive.com",
+   "source": "PennLive.com",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNVk9pQTl6c0U5R1ZBRUVmVUpuNTFpWFlhVnlyelN0YWdwZDBnQ0Nxb2x6cWVfaXZhRmg2X3diQkNZb3dvdG0wejd5dHl6QTNBWmVfaVVsS2FDNi1vSzh2cTV0Zlc0cE4xYVFWU1BIUXQ1Rmh3ZVpNUDRGOFdQcXFwZ2x4eDROY3JObkROdm4zbHpENmJSbWZ0dGhEUExOT2dxTVlSMlBwT1BablRZamZwR3M5VjBTTnV2Nmw4aDVLc0ItazNiQWo0MnkxV0IxUDBKQnpQVC1Qcw?oc=5",
+   "time": "2026-12-20T23:28:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0aac134f8ad6",
+   "title": "Eye-Opening Stat Revealed on Steelers\u2019 Struggles vs. Inferior Opponents - Steelers Now",
+   "summary": "Eye-Opening Stat Revealed on Steelers\u2019 Struggles vs. Inferior Opponents &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWW8wVkh5Tm9VNzFtbTc4TlVQdUNFUlVLcEFnZnJyZjNScHI2V3c0LWxuNG1mb1FXODdaQ0VJM3JocjlGVFh3SHh2OE0xczR2UjhMRjBhczlna1ZSZFRMZzJid3E3QkdFWlQwaGxsVmU5VndiN1JJWjkycFdFNkFFSV9tYzNzeEhEbE5TVlk5MXVJSTRPNjVHNHp3?oc=5",
+   "time": "2026-12-20T23:27:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1911a0d1747e",
+   "title": "Steelers RB Jaylen Warren calls out poor game-planning after tie with Ravens - Behind the Steel Curtain",
+   "summary": "Steelers RB Jaylen Warren calls out poor game-planning after tie with Ravens &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNODJCTXBUMURybnZEZGk3NGJTZWQ0SWE5TDI2YjlnN0FGNUV6Mkt0TXVuOHlYYWljek9fclI4eUM3aEgwX2V1RzB5OU1FZ2lPeEhQSjNfT05McTdTNnJZRFF0R3ZvTVliNWVuSXREMjJrS0lMWWx6NUdKcEFZVU5nQXduSUF6N085LXdzXzh3RlZpd0NacWV3dHdvQ2kyUWY3ekRfX296cU5ITzF6VkRRaTgzbm9lU2J5eTV1dUliZ2d4NHNQSU96MlhnNlNGbHZaVkdFemRINlFJSTBiX1lj?oc=5",
+   "time": "2026-12-20T23:17:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "927a910461f9",
+   "title": "Pat Freiermuth Seemingly Calls out Mike McCarthy After Steelers \u2018Embarrassing\u2019 Tie - Heavy.com",
+   "summary": "Pat Freiermuth Seemingly Calls out Mike McCarthy After Steelers \u2018Embarrassing\u2019 Tie &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTkdIdDFab2pTWkhQOGxLM2doNGpSekxETEZvTEJYVmtaZUtZb19uTTRRaE1YWm5GejNkeW5rd2F3V2tzenhGOENjLVVMOElNRzVHVF94ZHRzSmJYV1RRbzhJcUQ4N0RSZ0drdnRxeVg3RnZJaV9IU2N0ZHVrazJZRmdtM1dXWnluRVNwMGlTY0wtWHVjSDVn?oc=5",
+   "time": "2026-12-20T23:17:04+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4a3623c261ef",
+   "title": "Steelers\u2019 T.J. Watt Fires Just 2-Word Response on Ravens Tie - Heavy.com",
+   "summary": "Steelers\u2019 T.J. Watt Fires Just 2-Word Response on Ravens Tie &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQN1lXVFJ0TDI1Q1ltSVExNUZKbnJWWENCWlFRRDBoSWhsdmVGRXdNS0xSWVd4eURsMUxqV1NKdXFZZF9RRmVsUlIzcElkTk1nZE1KOXRITFZQdEdrLWtzUnZ1OC03YjB1aWlCX3F4VFJVelVkUGYyb01ycklOV1lMNEJzS1dfOFRNNExSZnd3?oc=5",
+   "time": "2026-12-20T23:16:13+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1263bbf329ca",
+   "title": "Steelers get concerning injury update on $72 million defender - Yahoo Sports",
+   "summary": "Steelers get concerning injury update on $72 million defender &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPazlyUjRwdTM2MllNZFdQSEx4Vk0xbDlJYi1CdmxJTHY0XzNFb2dFY2U0bVdNOFltRHRXYWJsZDRDM2ZBTUlFd3Bna0ZDMHdieERuNldRWHhMeU9EamQ1eHJjMjBpTklPVk5aU1FZS2pwbkFMOUJFWWQ5UENFQjFNbFlhNFdBOEZfT1pBNk9rbmFvMk5P?oc=5",
+   "time": "2026-12-20T23:15:21+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "f91d04bb40dc",
+   "title": "Steelers\u2019 Mike McCarthy Pushes Back on Losing Locker Room - Sports Illustrated",
+   "summary": "Steelers\u2019 Mike McCarthy Pushes Back on Losing Locker Room &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbjkyRDRZbkxMVTZSQm93dkNISDRGdUFjT1ZJbGFyTTZNOWtGdGZzOHM5X2Z2bEpZNkQ2Wkk5aWpfZ1FGbU1lMXBrS0loQmo5NktZOWhtR3dnVlNkcjZDa3JSX3BmSnNKVEFhcUh2ZjBqb2FuQ3A1S2JQNmRrSjdJUVZ5ZmtRVkFhZmNMVWhxVjNaOGVfcWdrRFk1dVkwUG81UGlz?oc=5",
+   "time": "2026-12-20T23:02:22+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a4cac7517d64",
+   "title": "Jaylen Warren sees \"game plan\" and \"culture\" as issues facing the Steelers - NBC Sports",
+   "summary": "Jaylen Warren sees \"game plan\" and \"culture\" as issues facing the Steelers &nbsp;&nbsp; NBC Sports",
+   "source": "NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPV0tZV2Zac28zN3JWOXVRMm5RNzY4VDg0ZWpqZnJIYWFtM1U4MVBHVHJsT1dLREdFbE02ak05eXh5QkhEeXFNV0d6Nzg0NWEwbjJYQkJ4SG1NWUVVdzJMaVp5Y2xISkZKd215dE5ycTRfcFhyY3Z1NzdaLVdWNDVsbHZkQVBHT1hjZlhNeG9OZFRMNWczaDM4UWt4Tkg0QUVkUXNSOXB0Y1VHaXY3R19FaTBQUkdOSTBxRGxxZEhLMlBWVzVSR1FGTEJydDQ?oc=5",
+   "time": "2026-12-20T23:02:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "18bd32af186f",
+   "title": "Watt is Steelers Player of the Week - Steelers.com",
+   "summary": "Watt is Steelers Player of the Week &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE54V3I0RXgwRmktekowMlctaHNsYW83VnVPNWFrMGtjVHFYc200NHZvRFpJZmRXVU1qWHZtVDNJRDdHY2xRU2NBRlN5YzJGaFpRVUxSSWstWkNPM2ZDRncyYTNBMmdjN21YVUVDTXZKZ2dKcVU?oc=5",
+   "time": "2026-12-20T23:01:32+00:00",
+   "cat": "Players",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "74c81e2d0741",
+   "title": "\u2018Game planning, culture\u2019 to blame? Post-Aaron Rodgers, Steelers limp toward postseason with no direction, no juice and no hope - Yahoo Sports",
+   "summary": "\u2018Game planning, culture\u2019 to blame? Post-Aaron Rodgers, Steelers limp toward postseason with no direction, no juice and no hope &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQb1BVb1VGdnkwdnVjeEViVE5leGVFSDExM3M1Qm9kTzY4WXZ1S1E5Q3hJYlpnSU15SjV6WFBEOHJCZnY0aXZ5R1NNRjB2NUVQb0dTMmZfdnlJZTZSaDdxbjFuWWxHOGstUFhXTXBNWmUtTWZzbjBnNTYtbG95X0JiTDlHMjIzZ3JkYlJrRXlrSEtReVFlTUFPTzc5MGhZeXpnVEh1R2M5UGFjQ3JnbUl6OEZLY0lBc2Q3R1I2YTlFUzZDdGREOHk0a2R5Y3RXOUdwVmJsck1IalRSU3RKYlRDeUJIZnBuaWhLQWE3aGJfRlZlY3NySDZzRm9yM2JicWxXTUE?oc=5",
+   "time": "2026-12-20T22:58:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7c1ba8cc46df",
+   "title": "Steelers' Mason Rudolph confirms injury after tie vs. Ravens - USA Today",
+   "summary": "Steelers' Mason Rudolph confirms injury after tie vs. Ravens &nbsp;&nbsp; USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQkwxbjZab0cyQlhjY2tEZFE5b1BBa2E5ZDcxZmUtelNqV2FCQW9RMFpMbnhnajNucmtRSTc1UFNPbHo3TXNoa2NBV0otNFlrSk53YlVYUXlEamt2Rm5jSXJLVzJqQTZvRTVHT1Y2Smc5LWpOYTBNNkZ4eTBGb3hrWllMX3hCelIzY0N2RENzV0tjYS1vQ0I0RkZ0Q2pkZDNlMGRVWVNIRDBQejl2SUtMbEx1OXl0V2YzcmhvSGlR?oc=5",
+   "time": "2026-12-20T22:56:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "38b71b0c0083",
+   "title": "Will Howard Reacts to Nearly Playing for Steelers - Sports Illustrated",
+   "summary": "Will Howard Reacts to Nearly Playing for Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNNUpkTnlTN2UzbU8xWC1ZOEVfZUhLcnBqU1F0aG53Vm90cnZaT0cxeWpkQnBULWEyTTVOVFBDNmtVNFJWaTdBZ25hOXhUbExTeVNyQkFXSkJEQzQ3VzlMWEJDZ2JfWGRzempFb0hyRmE3ZUJta0NYVHAwOGlQTHgwZ3pKVDZneGstT1lNRlROa2NUdk52?oc=5",
+   "time": "2026-12-20T22:48:24+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f8ec469d1040",
+   "title": "J.J. Watt Sums Up Steelers-Ravens Debacle With Six-Word Reaction - Yahoo Sports",
+   "summary": "J.J. Watt Sums Up Steelers-Ravens Debacle With Six-Word Reaction &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPanY3bXo4RThBMXV3ZVdYU01FWS1jZ2hoY2dIeEppYm1FN25KQUo0dkp3UTRPbm1zNVhMQTNaREZETm1BQmxkdjdnX3dMRS1DX182WkJtZHg4UDNBODBhSTZSMUhfN1FNN0ZQemdOSXh2UHhoaEFjMDB1NDRYYVNCMw?oc=5",
+   "time": "2026-12-20T22:46:41+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d977f35c7b47",
+   "title": "T.J. Watt Has Blunt Reaction to Steelers\u2019 Tie with Ravens - Yahoo Sports",
+   "summary": "T.J. Watt Has Blunt Reaction to Steelers\u2019 Tie with Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmgwR3JTV0VTZ3FPR1hEX1BwSk9sTVNwRERwb3NtM1pmS3gwMVNRS2ZVNFVSSVhNellUUVRfV2Z1djBVU2tQSXptS1Bnbm8xLWdOcGg1TzBVcjNFSHJaY1FhcGg4YnJOSXVqVGR2Z1pIZ08tazRfVEN2QXNjMUF1VmZn?oc=5",
+   "time": "2026-12-20T22:46:39+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "f35c8e25c471",
    "title": "Steelers stock report after 13-13 tie with the Ravens - Behind the Steel Curtain",
    "summary": "Steelers stock report after 13-13 tie with the Ravens &nbsp;&nbsp; Behind the Steel Curtain",
    "source": "Behind the Steel Curtain",
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem45ZFBmN3VqUWxKTDh0dUhWZFBHc2VJT09mSnB1RjJXc2RFVTBVTzdyWGZOVG9FMDY5MjFTR213a25ZdEFSRjB4LXkzQzBmTTlENWltOTdRdlpVNWxZUzA5dzl3ZUQzNEhqbEY4eVVOWHc2NzNZOXloQnVPS2d5Y2M0WDNPTjFRVEQ4SWpWcHNSTVY3YmtoNzJZcmNvbExhTnNLUVhWVldfNk1JRm1BbDREcFlUMnVIbTRkdC1UM2MybjV3eFE?oc=5",
+   "time": "2026-12-20T22:45:52+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a656e5f768ff",
+   "title": "Steelers stock report after 13-13 tie with the Ravens - Yahoo Sports",
+   "summary": "Steelers stock report after 13-13 tie with the Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUXJPakcyOEVRNkVZZkVKam5BME9KMWtQU3J4ZWlSSnNFVjVFQzJ0RzU0NFlWcExHd1gtcDN3OHBudV9jd05EWllqVWJMR3pISFUtY2cxbmRDbmgxY1RsNkNEMWtNVU9aV1QtVWwwU2ZuRkZfRUVXUnBJUEJEVEZPMnE4LUFZbjg?oc=5",
    "time": "2026-12-20T22:45:52+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -23,6 +210,17 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVlGbjJrZ25iZVVmdngyZ0pXOTZROXJmLXRPblA5V213UktGZC15YkxjQzFUXzdCbFhzekhfRlNabWdwUDc1M0psQkFtVm56T1NwTks4c21uWjBmdEZjNkZJT01kNkZzV2ViUW1TdVFGeF8yUnRSVGxlNVlJS1ExMEZKNWhiekRrTUJ2c0dWMDBoTms?oc=5",
    "time": "2026-12-20T22:43:31+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0a1e0e720a86",
+   "title": "Jaylen Warren Takes Direct Shot at Mike McCarthy After Steelers\u2019 Week 15 Tie - Heavy.com",
+   "summary": "Jaylen Warren Takes Direct Shot at Mike McCarthy After Steelers\u2019 Week 15 Tie &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTmdnQ0l6VmVVX3VXYmRWV0hBelE4eHRIQ2VXSG81aFgya0VjclEtcHRWQmR1S0tqTEgzMEdOeFNKeXczT05oNWZCYThLZFlLQXRKQnViYVhxMHZ1OHpld01vNUh4c0RITGpUSFBHSy1BQ2dHQnZ4YnJGNEJPa0hiVVlCSzUzcjk3MFB3R29KMFBKOXc?oc=5",
+   "time": "2026-12-20T22:42:18+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -49,6 +247,17 @@
    "importance": "low"
   },
   {
+   "id": "d792091dfe79",
+   "title": "Steelers miss opportunity by tying Ravens - Reuters",
+   "summary": "Steelers miss opportunity by tying Ravens &nbsp;&nbsp; Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNY1BGcjNZY1FmRDhvZ3ZZV2RKdTE5SDVfWEhndnNmUTN4N3dGUzhITjVZai1aTDlsRGFGU05vZmlBdDNIRzBVbEMtblR2d3NiMjBBZXJxLXAtbkhmMzQ4RDR2T0ZJOHM0am1CeUlBSWRNREl3UnZKWXl5MnNlWUdjaEZVS1R4U3dwSkxsa2ZlMC1YQXJFU3hFbg?oc=5",
+   "time": "2026-12-20T22:35:17+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "b2f07692c1e5",
    "title": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie - The Guardian",
    "summary": "NFL roundup: Panthers expose Bengals; Ravens and Steelers settle for ugly tie &nbsp;&nbsp; The Guardian",
@@ -60,12 +269,34 @@
    "importance": "low"
   },
   {
+   "id": "ee11918c7588",
+   "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - WHP Harrisburg",
+   "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; WHP Harrisburg",
+   "source": "WHP Harrisburg",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOYjJCbkFHSWdoaF9GM1g4M2tVUl8tV21mRUtqVmxhNEpLVkRoZ1JwUFdPeXdpRWNldDFWeHN3bUNxVXVqZkVvUFZ0TFFLMTlRQnM0WFRSVDhHU0N6NlVFUFlFLUlLYUlROWdqUU5NNVVlMHRrUzRmdUV0U2hvUWRzX05mU2NEYXA0b3YwblBQSTRFeTc4RUE?oc=5",
+   "time": "2026-12-20T22:32:12+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "8f764d6bc36a",
    "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - Butler Eagle",
    "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; Butler Eagle",
    "source": "Butler Eagle",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPRF9PbjhWc2dObmhTZGFtWDQ4QlNqa25rQm5mVGl1N3ZueVhPZ3l3b1VvVThJbENPbXdMbi1relpUUkEyTkxXUU5XbDJrTzBMNjBreFIxSXZnTU9IenU0dk1ZWjJLTUVaVFY3eldSZW15RlNZQnZBM1I3dDQtMWZZd29mYS04U2hlSHRmNElVc2hTVzRLbW01cVp4QkZGdjQ?oc=5",
    "time": "2026-12-20T22:31:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "cd27dd957c67",
+   "title": "James Harrison rips Steelers for not playing young QBs following disastrous ending vs. Ravens",
+   "summary": "Pittsburgh's offense hasn't generated many points with Mason Rudolph under center",
+   "source": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/nfl/news/james-harrison-rips-steelers-not-playing-young-qbs-disastrous-ending-ravens/",
+   "time": "2026-12-20T22:30:07+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -88,6 +319,17 @@
    "source": "Sports Illustrated",
    "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQLVczalduYURIU255VEs0aDFMbjg3NkMtWjg0U0FaS3ZCU3lzY2lTYVNXRW15LWFlVkRDNXNZemVxbkJqVlRWb1FWTzMxeVZBUUMwTDRmVVJWVkw2NmU4S3R4XzM0WmE3QVhKZlhLbGtxOV9MbnhqbS1jYXVwQTgwdGhBekkwWDF6RWF6SkMzWm1yNGwtV0RoWFcwVkN4V0t1ajlvMWhOSHZoUVZnXzBfRXN2Vk1HR0xMWVE1RDBILXNJVkF3YktFMVh4QkZ3ZUxUZzlPaHhlOWI5VWdhSkdfVkxyWE5qUHJ5dkNPTnVR?oc=5",
    "time": "2026-12-20T22:28:58+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fc253def854b",
+   "title": "Flat-out angriest locker room I've covered on this beat. All about one thing. All about one guy. - DK Pittsburgh Sports",
+   "summary": "Flat-out angriest locker room I've covered on this beat. All about one thing. All about one guy. &nbsp;&nbsp; DK Pittsburgh Sports",
+   "source": "DK Pittsburgh Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaTlwTEFrS1JzQ1dfMDI0ZG44LUc0aGxrTUVGc1hRemw5eUtOMlE0Q25fWjJMclNoX0JVbWhrdzE1NkNFZ1lLUWNzV2R6ME1heGQ2SUlEc2szU19USWVmaEN2X2ZhQWt1US1TTnVMZEdLZTNqR1J0UU9TYjFyekVnekYtUkw4bmV2YzFhZG9hdmFPSzFpQ3h1QUxjZzM?oc=5",
+   "time": "2026-12-20T22:28:47+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -159,6 +401,28 @@
    "importance": "low"
   },
   {
+   "id": "70e65c8ed8b2",
+   "title": "Ravens Tie With Steelers in Overtime | Game Recap - Baltimore Ravens",
+   "summary": "Ravens Tie With Steelers in Overtime | Game Recap &nbsp;&nbsp; Baltimore Ravens",
+   "source": "Baltimore Ravens",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUl6X194SzNTT0NsOGV1cGNDeEE3dEJ5YmZISEJ6MkIwOHJNVlpxYWMyX0ZyRnNGVldBZmdQanJkSlB4NlVTZng4T3RqMGViTm9XM1lJdFg2R1lQWXNfOXJmbnoyN3hkaUMyMlI1X0FENDVwVG42TFFnUE5oZHh5QmFuVlFQUGs4a2Rib1BYOA?oc=5",
+   "time": "2026-12-20T22:11:32+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "03ecae189824",
+   "title": "Steelers: 3 Takeaways in Brutal Tie With Ravens - Yahoo Sports",
+   "summary": "Steelers: 3 Takeaways in Brutal Tie With Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzJIaGxWazctQjFkb0ZSTXhwMkRla1FfZ0NFaDc4M1VadjdkcEc2NDg3LW5ZeXB1MW1aTmt2YXRhNnN0Wk14VHk2WGpFTFpjVjZPbGpnZFRyY3YtZHpMN2JjN2U3OFVOVGNtUGVRcy1QQUl4THJSWWpkbHMycHEzSThnc1V6emlyQWFxMA?oc=5",
+   "time": "2026-12-20T22:10:30+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "f4e4fb737a0c",
    "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - CBS News",
    "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; CBS News",
@@ -177,6 +441,17 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOLXlya0l3dmpjOVBDQkl1Y29MaE9LUWE1Zjg4UWFOR0dvS29hZ3VILVQtMXhXeXdPVkZyZE54WGlxMjVrOUozeVEtU0c0SjZ4ekdUejN6dndxSDZ3MVNLYnY1TVlhajNhZUxDV01sdGFXdXptSHRyTDNZV21Zck5yX0VaU2lUSmNpWnE2aUQ5cnRVN25ZUndGeQ?oc=5",
    "time": "2026-12-20T22:03:17+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2ed5acaff9a8",
+   "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - kare11.com",
+   "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; kare11.com",
+   "source": "kare11.com",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQdEUwMkpHV3A5ZWY3YzBBazlGVEZaOG5hT0ZUbUJYX01GX3RqT0FmNWpvMEdnTUctd2ROYmd1YUh0SjdnaHlwQUVYUU8tLTBjVzlpbHJReVQ2ekNqUE9UMlAyVWdRMjdKbnVwY0RxZmRFLVhFdGNmcDEza3lEeU1aQXZ2a3c5OE5XSVNsVXFteFlTZG9XWUVRWHVkX0VkbGNzazNBQ2lGNzZsYlB2QjUzckZFRWFSMVNBanc0bTMzR0c5RlVxbjE3dUMwbFRtVWxhWlhLNlZ4YW5YTkZScWJCOGZpZ2JYUy1vTlZpTFEydld5dw?oc=5",
+   "time": "2026-12-20T22:03:02+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -247,6 +522,17 @@
    "importance": "low"
   },
   {
+   "id": "81c66554da03",
+   "title": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap - ESPN",
+   "summary": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0ZE5oRWhmTVgwYVozSkpQU0N0V3RWZExUeVRGZUtYaTRpOGtSRG5CQzdINTZuNnhKSk9rbndpSUgxVTNpb2pjb2xkZjQ2OXd4V0JVeVRFSUtMNXR2TXc?oc=5",
+   "time": "2026-12-20T21:56:33+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "69a4fdd3f674",
    "title": "Stagnant offense sinks Steelers in 13-13 tie with Ravens - WPXI",
    "summary": "Stagnant offense sinks Steelers in 13-13 tie with Ravens &nbsp;&nbsp; WPXI",
@@ -302,6 +588,17 @@
    "importance": "low"
   },
   {
+   "id": "59c195d4bae1",
+   "title": "Steelers vs. Ravens takeaways: Ugly tie, clock blunders mar Week 15 - Centre Daily Times",
+   "summary": "Steelers vs. Ravens takeaways: Ugly tie, clock blunders mar Week 15 &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1RXZfOW5CY2R2M1V3UllyV3k4eUd4akNiQzVsNjU3MWJCeW1RSC0tNGRJS1VOWnMybUg4T1RIQnNFX09LUXA1RW5BUTUwWUgteHNyZWdlNnBHNkhPZlh6S3hCalVTQ28?oc=5",
+   "time": "2026-12-20T21:50:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "05af8575b1c1",
    "title": "Stagnant Offense Sinks Steelers in 13-13 Tie with Ravens - Steelers Now",
    "summary": "Stagnant Offense Sinks Steelers in 13-13 Tie with Ravens &nbsp;&nbsp; Steelers Now",
@@ -353,6 +650,17 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVGJHSHpxTXR5Z3gxVlVGYk14YnhyYzV4ZzlyempScDlDZ00xNGw3RTN1dnhWbXROSzI0REt6ZTdHWjBBc3JFQWpaOGpnYklidE9GMFVvQTBLdG9USkVaSXR1cjlWQVY5SldsaHFBeVc5OVE5TEczWjRLZVdPM2Q4ZQ?oc=5",
    "time": "2026-12-20T21:43:18+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "edf98d4185a8",
+   "title": "Ravens-Steelers ends in tie after scoreless OT - theScore",
+   "summary": "Ravens-Steelers ends in tie after scoreless OT &nbsp;&nbsp; theScore",
+   "source": "theScore",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObktTT3NyVU5uM2JxWUdmaTViY2UyRUwtVDVrSXA0cXNwSmI2MGh1b25TQ1NHcjRtWW5ZVnVtLURwOFcxbTNFUEFkMElpUHcxTkdIbjkwaC1SY3M4dDlVWDlzcy1uM3dGVlpuTTMtYkV1bzRSMFJrUW9vcjhtb1VLbDk4emxUZVVTQUNSTTBRVmtCUQ?oc=5",
+   "time": "2026-12-20T21:40:37+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -819,6 +1127,17 @@
    "importance": "low"
   },
   {
+   "id": "41340f95ca2f",
+   "title": "Jaylen Warren sees \"game plan\" and \"culture\" as issues facing the Steelers",
+   "summary": "Steelers running back Jaylen Warren was not happy after today's tie with the Ravens.",
+   "source": "Pro Football Talk",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/jaylen-warren-sees-game-plan-and-culture-as-issues-facing-the-steelers",
+   "time": "2026-12-20T17:59:35-05:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "087abad629da",
    "title": "Steelers K Chris Boswell out, Michael Badgley in vs. Ravens - Field Level Media",
    "summary": "Steelers K Chris Boswell out, Michael Badgley in vs. Ravens &nbsp;&nbsp; Field Level Media",
@@ -1080,6 +1399,17 @@
    "time": "2026-12-20T17:30:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4f81255a115c",
+   "title": "PREGAME PHOTOS: Week 15 vs Ravens - Steelers.com",
+   "summary": "PREGAME PHOTOS: Week 15 vs Ravens &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1objdsSGFTTHg3SlFDdnZlSnRCRXRlQWo1QlVkLUVHU0xZdnYtVGVPNXlNTGxWWXIxQldZOFd3WURvWVhQTmlraGpqWWlJNW5NcXRhNlk2Y1llTzBMSkdLT0FsYjRvRzczQUU5bWQwUFZQUQ?oc=5",
+   "time": "2026-12-20T17:25:54+00:00",
+   "cat": "Game Day",
+   "verification": "Official",
    "importance": "low"
   },
   {
@@ -1871,336 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdDkzS2lINjdPVEpWS3Z3Y1pQUE1tZ2hpdXZvY2lJVDlmcHZTcUZkY3F2aG94SlJKbDgyRXN0bzhpM1dBQm5EbHM0WE95V25yN1dNRWFka0RuLWVCNzB4R0FrZzRETlNCMHhvZ3NhUEhuNU1ScmlpVWRrWE1qVDl2ekhOOUVkRW5fcjJneV9LaHI4T1FhUy0za041RV9EZGc?oc=5",
    "time": "2026-12-20T14:43:11+00:00",
    "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "44da4405e111",
-   "title": "Mason Rudolph 6-yard TD run gives Steelers 10-7 halftime lead over Ravens",
-   "summary": "It's been an old-fashioned AFC North rock fight in the first half between the Steelers and Ravens, with a late touchdown run by Mason Rudolph giving Pittsburgh a 10-7 lead at the break.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mason-rudolph-6-yard-td-run-gives-steelers-10-7-halftime-lead-over-ravens",
-   "time": "2026-12-20T14:42:08-05:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1f69b930de91",
-   "title": "Ravens vs. Steelers live updates: Start time, TV channel for Week 15 - Ravens Wire",
-   "summary": "Ravens vs. Steelers live updates: Start time, TV channel for Week 15 &nbsp;&nbsp; Ravens Wire",
-   "source": "Ravens Wire",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVXMwUy01d183UjRpU1BOMzB1aDNOVS1YMk9YLXVWRHFjNDBlOGt5NWZGcFJ2V1h2bk83WWxGeF9zbmlpcGM0NW40eVV3YnlXdmI0eFJmeXdvWWdacnBuUGJJQ3B3eXZ1aF9KY3A1em5WR0NFTWtkWlZWa0tkRDhkUzFWbEhReEhneWkyYzMtNU5va2QwTk5iZE5GY0xCZVQwa19PQjduWV9OeDNFdlE0dUJ2bUgyR0gyenhhZWxlaEtwU29LZEhj?oc=5",
-   "time": "2026-12-20T14:34:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a2b6e42dcccb",
-   "title": "Ravens vs Steelers Predictions, Props, Injury Reports & Weather Forecast - Sports Betting Dime",
-   "summary": "Ravens vs Steelers Predictions, Props, Injury Reports & Weather Forecast &nbsp;&nbsp; Sports Betting Dime",
-   "source": "Sports Betting Dime",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcmpGajQ3V0RMY0R2RDk0TzJYamFUWUh5LUdRaEFZU25BV2hVaWdodXlsRVhrRXNxeVZTbmtHZFlKVGFQSzdESGotZ19uME41NmdtcFU5dG9Lb1VUZC1aSGNNRjRCanVIUDhQM001WXFKMGZRZEh5akhlal9ybzU2WmRvMmZVeEhObUlaVHI5VEd1YlV4SEpHZXJ5OVNXTjlvc2hVMHBvaXYwVUVYQnc?oc=5",
-   "time": "2026-12-20T14:33:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "3974297342ef",
-   "title": "PREVIEW: AFC North foes Steelers and Ravens face off at Acrisure Stadium - WPXI",
-   "summary": "PREVIEW: AFC North foes Steelers and Ravens face off at Acrisure Stadium &nbsp;&nbsp; WPXI",
-   "source": "WPXI",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmNqNjhZWDFyMC11czJXellMd0JTYi16SE5oYjYxSVFEeU51NkZ5MHFRbUpCSm5qZGdta2JFdXYxLU85aWNxOFlUTDRzWXBuOS0zcnpidTdDMWtaRXU1QVB3X3ZhdW8tTHllU2JwT040bHF0a2RzRXV2TThXdTRHSHB1cWhWR0VRVmJrbHhmSmlROW5SM3g5NE11UXRKUGg2NERiUldjSlNsdXdNaHNLRzUwVmZoMkdJY0FKT2taOXVDUdIB1gFBVV95cUxQdkFGN2ZmRVMybVdaTWFhb3NWTGhMNmpuZnZwNnRjNzRmUVlVdFhmLXVaTFZzM1h2eFJsREs2d2IxY1dkYzVYUmE5dnFqZU55M2g4UkFDeWt3bnUxT0dWVjQ2RDZHZGI3VVdrTXlhYXlLYkVaakpVb0pMT3lWT2dzVExLZDNGcG5FTDFHdlctV1V6elpMY1NMZlFYQ2tsNmtpd1c5MWZsM29uTVhsUmhsdi1SdGlFWTJzazlpUklwVGs0NTEwTmRfUkNQVGpXUlJsMmo2Nnhn?oc=5",
-   "time": "2026-12-20T14:29:05+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cf6fbfa33129",
-   "title": "PREVIEW: AFC North foes Steelers and Ravens face off at Acrisure Stadium - Yahoo Sports",
-   "summary": "PREVIEW: AFC North foes Steelers and Ravens face off at Acrisure Stadium &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1h2N0tNOU1LN3o3SFJEZHlkaFBDVXVaVVE5UFJuNmpSd2tqbUp1Wkp1dDFBUHpYQWJuTnVZZ01uVW9tQ0t0dDRySFZLNWpuTTI5N2RQeURWM2lNRTFiZVFKbUZvZUJjTG9lVHg1VGlQY2t1R3hBUktKSHhucFJmZXhpcHVzbXU4azI0bA?oc=5",
-   "time": "2026-12-20T14:29:05+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "48b6d69e3595",
-   "title": "Steelers vs Baltimore Ravens Gameday: Injury Updates, Depth Charts, TV Info, Betting Lines, More - Steelers Now",
-   "summary": "Steelers vs Baltimore Ravens Gameday: Injury Updates, Depth Charts, TV Info, Betting Lines, More &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOE5NdmUxY0drVWtMdnRDWlJ0SDB6NS1UZWlrZHFUR201dC1VWTZCeFpSQ2Z2WFA5eE9iYTlQYkgyYkRBX1JLemduR0hGcmJDRFpEc1lqTk9OanJZbWZpQk9lRGk4cVp0RXV1WndmUDJOOFpWTGp4R281Um50NE9rRnowYnAwNU5xdmI5ZV9aQVNwQ0JHZmQ5UDI2bWRqbW5kZzVpVUxydFdneVNUMGE1azhaX2FxMFJsd1c3dlJn?oc=5",
-   "time": "2026-12-20T14:17:13+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "d7945827a658",
-   "title": "Steelers vs. Ravens, Week 15: Picks and Predictions for the game - Steel Curtain Network",
-   "summary": "Steelers vs. Ravens, Week 15: Picks and Predictions for the game &nbsp;&nbsp; Steel Curtain Network",
-   "source": "Steel Curtain Network",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNUkNuSEtnbmJLOXRGODFyT29DYzRZQlJWaEFONmNYYlRFWFBZaFJoaXdvU01mSjhfZlVXbDN5WUZob0ZxQXM5OF9oLUNnS0lJTXJPWlo2Y29xZTRpbDEtQnQ5T09YZTh3WFZYYlpyZjBJNWFRbjVBbHJCSFNMSzdzVThQTDZtdDFLYmZsQUJhLTEzZ0Q1RWNSbl9ZQl9zR01kc0l2bDdnTlBfQTVW?oc=5",
-   "time": "2026-12-20T14:04:45+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e21db3e9fd73",
-   "title": "Chris Boswell's Week 15 absence gives the Steelers' offense a point(s) to prove - Yahoo Sports",
-   "summary": "Chris Boswell's Week 15 absence gives the Steelers' offense a point(s) to prove &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZkxNOHJKU01JbnVzOG1NVGV0Z1FVckpHMVp5cDRsRVdERWZTOWg0YUIwZGZuN1dUYTVWNEZxMVdOM3lMck9wNkx1b1paS0V3LXpnRGUyOGJ0dkhuTVpGU29mTV9jTnNRX29heVg1OU5FZEMwSWVPQWVNaVE5MFNiT1dTUEpyQmxYcGlj?oc=5",
-   "time": "2026-12-20T14:00:05+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a770e32d35e1",
-   "title": "Chris Boswell\u2019s Week 15 absence gives the Steelers\u2019 offense a point(s) to prove - Still Curtain",
-   "summary": "Chris Boswell\u2019s Week 15 absence gives the Steelers\u2019 offense a point(s) to prove &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaUN6SmRuSTVWbnRtckVYTFlGcHo0YXAyd1FuSGpUcExiVi1CUDltQkRKR2tDMzJ3SHhHc00wdFktUC1EalB2TDIwNGtmM0lWX0FEY2FXTUlFQk9PRnRVemZIUUJXZk9XLVE2NF9lM3pNOGpNUjFZRkZlYmZRSXc3ak5Fck9pOWdfZ19GS2V5SXNmc3pEdjNOR240ZDhJRlcyVVE?oc=5",
-   "time": "2026-12-20T14:00:02+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f4bb897fef9c",
-   "title": "Steelers vs. Ravens Week 15: Key Stats Show Where Pittsburgh Can Exploit Baltimore - Athlon Sports",
-   "summary": "Steelers vs. Ravens Week 15: Key Stats Show Where Pittsburgh Can Exploit Baltimore &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOHZ0Qy1oQktRM3g5ZHlFOWRSVkFQM055aEozSHpkalp3S3hvMkZmOVFseXJBcndhU1dSUW1oeHRRNWM1bkdVVEFwLUsxNEc2enRjUDBXS2dwWFEyTlhadDJFejhTeXF5ZnZ6d2V4VEJ1M1VyeVp2NHBHeVZ6VEg0eExoT2xSS2lyRm1SMmR1RmpoYnJSWUE3eFdfVjV0NENxY2NZM3dCREhaN0Y3Unc?oc=5",
-   "time": "2026-12-20T14:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4d9b067b7967",
-   "title": "Ravens at Steelers: Kickoff time, TV channel, odds, and more - Yahoo Sports",
-   "summary": "Ravens at Steelers: Kickoff time, TV channel, odds, and more &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMzhBMHI4UHB4UVFPNU1XUjQ2b2FobDNzV1FSYTF4Z2RpSmxXMnk4WnZrMEU2S1o4SG5DWTItN0Izd0xyYTNGdmFFVlV2RnR6MEpSUWxCVFhzclNYMXZjXzZXQnEtU1E2a2FJYmNzd1JUQ2N1bmlONHY2WXR2TU1RWHhwaTFzOS1qMTQxMw?oc=5",
-   "time": "2026-12-20T14:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "84b2f5ee29a5",
-   "title": "Ravens at Steelers: Kickoff time, TV channel, odds, and more - Baltimore Beatdown",
-   "summary": "Ravens at Steelers: Kickoff time, TV channel, odds, and more &nbsp;&nbsp; Baltimore Beatdown",
-   "source": "Baltimore Beatdown",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQNWk4UFhJR2wzMy04VjhZR3JiZ19rZlkwQTJvVW5wMWg4Q2NTZUFKZUdyUlNEeHRWd2VxWlY3cUhTbVZvT1BQejhLYkx0cHo4M0pLNWhjS1hhRWVzTFBtSDh5a3QtWS13YzRIZ3RSZVNKLW5oa29yd1IxaW5RSm9acUVqUGxHYnBONUlSRTRkNTc4OGowX1E4WDQtWHlmQUFKWEhJb25yQUJNcjEwX3RjYmN5N0RfYzNjNGZxNUMwRVdPd3FJRC1pMlN3?oc=5",
-   "time": "2026-12-20T14:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a90cc4b84709",
-   "title": "Steelers vs. Ravens Week 15: Key Stats Show Where Pittsburgh Can Exploit Baltimore - Yahoo Sports",
-   "summary": "Steelers vs. Ravens Week 15: Key Stats Show Where Pittsburgh Can Exploit Baltimore &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNeGgtcy1MdmVlU0dpQjVYY0dyWnRucEJNc1M0ejdlLXlhQWRKY2hXNG1QSlFDN3loYkJvNmlIYVQ5NDZ5cHpjYWNCUHdCRXhWMmh4MVdoR1pUbGNPejl5UkNhOUkwa0gwd3hTTmZRanFXRWdpNWtLV1BCVXExa1N0a2F2Qlpmdw?oc=5",
-   "time": "2026-12-20T14:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "65323fba9bf4",
-   "title": "Ravens vs. Steelers: How to Watch, TV Channel and Kickoff Time - BVM Sports",
-   "summary": "Ravens vs. Steelers: How to Watch, TV Channel and Kickoff Time &nbsp;&nbsp; BVM Sports",
-   "source": "BVM Sports",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOTEl0c0pDVHVvZEpvXzZXU0xoa1E3OFVaNXBjYm5HT3hUaDU3V05mNjA0aTZjOHNjWjVSZ2x4b3NJTWd3UDIyem5XY1FmWll3emhwd2laeDJGelU0LVhFV1VSU1dJSnIybEEtTno1SGpUdlliU3c1bkVXeFZnWGFzbGRFQWM3eE8tUkxHc2IxZVB5RC1nVm1KZA?oc=5",
-   "time": "2026-12-20T13:55:32+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6510f441b813",
-   "title": "Ravens vs. Steelers Score Prediction for Week 15 as Baltimore Tries to End 8-Game Losing Streak - Yahoo Sports",
-   "summary": "Ravens vs. Steelers Score Prediction for Week 15 as Baltimore Tries to End 8-Game Losing Streak &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTZJd2lmdGU3cmhWWVZITEdwSTFJd0drTE5wRkdxWHFwb1NicURMOWUtMTU3WEdsRHRQS1B1VmpwVk9Xa2FydmJUdFA5ckdsXy1VTDlVVVhkWXdwMXVwLTlYZzRteVZvbU5ld1l4MmpycFozalNTd2ZnNG02enRkNHJkR0libEhnMnlTZ3FKdnhydw?oc=5",
-   "time": "2026-12-20T13:33:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c6b6381f8b33",
-   "title": "How to Watch Ravens vs. Steelers: TV Channel, Live Stream, Time - FOX Sports",
-   "summary": "How to Watch Ravens vs. Steelers: TV Channel, Live Stream, Time &nbsp;&nbsp; FOX Sports",
-   "source": "FOX Sports",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcl93a3RETDZOcFZ6SEQ2a2F2SUpBSTJaUlJNWG96M0dpZmNfVFVjQVJ3UzllM1pLYWxlbHJ6R1NUTjhXdjJuTll6SEN6eXZJdjdXLWw1a3JEVENkZmhrbFBueURxUFI0eFBUWklWd0s3N1F0R2k3NV9xNWFvSEQ0V3EtU1BpZk1USFpGS29TVldDTmxaSF96YUtaRzYxUmotRlVpM05jUFhxRXhNT1E?oc=5",
-   "time": "2026-12-20T13:18:49+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "084be0c1c0e6",
-   "title": "Keys to victory for the Steelers over the Ravens in Week 15 - Steel Curtain Network",
-   "summary": "Keys to victory for the Steelers over the Ravens in Week 15 &nbsp;&nbsp; Steel Curtain Network",
-   "source": "Steel Curtain Network",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUG0tdGpjYl83WHdUSEJXZkZ3OWdDLVg4dl9FUVltTklaaXVsaUVuZk1tcm5JMmpOQkJVYW1HYUhQc1hSa3pZWjhEY2tNSVk4YnJYcGo0dk40QkJHRk9GTXVMeUJ3b2RQTVdvejRfQjJJUmJBNjRwTDQ2V1pPMkE0V3luVjZsRlRZLWZmSldhVlZ0eHM?oc=5",
-   "time": "2026-12-20T13:04:45+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "82a0640c2e9b",
-   "title": "Steelers Week 15 Rooting Guide: Who Should Pittsburgh Pull For After Their Game vs. Ravens? - Athlon Sports",
-   "summary": "Steelers Week 15 Rooting Guide: Who Should Pittsburgh Pull For After Their Game vs. Ravens? &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSXpSTmVOR0VuLXRUYzFHc2ZiMzJaS0FOdzRuWVZwMEVNb0VZUDNrbWdDc2hlZE40bE5vVXROOWMyZTZvNHpRYzBHZG1HQmdDSE5ndzhyRS1tMmxKX29INEoyZnk4cDhMY1pDbjVUdFZMX0FlaHZIYTg1Z2g0MC1neTZOaDRFc3pIb0g0MFBXNW13c2pDMC1uNlhGNTNIM0ppTHRUZk9vNE1LTHJsV2N2NmJHbzliUS1w?oc=5",
-   "time": "2026-12-20T13:03:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "516308a8667a",
-   "title": "4 keys to victory for the Steelers vs. Ravens in Week 15 - Yahoo Sports",
-   "summary": "4 keys to victory for the Steelers vs. Ravens in Week 15 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRTVNODFTUGh0ZXBOSHJ3MDlaaXVobXR2UVZPQW5CaHZXSkNwc1p6TWVFOXZMQ3pReTdOS3lpRFZGQ0xjYW54UHRCTkI5cWpvVjlyX3Z1X20xSERjOHBlcWhNemx6cTdRLUw0TEpxcmoyemRQS29iM1RwMFBsWS1yVDk1YWh6QQ?oc=5",
-   "time": "2026-12-20T13:01:30+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "46e52b691c38",
-   "title": "4 Keys to Victory for the Steelers vs. Ravens in Week 15 - Steelers Wire",
-   "summary": "4 Keys to Victory for the Steelers vs. Ravens in Week 15 &nbsp;&nbsp; Steelers Wire",
-   "source": "Steelers Wire",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQdmR5eS1LWHpxTmY1THRqZzZvenlvaVFWc2RWdUg4NGxIUS1LNVdPTlpNN3RKM2U4NGJRclc4d1VxajNfNkRvb2hkNjNfVG5OSXFpSG51ZDAzOUtfQTJUWGNLY2tTV3QyamhiMEVQeThOeVVFVVN1R21VMUdJRlQxOGlSSzNaYzM1ajNfR0p5Qkdxb2dnZEh0cnJVekM5MXFadmE4S0dsVGRCRkU3T2JsMERMcEs2OFIwTy1JcXIzMzA1VGJJUVRySVFjM0RpMThXUTg3RXY1Z2EybUdlZVJn?oc=5",
-   "time": "2026-12-20T13:01:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "43efe9e7e0ef",
-   "title": "Steelers vs. Ravens radio coverage: Station, channel, streaming to listen live to NFL game broadcast - Yahoo Sports",
-   "summary": "Steelers vs. Ravens radio coverage: Station, channel, streaming to listen live to NFL game broadcast &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaFRQYVlwb3RhNzhtcXhwLVNaSWFNQlNPUWFOVTVkOEU1UDNUakNQQndDWkZFbEE3OEtHVlROY3JUZldnSzlHSm1ZVjJWRWJZUmNKWksza2d1NHk2OE1pdWNuVHJhM01QVGczc2xfQm15b3VKWGdTRlRNSkJnQkdEUFJvMGlFMlFrdDlyVUF3OA?oc=5",
-   "time": "2026-12-20T13:00:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cdec1c1056fe",
-   "title": "Steelers vs. Ravens Week 15 game picks - Behind the Steel Curtain",
-   "summary": "Steelers vs. Ravens Week 15 game picks &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOaWxLRTVwMy16am9XOVl0dDFra2otZk9ta3NNSzBEa2FRNGcwN3pQVFFMUmJjcE1VTFAtU2thVWtIaEd5aVh2MS1HVURjQ29sSlRhUDlEdzYxSjRaY2NWRFRyV2JTVU9mX3I5SXkzTkxZSXY4Y3BYeGpKZllQUGplN19OQnE4NmRSN2lpSHp1N1oya1g5TXJBdU10ZTE0dVE2WUpUV0EwRnVVNWR6Z0o4MA?oc=5",
-   "time": "2026-12-20T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6e2d3149135c",
-   "title": "Steelers vs. Ravens Bold Predictions: Sorry, Jacoby - Sports Illustrated",
-   "summary": "Steelers vs. Ravens Bold Predictions: Sorry, Jacoby &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQLTdQUzhmem5DdVk5eVlzT18zM3BtcFRxdnlBcGhDeWZlaHE5NlVkM25QeWZJS1FDaFNOMEZZejYxQmNmVm5IYXdYVXVwY2E2Z2hwdkl0SW1vRHVLU1BtNk5weGpRNmVETzl5Q1JHNFNTaURIaFRablZiZ211Nmc1SWh6WmNyQTN2Y3BXX21xR3V3d2NMYVM1Tw?oc=5",
-   "time": "2026-12-20T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fb8c3489c792",
-   "title": "Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue - Still Curtain",
-   "summary": "Week 15 must be the end of Mason Rudolph if the Steelers' struggles continue &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOExVc0R2WlRVUVN0azlqdWtxRWk1cXpVb2RoMnNhdmhGeXpnRy1vbHUwak1uWXV6X3RWdmhJZDJDRXROM3pzcUlZZWQxdGRqM2FlMGNoazFJSnlGSVNlRkRVRGVrRXhheE1nYjlxNXQ5d0pYcXpOS3dTT3BfYXlObS1PSy05SkFNckNkN0ozdC1NM2hmMDU1LWRpUzdpbk9CYlM2dy1R?oc=5",
-   "time": "2026-12-20T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "aa13c1da71dd",
-   "title": "Ravens vs. Steelers prediction: Trends favor Baltimore to cover the short spread in Week 15 - New York Post",
-   "summary": "Ravens vs. Steelers prediction: Trends favor Baltimore to cover the short spread in Week 15 &nbsp;&nbsp; New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbldBZkgtSllqTTg2THBIeDY1Y0lrRkFGRnBiNFZTdk5iX2RuTE9fZHBjSEdIaU1tVDVzQWJ1NE5TMnRGODExTkpvcWpidzYwbmx0Q1hfLWZiemZYUHV3UGhMTGg1ZmNsQUZTeno3MThJR3prRjRaOVBDY1pZOTNXUm90NTJDSHVlMkZ1UE5fZUlSQlY1TjZhLWtXVHluZkJqbUhV?oc=5",
-   "time": "2026-12-20T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "645121fee51b",
-   "title": "Steelers vs. Ravens Week 15 game picks - Yahoo Sports",
-   "summary": "Steelers vs. Ravens Week 15 game picks &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOcTJ3cWg2RGplRGRJTjZ4cVd1NllCQ283YjBkc1lGVUxjTHIzWnBfS2dwUDNuWWdJWmRra1VEZ2VPUkd2MEtqdmlsUmotNXBmbUgyeVhGUVRWbkpLc2Z5c1FlV1hUN3NrcEJZVFZUSTZTQTQwUmRKSzEtVG01OUJZbnBjZkh4Zw?oc=5",
-   "time": "2026-12-20T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1fd8cab98519",
-   "title": "Steelers Make Telling Last Minute Roster Move Before Ravens Matchup - Heavy.com",
-   "summary": "Steelers Make Telling Last Minute Roster Move Before Ravens Matchup &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOaV91MXd2dnotSHpUSU53MWdOVzZ1bWZmX3lTRTZkVWY0VjVTclhFLXBfb2ZsbDhXY3oxNG1MZVpHOHVILWlRa3kxdDFIclRPNkJnMlV5RVBRdldabnpJQmwyWTF0MkdCRGFJSFE0WlJOakdtUFM4TkJQdTdwRE5PazRqSEVsVFl4SWxwZ1c5YUJJZ1hkVnJCMDZVYUo4Q08tbkpiLQ?oc=5",
-   "time": "2026-12-20T12:57:17+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ea44df1560e1",
-   "title": "Steelers latest move is a bad sign for kicker Chris Boswell - Yahoo Sports",
-   "summary": "Steelers latest move is a bad sign for kicker Chris Boswell &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQWJ3eEtWSVJpajRmUzVOS3JPeWJrNFMwQlktSFZXS05GVTl2UWlzeDlWOWtfYnlvUkt1bzdLNER3S2R0RlZRcDNfWGxkSFJGTGdXekUyNjRGZFRYQWJMeGdPekczRkREYTZULVBlbHBZb3ptcnJVVmp2ZnBRZXZmcGtWMWxKc0hYVUE?oc=5",
-   "time": "2026-12-20T12:48:26+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "bb5a794f79bf",
-   "title": "Jon Gruden Calls for Steelers to Start QB Will Howard - Steelers Now",
-   "summary": "Jon Gruden Calls for Steelers to Start QB Will Howard &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZUlvbXJuMUtKTUdxbFRkUE5DX20wbUlNOWhTUmpLdFNBQkxGUF9zYUw5QndFMkhTX0lCX29pY1dGNDFFUE1iWUVmTVNYOW9VRVhsZ3lIbHF5NmtpaHNPWDkyMDViVEk3SFlMcldHbGNQQVVsUGp0cHFQRkxUazNSZ3J3dHM?oc=5",
-   "time": "2026-12-20T12:47:13+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fca4879b5184",
-   "title": "Jon Gruden Calls for Steelers to Start QB Will Howard - Yahoo Sports",
-   "summary": "Jon Gruden Calls for Steelers to Start QB Will Howard &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSlJkWUN4TEJmQXNVNHdlMDJULVdlTmtMYUNDSG1pWXlvVXlza3VQVXRtbWVjQlJkZ1pGYnZ0Q2R2RmtUbU5jUjE1eFVieWZRMFpWaDNYTGRhQ2FwcHptY3oyeTJhNm9DWUVNa1o3Wjlac2lNV3hoaEhLcFA2cF9CYkctbm02SE83TzhVOQ?oc=5",
-   "time": "2026-12-20T12:46:38+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
