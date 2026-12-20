@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-20T02:43:12.364910+00:00",
- "errors": [],
+ "updated": "2026-12-20T03:44:02.693646+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "995bdefef8c5",
+   "title": "Steelers Vs. Ravens 2026 Week Fifteen: Game Time, Line, Weather, Injuries, TV, & Radio Schedule - Steelers Depot",
+   "summary": "Steelers Vs. Ravens 2026 Week Fifteen: Game Time, Line, Weather, Injuries, TV, & Radio Schedule &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMXA4b21EVXdPTHhSN0dRWDFBRXNMbmNoN2EwRGMyUmppRFI0SDN2X3BKVF9RQ0g1bmgyT0Z0T3F2bTlNY1ZtVm9tYmJzci16VkNQUk9Eamd6Tk5SeDVxS2V6UlBYTlJPbVl4VWJpdjFLdm91UzZueF90NG05ckQyMWRPLTh2SzBwYlVWRGVtSV80eHZtWmZiMVZkNjAzQ1MzZVktWWlMOGwySGdHSmNuS29Wa3REYzI5UnNMbEpR?oc=5",
+   "time": "2026-12-20T03:03:16+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "3f0ea198d5ef",
    "title": "Live Shot of Steelers: Pregame vs. Ravens - DK Pittsburgh Sports",
@@ -505,6 +518,17 @@
    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBIbnZmczNCaGM3VjRVZXZxUm9COTZNOGJPelJ1akFBd0FhOFNJbEg4a1FIekFzdGRxN1UzRUVoaDRiWlh0TEJIcVo3QjN4YXhzNmJOYmdB?oc=5",
    "time": "2026-12-19T20:49:11+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c9f7fbcc55b2",
+   "title": "Steelers bench struggling Rodgers in final season - AFP.com",
+   "summary": "Steelers bench struggling Rodgers in final season &nbsp;&nbsp; AFP.com",
+   "source": "AFP.com",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5FRVZqc0V1ZEdKMkg4ODZtS1hwN0E3UDMxVlZSdFFyQnFvQy1aaG1RalZrWlYwQjVFNnVpVmF4c3BxNFFfTE53aGM0VQ?oc=5",
+   "time": "2026-12-19T20:35:12+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2177,28 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOeU9aODMyZW1ZN3ZOVW1BU2xkZkxWU3NwWlNOLU9oSnRfS0JUdXVic3Z3c2tFXzhxcjNNSlpZSzhHVVFTWmhEeWhQZ181VDVqUW8xaXlHVlg0LW9HbXFNdENQMjA4RkJETy1kRnBCR0h2WnA5YUFwUnNPS1JMcVhWb2pKTHdaMXNrb0NHV09CeE15UHNSN2s5TF9hMS1oVnoxN2tDNHVqbTJzRVdLVHNOQVNR?oc=5",
    "time": "2026-12-18T22:03:09+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "487cbf0aa5f6",
-   "title": "Is Sunday a must-win game for the Steelers? - Yahoo Sports",
-   "summary": "Is Sunday a must-win game for the Steelers? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPT013NkFHcEVlaXZvd2hYdXJKX1hMMnZLX01sOVRtZklRMlg1REpCcFJHeWt4cm5MQmpaNDdyWW1yZ0xJTDMzYzFfUU9rY0NvTnBZT1VzU1NZcFpBYXdpMmQ4N0xKSFZwb3NIb0FoNW9yOWlzbXV5V2JxeTZDWmFEV01GRGhMazI3Y3c?oc=5",
-   "time": "2026-12-18T22:03:09+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "84d1605caee8",
-   "title": "Pundits\u2019 Predictions for Ravens-Steelers Game | Late for Work - Baltimore Ravens",
-   "summary": "Pundits\u2019 Predictions for Ravens-Steelers Game | Late for Work &nbsp;&nbsp; Baltimore Ravens",
-   "source": "Baltimore Ravens",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVVsTTFlN0ZKZTBaVHZEZURNNmZYeU9JN0lya1BRTF9vWEVQWDlxcmU2SHg1akhXaW1nM3hMWE1Wb3k3Z2J0Yk1Vem1YSk8zQjJNQXJWV2wyUUlCdDZYNVhFbGNkTldhaXI2TUhYVFhSVUNBYXZtQ2RldTVxZi1QLThfZkUwMGtMT2VYVVBDVXlVRHM?oc=5",
-   "time": "2026-12-18T22:02:06+00:00",
-   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   }
