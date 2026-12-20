@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-20T04:43:26.402247+00:00",
- "errors": [],
+ "updated": "2026-12-20T05:39:02.436431+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "327aa6158763",
+   "title": "Baltimore Ravens vs Pittsburgh Steelers Preview & Start Time \u2014 December 20, 2026 | SI - Sports Illustrated",
+   "summary": "Baltimore Ravens vs Pittsburgh Steelers Preview & Start Time \u2014 December 20, 2026 | SI &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8tWHlFNVZKV3JPQTc3NmU0d0VMS0pwY011OWNOVnRGSkpXNGh3YkpKeFZPQllfZDAtSndrejJaM1ItSHNwaGNqWmtySmR2MElUaW1RZ2xxd1UwSFl4bkxlR0FVdGhqWlBucG1hdWZlMlFRc0pab2c?oc=5",
+   "time": "2026-12-20T05:03:45+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "94dc53cd99ec",
+   "title": "Steelers Vs Ravens Prediction - Steelers Depot",
+   "summary": "Steelers Vs Ravens Prediction &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5KUTJJZDhNX252WjB6VHBDSm1YNkdsX2h3XzlGaHZRYTE2bXBobGp1MlhOTHMwZmlTOGo1WjltZk0tcmxuMUxZblh6S3l0M1JnQ2hFbmhoeTQxS0lOUU9KUWJab2xwZThkUEVhWVRTOWxRM3RmUVE?oc=5",
+   "time": "2026-12-20T05:03:16+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "44307edd8348",
    "title": "Baltimore Ravens vs. Pittsburgh Steelers prediction, pick for NFL Week 15 on Sunday 12/20/26 - DraftKings Network",
@@ -850,6 +874,17 @@
    "importance": "low"
   },
   {
+   "id": "a4d51a0be456",
+   "title": "Mason Rudolph isn't Aaron Rodgers. That's not necessarily a bad thing for the Steelers - New Castle News",
+   "summary": "Mason Rudolph isn't Aaron Rodgers. That's not necessarily a bad thing for the Steelers &nbsp;&nbsp; New Castle News",
+   "source": "New Castle News",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOWHZhYTlfbnpURU5sTXpmaU90aE5fV2NYYjgwdE5QLXMzM3Y3TUIwUm5veEtBWnB1cTF2VmFVUU1rOGdxdEhlWGFlX3MzcWdXbFBlaXU2MkFUTFFQZjREaUNfQ1NNRW9wWGlRZE5vWHdQa0xuQzBoT1dxQzBZajJzZFhKVG1WbFo5UlpTX0ZHcGVJQ3dBeEVnWkdSWWhwaDlkQkJ6N3JkRUJEcHdKbWtTWjNsRmFFa1BWcEJMSW9jTDFBSzBIZXVfSG5ZR2tWOXR5ZGh5QzFpcjhBcUs3dzdPMEUxOGhNYTFHY2RGNnZLWVlQTDhsOE1zaWZsbmdla0ViMmE4SXhhSzg5WmFEa0hJUE5Fdw?oc=5",
+   "time": "2026-12-19T18:23:48+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "6a8c59b0e3eb",
    "title": "Ravens must avoid negative plays to nullify Steelers' crowd noise - Ravens Wire",
    "summary": "Ravens must avoid negative plays to nullify Steelers' crowd noise &nbsp;&nbsp; Ravens Wire",
@@ -913,6 +948,17 @@
    "time": "2026-12-19T18:00:40+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "cd441660863b",
+   "title": "Mason Rudolph Has Two Touchdowns in Three Games and the Pittsburgh Steelers Are Out of Answers - NewsBreak: Local News & Alerts",
+   "summary": "Mason Rudolph Has Two Touchdowns in Three Games and the Pittsburgh Steelers Are Out of Answers &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNejNkVUtTNnJSZW01R1FaMjU0NmtTY1JETTJLbVV1OFdfM3V5Y0U1VXlsOWRMTnpBS3B5d0FlbnowVjRIc2ZOb0dEeEdJU3BJQmNxT2xmZDlvZFZHZ2gwQ0NBWmpFUWYzckgzUjNFYm1EdFFUUVFkQ0xBdmtfb0RRUWlvUlR4VTFja244aUxuMFQxbzBBNGh5ZmtUV3lzSzFrWmx3ZkhVZFBKU0VZdFBvaG9fNWdaVktPWkxSS3NjM0hiRk14WGdyV2hucVlzV0E5RWlxcGs3eUwwYW5UdE8tQVdUbGpjbWR0YXY1NFQ1STU?oc=5",
+   "time": "2026-12-19T17:56:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -2157,50 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "e4155d22735e",
-   "title": "Steelers name Monroeville woman 2026 Inspire Change Changemaker - TribLIVE.com",
-   "summary": "Steelers name Monroeville woman 2026 Inspire Change Changemaker &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9SYVEzaVN2ejRoSEdGTXd0d0lXYUtjVktzYzdmNWpReWFtY2VOeXNpcW8zQi1wSEN0UmRkNnpYTUdqaTl3NUJtb1R1N3J6bG15cjU5cFVR?oc=5",
-   "time": "2026-12-18T22:25:09+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "60c7969cf686",
-   "title": "Steelers news: Pittsburgh adds veteran kicker to practice squad after Chris Boswell injury - ClutchPoints",
-   "summary": "Steelers news: Pittsburgh adds veteran kicker to practice squad after Chris Boswell injury &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSC1NV3pHZ1dTcGhibEdqNHd4Z1VUYUo3dXAxcFBWdDB4TS0tV1JFeFh0clY1b2gwMTFCdXRsellXUzcyTGhPcWYtNW1CN0JNS1I1dGFQZE4zbS02blZ2UnJRUnkxd3I3ejRHRTZhelZRaTJLUmtxbXNvVzFVMjlnakVROXBWQjE5eXlaTDFCaS1XOV9VaGlXUTFKM1R5V1g1MF9WcnB3OHFvMnlsMDV0M0FoTDFWQWNKZFludzhlMnRzdDZXTURCTkF3MjlIYTlEX1laNw?oc=5",
-   "time": "2026-12-18T22:19:33+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "3a0da10eb118",
-   "title": "Steelers Work Out Three More Kickers Friday - Steelers Depot",
-   "summary": "Steelers Work Out Three More Kickers Friday &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWjBfWEljZlM1V0NhVEJiVFhXRFhsbXpMbEFhLWZXWjBObVh3eUE0NWNsNU1mQXFRa3RUaFNzTEs0Z1phd1VnWklvemZfcjZMMC13OW9ENDFHZ2JFY1FVYXdTYUh2ZFhUVDNielNBT1hJWmFXV3lUbHhvRnZLR3BYODlBSXg?oc=5",
-   "time": "2026-12-18T22:18:34+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b5d793e0d94e",
-   "title": "Steelers Sign Kicker Badgley With Boswell Questionable - Audacy",
-   "summary": "Steelers Sign Kicker Badgley With Boswell Questionable &nbsp;&nbsp; Audacy",
-   "source": "Audacy",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZ2lFX1UwUEk4MVpjS3hUX2F4NEZoQXJfZmZqTnJlZFA3N19TNFNjRU13UVNJMERrTDBpUXJrUVpxbjItQnY2RVpwX18wQlRkV1VHUFFBUzZYR0RGLVN4SUZHc0psMHFEOENKcWpGbnNMVmoyU2hNWVRtbk83VVM1NTg2aG1LLXRXTkpsWmk5a3NzQ0cyNktWTlJwM3UwdTgtUnNzYXRHbGcxb1BvQ25wQ2hvQXg?oc=5",
-   "time": "2026-12-18T22:18:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "high"
   }
  ]
 }
