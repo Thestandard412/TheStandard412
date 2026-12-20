@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-20T01:49:08.514720+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-20T02:43:12.364910+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "3f0ea198d5ef",
+   "title": "Live Shot of Steelers: Pregame vs. Ravens - DK Pittsburgh Sports",
+   "summary": "Live Shot of Steelers: Pregame vs. Ravens &nbsp;&nbsp; DK Pittsburgh Sports",
+   "source": "DK Pittsburgh Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTXFvMHBxN2p1allvYnNncWVUekw1Q1VoZEhvX0R5bkcwbFRfYmtSd19od0w5RHpURVdBM2RwQW54VmVTRURwN3N4TDlabmlnTHJVTS1sZjRsRi0tdHhVcXpYZlZvdmJLUVBXdGUwNlVVeFFyUlBhMTJ1YUhIN2x0QVlfc2hMUEpPdlJYTGdkWnpLV0h4MjI2LXFKaVU?oc=5",
+   "time": "2026-12-20T02:08:58+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "960fd3a3133d",
+   "title": "Depot After Dark: Potential Draft Target Declares, Roberts In Coaching Role, Pair Of Panthers Close To Return - Steelers Depot",
+   "summary": "Depot After Dark: Potential Draft Target Declares, Roberts In Coaching Role, Pair Of Panthers Close To Return &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQSlVQYTkydEowR3JxS1VUdHR1WllYZEtET1ZKT2Uxb1VMXzdTWUFLcUJQVEZKc1JFSE5lZWVZVzBuXzVNRzIyTXJPUzZKQnNIeTB6RXhfSFpJd3hVU0hneEdKcjE3YjVmc2g1WnBGZzdNVFhtSXFXSFFSU3o2RHJ6TUpfcHdZVlAwWFBUb09fampUQ0FUaVZ2Tms4TkNuZnA5RVk5UktEQ2JNWnVxZV9TYkg2QzkzZzZLV2R0dU5IbHNwZGdUYnMxOHdJdXA3b1dxcXFZdVVPckk?oc=5",
+   "time": "2026-12-20T02:03:16+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "8d90368a2dae",
    "title": "NFL Fines Steelers RB Jaylen Warren $11,941 for Taunting in Loss to Jaguars - Yahoo Sports",
@@ -269,6 +289,17 @@
    "importance": "low"
   },
   {
+   "id": "2b87fcd69c36",
+   "title": "In sign Chris Boswell might not be ready, Steelers elevate kicker Michael Badgley to active roster - TribLIVE.com",
+   "summary": "In sign Chris Boswell might not be ready, Steelers elevate kicker Michael Badgley to active roster &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaEhrMDh1VjBIRWYzRjlIdzNlbXpUa1F2T0FZc25UV2VNT2dnc1RiMVNGSmxOclVFTHJlSXd5MU40UE5peHRsSW4zUG5BcGJCV2RyVC1vSlctMXAyOE9kanJIU082WHM4SmZfVXpYWnB3OVpZazhBOE1tT3lXcDF0YzdJLVF6RVo4S2FrTnZlNUs2VTRiX2phbnJpRXNYck43NXFTc1hnM202MUE4ZTdIdzFtbGVVSjJVcDVjZGIyZXNQZDk5?oc=5",
+   "time": "2026-12-19T21:30:43+00:00",
+   "cat": "Transactions",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
    "id": "2923c4ed7629",
    "title": "Will Steelers C Zach Frazier play in Week 15 vs. Ravens? - Yahoo Sports",
    "summary": "Will Steelers C Zach Frazier play in Week 15 vs. Ravens? &nbsp;&nbsp; Yahoo Sports",
@@ -432,6 +463,17 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "35a88021646c",
+   "title": "DK Metcalf, Travis Hunter draw no fines for their Monday night altercation",
+   "summary": "On Monday night, Steelers receiver DK Metcalf and Jaguars cornerback Travis Hunter had an on-field scuffle.",
+   "source": "Pro Football Talk",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-travis-hunter-draw-no-fines-for-their-monday-night-altercation",
+   "time": "2026-12-19T20:54:42-05:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "9d96ed0b03a1",
@@ -2157,50 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWVVsTTFlN0ZKZTBaVHZEZURNNmZYeU9JN0lya1BRTF9vWEVQWDlxcmU2SHg1akhXaW1nM3hMWE1Wb3k3Z2J0Yk1Vem1YSk8zQjJNQXJWV2wyUUlCdDZYNVhFbGNkTldhaXI2TUhYVFhSVUNBYXZtQ2RldTVxZi1QLThfZkUwMGtMT2VYVVBDVXlVRHM?oc=5",
    "time": "2026-12-18T22:02:06+00:00",
    "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c48a862cf7ff",
-   "title": "4 Key Steelers Matchups in Week 15 vs. Ravens - Yahoo Sports",
-   "summary": "4 Key Steelers Matchups in Week 15 vs. Ravens &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlRzcnlMVGFMNkRZWlpwY1Ficl8zMHhfdWJTMmd1UnFpekpOVExJSGVtZ1lOeXFWNjBsM0lVdlRJU1QxR0ZvMENjSlQ0dDBkQjltcGJsRmFsTFRqRWJlTm9iRG1qclVpeTVpVHBsZUFYemVVLXlKV1ZMRVJ6ckNLZGxxckVyR2tB?oc=5",
-   "time": "2026-12-18T22:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9ca57b368f56",
-   "title": "Chris Boswell questionable for Steelers-Ravens game | Team signs kicker to practice squad - WTAE",
-   "summary": "Chris Boswell questionable for Steelers-Ravens game | Team signs kicker to practice squad &nbsp;&nbsp; WTAE",
-   "source": "WTAE",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOaUIzdkFfNEJ4bk1Gc3NTcWFOdHJidmxLWHdDQXM3VDhTMlZtRlUyVWgxdnBkYWNsVGxJOFhkR3dqdTUzc1RQWVJseEZQc0p6S2RMMHBjY3Nodlk2RS1vTXJrcUh1d1RmVHFuMk9aYldKY1pMZkRQZGlyQkg5azVaclFkbjlaUzRpYktWbWs4MlphV05RNjJYZ3ctTQ?oc=5",
-   "time": "2026-12-18T21:59:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "55eeee2de5a6",
-   "title": "Ravens Kicker Tyler Loop Returns to Pittsburgh after Devastating Miss a Year Ago - Steelers Now",
-   "summary": "Ravens Kicker Tyler Loop Returns to Pittsburgh after Devastating Miss a Year Ago &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNjJYaVVacDRQNnY1X1JUNjJheE01OWtJdHliWldYM2NMdEdkTlFzU2lnbkJ3UTI4M19aRmxlOHNzSi01d1ZNUEZTY1VQMERpR0hjVGtsVkJjZEZjUXRrMXRXbXFueDBHQl9xWElOVWNXQnA5dFpWWXZLdTJnSHFtMnExekREWXV6bkJpZmg5d3RwRC1oSjA5b3dmdUQ5N2lDYmUxb1N0YW4?oc=5",
-   "time": "2026-12-18T21:57:46+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "704fe67f0b3f",
-   "title": "Ravens Kicker Tyler Loop Returns to Pittsburgh after Devastating Miss a Year Ago - Steelers Now",
-   "summary": "Ravens Kicker Tyler Loop Returns to Pittsburgh after Devastating Miss a Year Ago &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0pCSUFBRGFCLXpENnpOX3lZU2cyOE9pVU01OVh6cjlHY2xNLUJKVEJkeU9Eb0lFX1U3bG0xY3pCU2R1NmVwbzVMV2R3TEhTbUZreHNqSEdMUG9STnNHc3FpTl9kVzZic1dSdHIxbFdRUDVzZ3Yya2JKX1lrVllidV9Sc1lpalZ1NnprVVhGeHVnZG5vUW5hUHlRQlYtc2NFdXVQSHpfMEFzTE0?oc=5",
-   "time": "2026-12-18T21:52:11+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
