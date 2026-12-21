@@ -1,10 +1,42 @@
 {
- "updated": "2026-12-21T09:01:35.542293+00:00",
+ "updated": "2026-12-21T10:00:42.845149+00:00",
  "errors": [
-  "Google News \u2014 Steelers: HTTP Error 429: Too Many Requests",
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "a6d115d7069d",
+   "title": "Mike Tomlin questions Steelers\u2019 organisation and urgency under Mike McCarthy - Yahoo Sports",
+   "summary": "Mike Tomlin questions Steelers\u2019 organisation and urgency under Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYi1SakRkVVRnRWVwdHpZcTF6OGVBWTF2X05oWkNEOW53TkFFM0JfOUYxYlA4V3BzZ0d1cWdidjRxaHRSTk5Na0hmMWtXYVA1V21wdDZVeWhaRG1pRUtIZ1prV21YVWtWQkxnMjR6cEEwdEo4cDJyNGNyaEJiVWpTZnBtV3NrUWcyQldzZEJ1TUJmci0yajJBLW4xX0g?oc=5",
+   "time": "2026-12-21T08:31:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "da891d3be761",
+   "title": "3-sack game in Steelers\u2019 defeat helps T.J. Watt move up all-time list - TribLIVE.com",
+   "summary": "3-sack game in Steelers\u2019 defeat helps T.J. Watt move up all-time list &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPemc3WUdaUHlIYnRuSXBXWHd0cHhBZDZjUGxOUU5OcjdUX3h4YkRhc2R6RjhxWTZhZDNNMDgyMENTVndSaGdjdGtiaFJ6OHFEaW1EeFl5cnNMRW0zUzVLNk43OEtPbFMwZWdPWWtmMFllQ1dmNHNvMXVWbkVvejZ5MlhEZHU4eFktc2N5bXVEQ2MzZjFVcmllR1F2TzY?oc=5",
+   "time": "2026-12-21T07:53:56+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e47e2786f6e9",
+   "title": "\u2018The Steelers Lack Organization and Urgency\u2019: Mike Tomlin Blasts Mike McCarthy - Steelers Now",
+   "summary": "\u2018The Steelers Lack Organization and Urgency\u2019: Mike Tomlin Blasts Mike McCarthy &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQXBXTDFZekhCeEFlb3d0ajJiQm13cUR3bWhzdlNjMG1MMFpuUUM3aVZxMC04M28xczg2aHowcGJzNjloVHlrNmkxT2J2SWxMMDBxcHpaMEhTWUN6TmppMGhfaTMwVkRYZ0d1cHZuWGVvSzI1Z3lZdGdkUW81dXpKZTZYUVp5QUZZOG5pV1VEWWRJb1hFSlJ5U2tTUm1Cc1JXc1E?oc=5",
+   "time": "2026-12-21T07:12:56+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "fc9e2c292933",
    "title": "Steelers D/ST stays strong in Week 15 - FantasyPros",
@@ -35,6 +67,17 @@
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNc1VoRmJiU3o5OGp4Y2x5cmhWVWp6WFNSWE94bUhNVlRZZF9SZGYtVkhzc2JRVFNySnJ4Z2FfWGo4MFlCYTZncDFlYnR2emxBUTFmSXZObWhhNjI0NURpaWV1Tjg1N1lkZ0F4cncxc1ljdFBSTk1oaG1VRVcyT25oN19kWUJwWFg0VHMta3dnUmxEMG9n?oc=5",
    "time": "2026-12-21T05:29:56+00:00",
    "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "974657180968",
+   "title": "Ravens Winners and Losers From the 13-13 Tie With the Steelers - Yahoo Sports",
+   "summary": "Ravens Winners and Losers From the 13-13 Tie With the Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVFY0ekdoYUg5c19sdTZNLUZFcjBhclpTUG1LZDVJMU5uaGszekFWUFFZX293OHkzTm9aQVlwNVEtX0k1OWVtaTY2eER0T2RGTmtkZ08weTBNREFaaE5zZjdDM3hrWU1WaHQyODZvSk1nUlBDVFBTWXhEOEs2OTlTOTdRVEpXT0U?oc=5",
+   "time": "2026-12-21T04:55:19+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -178,6 +221,17 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMTUwbGxtZFBTMzFobFBrWHEyWUEyX0tCT0VZbF9hbVRXUFVmTXVaeFF5NTdYdWpCcW9zV0hESzhwd2JqeFVTc2szZDdhZUcwSUl1NWl3eWhwUEJmcmFBcGRfTGxESmtXUGVON1lldzQ1M1NrOExrSHJJdktmeV9zdGV2bk9KODUtdUhfUzhjcUR0N1JNb2l1T3FvUVk3SVhySmwtUWRFX2Jya0k?oc=5",
    "time": "2026-12-21T03:02:32+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0ca515909aa3",
+   "title": "\u2018Mike McCarthy, You Are Embarrassing,\u2019 \u2018Everything Is a Disaster Under Him\u2019 \u2014 Ex-Steelers Players, Analysts Call Out HC After Tie With Ravens - Yahoo Sports",
+   "summary": "\u2018Mike McCarthy, You Are Embarrassing,\u2019 \u2018Everything Is a Disaster Under Him\u2019 \u2014 Ex-Steelers Players, Analysts Call Out HC After Tie With Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNFQ0eXI0eGYya0xtUjBEc0RFbTdaa18zVjUyR1pnR1ZiOTZWb2RGbmVyOU90S1ROZWFlTkJXWGxOSkhlQVdYMzI5bjUwR0Vyb0xSMnpJRWVJdW1SVnFMeHhOZXRHM2o2NHFJUGMwcGNsSGpsUV9odGhwRjZWN01ZSERaandERFN3a0hCTTdQN1Z1RFhKOU5qSGVCVDF3UUpI?oc=5",
+   "time": "2026-12-21T02:50:00+00:00",
+   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2149,61 +2203,6 @@
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "65aa0b6727dd",
-   "title": "Four Storylines For Ravens' Rivalry Matchup vs. Steelers - Sports Illustrated",
-   "summary": "Four Storylines For Ravens' Rivalry Matchup vs. Steelers &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQN0doRVNmUG9SZDhqbGY1VXhTeDlFeVo1MXUzZmdWaFQ4Wmh6UHRqVnFyLWRYWVZsb0x4bnJubUVjNDV5eDBfeGF6WU9ZZXlWdnhLQ1p4TWt1SlJuU1E0dVZ1UE5Ja05yeG1wRGFwSlZTV0VXeXhJbDR1UklnX1E5a0N0ZUJvT3duTjVIanZId3BYR21idm1uWlZEUmV3T3VRclpJcA?oc=5",
-   "time": "2026-12-20T17:49:24+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "49944344b880",
-   "title": "LIVE: NFL Football Live : Pittsburgh Steelers vs Baltimore Ravens Live updates - BurlingtonToday.com",
-   "summary": "LIVE: NFL Football Live : Pittsburgh Steelers vs Baltimore Ravens Live updates &nbsp;&nbsp; BurlingtonToday.com",
-   "source": "BurlingtonToday.com",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQYUczbWZ3WmhQb3dSMEJSdWVCOVNKRHA3WnJlMFhNb1NVejQxVDZOSnFnSHVDeldBbkdNTllXY1ZfaEswWmc1X1VYbDZfSzdmSlU2WEFScTNpLWJOY0QtN1hienFFckZ6VVVIWXhRM3cxeFZkSDJsNng3LTJqZnBpRTNfQnh2SndXOWRoOXBFdXQ?oc=5",
-   "time": "2026-12-20T17:47:16+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "eb40e2b1ee48",
-   "title": "LIVE: NFL Football Live : Pittsburgh Steelers vs Baltimore Ravens Live updates - Northern Ontario Business",
-   "summary": "LIVE: NFL Football Live : Pittsburgh Steelers vs Baltimore Ravens Live updates &nbsp;&nbsp; Northern Ontario Business",
-   "source": "Northern Ontario Business",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOY29Od29Kd1FvZE9neWVkSFFxdjBhVTFtMFUtYXZsdlpqREd4WEZUQ21iV2J2clhLenlMRmN3OGdhZzlMMnlUajVzNWFzWVBVLUNFcC1RempWM2JCQ0pJbWc4aVZMTVhUM2FiWWFmZU1GWlotbmZfbk9ucTQ4UzRKblI1TXAwUkotdWlN?oc=5",
-   "time": "2026-12-20T17:47:14+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "35b6117c6b9c",
-   "title": "LIVE: NFL Football Live : Baltimore Ravens vs Pittsburgh Steelers Live updates - NWONewsWatch.com",
-   "summary": "LIVE: NFL Football Live : Baltimore Ravens vs Pittsburgh Steelers Live updates &nbsp;&nbsp; NWONewsWatch.com",
-   "source": "NWONewsWatch.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5CR0kya2xCWkthd3FsR2xmSUgwbFk1Qnh4SEEweUVtaFhieEt1T2k0TG03X0RyekpWRWNpU00yemhnWFJmV3pWcnlGUTF2N2xFOC1sQWtCdm9iaUs5b3JBYTMtYXMwNk52SWg0U2hjZVUxcFp1cW5MRkhvUnQ?oc=5",
-   "time": "2026-12-20T17:47:12+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "10a23d597873",
-   "title": "Steelers K Chris Boswell ruled out; Pittsburgh to start new kicker for Week 15 matchup with Ravens - The Big Lead",
-   "summary": "Steelers K Chris Boswell ruled out; Pittsburgh to start new kicker for Week 15 matchup with Ravens &nbsp;&nbsp; The Big Lead",
-   "source": "The Big Lead",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPOUNWNndaTXMyeGtMbzJPMG5OVVIzRk1FYTIyVGg4aGMxMW92UElkdXJhZ0E1WnNGOW1keDZiTHZFTGVUUjJMOUhPRHJ6VFRYcUNOY0xMS0RiNnRzd3lvZDRGazhickQwZ3Q5SFVqR296UFRBQUl6MjdjemJaZkUxdjZxbHJLcHJNTGlOVm9JWlA2OVFQWlpnOTdHV0ZVdDN1TUR2WS1IcHBuNk9rQzJWVA?oc=5",
-   "time": "2026-12-20T17:46:40+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
   }
  ]
 }
