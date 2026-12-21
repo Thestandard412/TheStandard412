@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-21T18:52:04.844422+00:00",
+ "updated": "2026-12-21T19:47:43.144206+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "d74b621ed9e5",
+   "title": "Three Rivers Report: Where do the Steelers go after tie to Ravens? - Behind the Steel Curtain",
+   "summary": "Three Rivers Report: Where do the Steelers go after tie to Ravens? &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeHZReUYwMDhTd2MwZGxabktvQlNoWTdlXzJ4OWJZYU1OZjRJMUxqSGY4UE5MWlhMY2lBNUtPSGRtdEozSmkxYUtWcWEtQUo3OUZISWxVNUVlU0tqdVRqVURJVDAweUhPRHpYU1dEaUpub2Y5LXRLeXM0enUxTmNqYzRaZnIybXQ2UExtdmExbFBIQy10dXV6Z0taZ2w0MFNUb1NXR1gtUjFYdVNXUnpuRXJCemQ?oc=5",
+   "time": "2026-12-21T19:06:18+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0313274055aa",
+   "title": "Breaking down the Steelers tie with the Ravens, by the numbers - Steel Curtain Network",
+   "summary": "Breaking down the Steelers tie with the Ravens, by the numbers &nbsp;&nbsp; Steel Curtain Network",
+   "source": "Steel Curtain Network",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQbHlVNkRQZGh1el9IVTBmMkdZRldOYUhIMEVCRFlWblR4ODJxODF4QXhVWG9mS2xNZjkzcUE0T3YzU2xPbVhMQm1iSm9VUDlKczRMdDFreDZnRTBWSjhYNXl0R0J6NHRVQnpfWjdRbWI1RTVpQWRJQXdrVzJ0aEJWbmhMN1NOV0NROURfLUNDczFxeHRrRlBmNWpYRmFMeEU?oc=5",
+   "time": "2026-12-21T19:05:27+00:00",
+   "cat": "Breaking News",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "c6f11a57221b",
+   "title": "Final Word: Any Solution in Sight to Steelers Offensive Slide? - Steelers Now",
+   "summary": "Final Word: Any Solution in Sight to Steelers Offensive Slide? &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQUpiM3pfcGJMVV9wc1V1aVdUY1pCTWtrSHBGeVZPWDgydXlydk0yMzdSaVY2R3JaUnhiWEt3S0RqNmpad3Z2QVZwTWF5TVEtSDBweUxLZ1NKRVcwVWJMQ19ka3RnakgxZm84RlhmUHRiTmF2YTBZRFQxUjRBLW1CYmIySUN2aXNiT1d6dER3?oc=5",
+   "time": "2026-12-21T19:02:14+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3f085c4453bc",
+   "title": "Former NFL Coaches Agree, Mike McCarthy Isn't Fit to Run Steelers - Sports Illustrated",
+   "summary": "Former NFL Coaches Agree, Mike McCarthy Isn't Fit to Run Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOHMxYU9xWXBRcDJzOWJyUjZzQUF6Mld0TGlRTXI4WGZGSlJfRnFhQXAwMXpmS1d3cWhCN2xBVkt3bXcycHdoZ3ZJMGVsY19CZkJrRnk1bDVPVGFvQzU1TWVEOVFFLS10WEZ3SFk2SlBva0Y1b1ZFUndGU2ViUXVPeGRmT01RZ0Y4WFJGcTl5NmN1UDYzVFJKYjZnbndhYTlSSEk4Nmpn?oc=5",
+   "time": "2026-12-21T19:00:01+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "8f1c500f93ed",
    "title": "ALERT: Baltimore Ravens and Pittsburgh Steelers Hit ROCK BOTTOM in Wild, UGLY Tie - localmemphis.com",
@@ -14,6 +58,28 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "24136d3efb66",
+   "title": "ALERT: Baltimore Ravens and Pittsburgh Steelers Hit ROCK BOTTOM in Wild, UGLY Tie - 9News",
+   "summary": "ALERT: Baltimore Ravens and Pittsburgh Steelers Hit ROCK BOTTOM in Wild, UGLY Tie &nbsp;&nbsp; 9News",
+   "source": "9News",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPX25Rak5BaEczanJoamFST0FGZ282WjlETGFVRGNlclQtRm56S2JzS2FxUTdBbURvUXNzUk5ZRC1JeDJlamY1STJDSF9Rb3M0S0tYY2N2VDR4Z05xSjBGVTFvT0htSl9QWjdKTDdjVlh1U05XVkw2MVJ3Vk9vaHZ5YmJweTFJT280LWZHa1o4dGtwdGJoclJsemNKc3ZkOEtabzN3QlhPZTU4NmFSSFo1UFlwY01Ka2tab2Y4eGxHbTZrM1l1dm9lbXBKVDVKZ2dDbWlMZGxjN1RoV2ppRkQtajFwYkQtak1yOUVGTUt0SFpFYkZhMVR1bGV6X1dzcTgyNERNR1hQeEpWUnBhNFFiY0dlNHdza0djdTlr?oc=5",
+   "time": "2026-12-21T18:39:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "92e4fe2e8fb8",
+   "title": "\u2018This Is Coaching Malpractice,\u2019 \u2018Absolute Disgrace\u2019 \u2014 Ex-NFL HC Tears Into Mike McCarthy Over Steelers\u2019 End-of-Game \u2018Disaster\u2019 vs. Ravens - Yahoo Sports",
+   "summary": "\u2018This Is Coaching Malpractice,\u2019 \u2018Absolute Disgrace\u2019 \u2014 Ex-NFL HC Tears Into Mike McCarthy Over Steelers\u2019 End-of-Game \u2018Disaster\u2019 vs. Ravens &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRFlJa29TRVVTR3N0cVo1eXhIQWVhOUV3TFVRYnJRaU9FcmRWeFJjbndlSEl1NEZsdXdYZmJZbGppbUhuUlNXNGhHOURZdm52QkcyNlZxbElyZnRuc25md2pBUi11Vzhoc2lNeGxQc2htb2dicVFidDFhZEVKU2FUODhtazBRZ2RvMmlLd1lTT1phLXVZUEVNRFpB?oc=5",
+   "time": "2026-12-21T18:38:41+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "2d61757f7ab2",
@@ -33,6 +99,28 @@
    "source": "lindyssports.com",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZDRqNjByNzl3bGRUM205YlJVdm5qT3BYX1pWV1V4QS1ER3dzRFZFQ3ZHdFFPQU1Xd3YwOVVFTFZ4UVVHQXl5ZEwydUtpMldvcTRhYUl6SzI2SVExZ2FfSlRaSTBPdV9OcVpHcWhQREVTVEFvR0tyWnF2UGlySXRaYml0RXdsN2plZk9jNUx3?oc=5",
    "time": "2026-12-21T18:33:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5647a7aac2ed",
+   "title": "12 stats that explain how Ravens failed to beat Steelers in overtime - Ravens Wire",
+   "summary": "12 stats that explain how Ravens failed to beat Steelers in overtime &nbsp;&nbsp; Ravens Wire",
+   "source": "Ravens Wire",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdjI2am5yUzBDblFUOTFocTlNQ3RBeWtCeGVZcDNxeVFXUzFFdzJIZ2VMd1I4NWtHVjF2WTRpVkptUHAzeE1KX05GdnYzQTktWVhxNzZuNUpzMVg4ZmRHb0VXRExFWDNjemdPZk9xSGtmOUpkUURJbkxWOXlIaFJIcU8xemZWeWxUaXpqaGJfbUhIMWZoc0QyZkJtMG5MbThURU5tRFpqVElLNXNOMzVlMzZMVndBQnRCMlc0cHJiMUpaY0NEdFFweE9iVGtLaUsxYmZvOG5BN1F1YXM?oc=5",
+   "time": "2026-12-21T18:30:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "289fecfa36bf",
+   "title": "Steelers\u2019 T.J. Watt, Mike McCarthy Controversy Gets Addressed by Popular Reporter - Yahoo Sports",
+   "summary": "Steelers\u2019 T.J. Watt, Mike McCarthy Controversy Gets Addressed by Popular Reporter &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT09XbC1GOGU2MW1yZlQzbWlNS2VVNTRpZHZUOUVpRTVIY09CTVk0cVpwbGpta3hka3dBUW44VkN3cmQzbE91ejVwd3dtUE5KUk05NDM3NjhKMEhxZ0dSX2RfeHRGeHlUT3lwcm41ZkxleGF3d3cyZVZNVDhrbU5zYw?oc=5",
+   "time": "2026-12-21T18:16:09+00:00",
    "cat": "Players",
    "verification": "Reported",
    "importance": "low"
@@ -786,6 +874,17 @@
    "importance": "med"
   },
   {
+   "id": "e866804dddb8",
+   "title": "Pittsburgh Steelers 2026 NFL Regular Season Players Stats - ESPN",
+   "summary": "Pittsburgh Steelers 2026 NFL Regular Season Players Stats &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUUMybExnZHh3MVFCOFFhRHR5X2xsRlVmU3g1WXo1N01GMDAtd21DRk5hOUI4WFdULTVWcjBWblFYN1R1ZXZORDEteXdVeFBHUUFTMDk1em1PR3QtXzFSbDAzdHJQOTBrUUpIVjdhWm16aUpoNzk0dkphcTJkZllWYmtZWGlHN0E3eDEyVS1LNzRtMWw5LUhJYU1JTmZiWEFmR2NCTUNWQTJhTHllSmdtS1h6M0JTY2c?oc=5",
+   "time": "2026-12-21T14:29:22+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "0f93a882a35c",
    "title": "Saunders: Mike McCarthy Keeps Failing the Steelers - Steelers Now",
    "summary": "Saunders: Mike McCarthy Keeps Failing the Steelers &nbsp;&nbsp; Steelers Now",
@@ -1123,6 +1222,17 @@
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPXzgyOEZFVjFKZEdzdkd0bVViTXpRY19fdlV6UV9NNzJGbS1HdUdtcHFFM1l6R0hwY1h3dTdlaU1WSHF0Q19VNU5ycGNmZVZyUmo3Z1ZLdEk1Mm41V0dNMWlMTmNnZGtBMHdZWVRsQ3dPOVRUVTdvSXQ3Mkp2c24ybzNTRlNTZUhT?oc=5",
    "time": "2026-12-21T11:37:56+00:00",
    "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7983c08deb91",
+   "title": "\u201cI Made a Mistake\u201d: Steelers Reporter Issues Apology After Misinterpreting Patrick Queen\u2019s Postgame Comments Following Ravens Tie - Yahoo Sports",
+   "summary": "\u201cI Made a Mistake\u201d: Steelers Reporter Issues Apology After Misinterpreting Patrick Queen\u2019s Postgame Comments Following Ravens Tie &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONmhmVG4tWTVpM0JmYlJ2dENwSnJ1X1pJNHZEdU82cFlqaC1DdWUwMXQ3M0k3U0d4aC1VU3BaUHZfTUFNS2RtTkREazB5QUtvWk9VNkwwNWxLdVYtaVVRN1hCelRtenVtSXdpVUs1QWk0X2RyTnVTbVkydi1vdWdJMVRsY3BjS2F0bEZUVFJ4X29SMjh3?oc=5",
+   "time": "2026-12-21T11:20:00+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -1930,6 +2040,17 @@
    "importance": "low"
   },
   {
+   "id": "9961a1c84314",
+   "title": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap - ESPN",
+   "summary": "Ravens 13-13 Steelers (Dec 20, 2026) Game Recap &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hSlBZU2ZZUktYMV8wMTBTRzBhY2pTWUZxc1NaamRwV0Ric1dYcVV2cHk5MTc1bWl3YjRiTzY5cV9ZUDRRcV9JeFJXY3VodmxUYnRIVGdZR01NU2M?oc=5",
+   "time": "2026-12-21T01:01:27+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "1a84ad164733",
    "title": "Here\u2019s where the Steelers sit in the AFC playoff picture after Sunday - Behind the Steel Curtain",
    "summary": "Here\u2019s where the Steelers sit in the AFC playoff picture after Sunday &nbsp;&nbsp; Behind the Steel Curtain",
@@ -2080,127 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPb0VEa0lDYXpycEpKMkNFbXVrMkJEWURnQUEwMF9hSzQ3THZhVXBQQWVhRTQ4YjZIVnZWV25SUHBadFo4VEZFZE9HU2VsSTB3QjV4cWpHNUlDek05VjY1R0RYc202X0NhRUNJdF81N205bFJ4T0RFSUxNbG5neU15QjRNUFFtVGlEYXpCcTQ3dlZJVkgzOGRjVUstaHRZelJqMHhiNUVaTlp3SHR6VVpSUlAtTXpyaHJxWUlJNlJCVXpnUQ?oc=5",
    "time": "2026-12-21T00:20:00+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5d6e7e0190cd",
-   "title": "Mike McCarthy Has Lost Steelers Locker Room - Sports Illustrated",
-   "summary": "Mike McCarthy Has Lost Steelers Locker Room &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONENkZXFQOVVWQU85SDRCeDJ6YVowa1Q4QXlBQ2xzRngwZVpqZk1PdGxPeXZaWHJzQ2RYTDVDd2pJN1pTZ2pTV0hCaWVHYU5DNjRrejNSa0F4bWdlSHMzdzgyN2N3cDQ5MmhMSVN6ZEpMemV0RkRQc0hhazJhN2R1QzVaXzRMRlRPbkJYS3Bqd2s?oc=5",
-   "time": "2026-12-21T00:16:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6469b127e716",
-   "title": "Baltimore Ravens vs. Pittsburgh Steelers Live Score and Stats - December 20, 2026 Gametracker - CBS Sports",
-   "summary": "Baltimore Ravens vs. Pittsburgh Steelers Live Score and Stats - December 20, 2026 Gametracker &nbsp;&nbsp; CBS Sports",
-   "source": "CBS Sports",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5zOGRMenZxRDNVTGlSQWUtenppWjBWbXNmVlV6ZkRZeGVKZlY1aDRQX21Vcl9NaHlIejF2aGZXVDctcEN6STVVTVlQLWdwMU8wa3c1UUM5M0FZdkFuaFJGbHZkaUMzdzJVVUtqWmt6OXp4emE0dzIw?oc=5",
-   "time": "2026-12-21T00:11:55+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "53af54048de3",
-   "title": "DB\u2019s Dudes & Duds: T.J. Watt Turns Back Clock, Mason Rudolph Struggles Again - Steelers Now",
-   "summary": "DB\u2019s Dudes & Duds: T.J. Watt Turns Back Clock, Mason Rudolph Struggles Again &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVjRhOEtFLW44RHlabkd1enRTYTI2UUNZcm1qdUg3eHVVVGU1cHQ4QlN6aE1jN29JTmJVaFpucmlEYkIwSHUyQUFFYzBkdWpubXNEc2pPZnQyX2FYWlZSbHRHLUJ5cHpOWDhWVFpILUVxVjdOQ1VhZmhMV2tlNklrM2dybXNKN0dqdXRpa1dYa3ZzcE52R3JqTU1BOA?oc=5",
-   "time": "2026-12-21T00:07:14+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "79aee4918d92",
-   "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - ehextra.com",
-   "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; ehextra.com",
-   "source": "ehextra.com",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPcEpiN3ZRbkdJcXJuekdkemNuNUl1Y0cyT1FCeVo2NmZPS182dmt4YUlKV3V6a3JGS2t0UWxjOHNfcXlYQkpIRDFXMlRCWk42OVBUcS1CNDg4TFNWbUdHSXBSa0E4SkpUUU1lRU5ja1pQVk1EZXNhTDBwV09iY041Uk1FNGpDcWNTYU51VzlMRGJ3LU1FSmJUTk1McFRjUkl1di14cGFQUmdPeE9lUTNmOTFjNnFiVmwyNV9vUm11V19pSk1HdnViUS12LWxfcC1OejRZeEQ3M3J3OTd3emZyLWV5Slk?oc=5",
-   "time": "2026-12-20T23:54:27+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "914f0300286d",
-   "title": "Mike McCarthy Gave the Steelers Yet Another Reason to Fire Him - Sports Illustrated",
-   "summary": "Mike McCarthy Gave the Steelers Yet Another Reason to Fire Him &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvdV9sNDFJUVdUd0NtU19IeERWbmplcV9zM2lzMEpSdjlDQ1owR3dMcVVRODBLWFhhSERLMU93eGx4clpoclo0bno3cGZnQXJiWnNPejVZMGU2c2RZOGxMZmFvc0VJUTVkb2RqOTZ0aw?oc=5",
-   "time": "2026-12-20T23:52:13+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "64e33e7f5c02",
-   "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens",
-   "summary": "Warren is the first Steelers offensive player since Rodgers to publicly voice his frustrations with the state of the team",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/steelers-jaylen-warren-echoes-aaron-rodgers-criticize-game-planning-culture-mike-mccarthy/",
-   "time": "2026-12-20T23:51:57+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9ee5045e0f5b",
-   "title": "Steelers\u2019 Mason Rudolph Indirectly Throws Mike McCarthy Under the Bus After Ravens Tie - Heavy.com",
-   "summary": "Steelers\u2019 Mason Rudolph Indirectly Throws Mike McCarthy Under the Bus After Ravens Tie &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTF9vaEVDazIxSWZTLUlhbXBNbWNoS3V5cXFlRnFHTnhJbUVyRDBjMXRnZDZDZ2FiVGprOGVYOFlwOWlleFlPQlVOa05MQU5IQXdIZ0ItSHo5aW14T0tfSFFaLV9vUkppeHdCYU9GSnJ3OWFpT3JhblJYV20tTElWdGRFZDlaZHZoU2hGdExhZGthbUlyV2J5WUlCemVCdw?oc=5",
-   "time": "2026-12-20T23:51:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8f65079305ce",
-   "title": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens - CBS Sports",
-   "summary": "Steelers' Jaylen Warren echoes Aaron Rodgers, hints at larger team issues after tie vs. Ravens &nbsp;&nbsp; CBS Sports",
-   "source": "CBS Sports",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaHg0S3l6dkEtZ0ltcXlHUGdHMllQd0R4eEhiaHNONWpXSWRsdWtVNjRZSW5OWWl2SHpKRXZ1MGVFeFROcVJkV1lSYU55S25tSXl6aXgtRzdieE5EWlc2dDFwZnZWa3FiVjYwLTJ6U2t5anpqY0pQSXRabktWMzBHcHhyUDVjb1ZvV3VnZWduUmhmdXJNbGxtQmVsWmFsZld4RGdWb2g4RDZvRkVxakdQMFN3eHhDQ0RjYnBTRTlsMlRGUDQ?oc=5",
-   "time": "2026-12-20T23:51:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7287a4bf2156",
-   "title": "'It Was Embarrassing': Steelers' Frustration Boils Over After 13-13 Tie With Ravens - FOX Sports",
-   "summary": "'It Was Embarrassing': Steelers' Frustration Boils Over After 13-13 Tie With Ravens &nbsp;&nbsp; FOX Sports",
-   "source": "FOX Sports",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPcUxqUW4tOWR4RG1YcVUzcnRwQmZKb2dhX3VRaEIzMjBubTZMWDk5dWZNM1k4dWt6RmZhaFZMZUlzMlEtb2UzalBHOTMwSlBYMDhleUNVYmE5V3pnZlZNdThWa2x1YVlMcFhaeW9ONkd5UEJaMlJtN19FRjZRU0xzM2JCd3BieUluWEY1U084ZmpGcFVIV1hXNzJ2cU9CVWtlRWpCZHBzMNIBpwFBVV95cUxNMmRBM3ZaM2xnTFdzUFRLbjZYZVpsZ2ZsSW42bThTT1RWTHloVHJISVdsUmJzLWlva1gyc3VtVDZRZ2VmVTVRWmhKOHdWY29ZYUp5OEJtMHVBWUo0ZHhOdlJ4WEVidk9kNmlfYlFoMnpjUkUzTE1zS1hJeHdkYk14MEJlWFJmVXdISWRWUHpsQmV6YjIwbFpYWnVrYV9Vem1YMWI1M25Kcw?oc=5",
-   "time": "2026-12-20T23:48:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ec3c2c165cf4",
-   "title": "Videos from Steelers vs. Ravens, Sunday afternoon here at Acrisure Stadium: - DK Pittsburgh Sports",
-   "summary": "Videos from Steelers vs. Ravens, Sunday afternoon here at Acrisure Stadium: &nbsp;&nbsp; DK Pittsburgh Sports",
-   "source": "DK Pittsburgh Sports",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNZFFxS2FQb2hpNU14ZFc5YVJFNmVSdml1cGZHWTdBX0tzT3hMdzB0Z3R6c1lhVWRfUGJkQ3pnTXc2eGpmVGJGbGVNTXRlN2JLUy1aVEJIUC11bng0UXRPQjNMRmFvYXYzakhlT0ZIVDZyNTlBNmd3VVY4YUluSEhvX2lsRDRhRUJyUmlYNV80Ni0tdTAwcnhoYWkyZ0c?oc=5",
-   "time": "2026-12-20T23:47:33+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4cf5d37a43da",
-   "title": "\u2018Out Of Whack\u2019: Steelers Players At Loss For Words After Bizarre Final Drive - Steelers Depot",
-   "summary": "\u2018Out Of Whack\u2019: Steelers Players At Loss For Words After Bizarre Final Drive &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPVWRyaUVRcTBtOG9GdnhpNjhSY18yMkRQNnZoMlF4VmwtWVJxOHFnMHpsbnFmSFE1NUFCbEpDQU9GYnJERjlBMXBIUUdVVlgzT1RKMWJQMkFwWUxla05ReEE1a0c2cFJjMFMtcmVjdHZkMklldV95dzA1VjRkLWxmVVZUdmRkU0x4NE1mUTV6MnVDMGh5bXFBV0Q4NWxrTkpDbGl5d2x1VHN5Y0VY?oc=5",
-   "time": "2026-12-20T23:43:19+00:00",
-   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   }
