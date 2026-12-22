@@ -1,9 +1,29 @@
 {
- "updated": "2026-12-22T04:53:53.536920+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-22T05:52:33.529712+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "e6d879b635df",
+   "title": "The Forgotten Play That Helped The Ravens Tie The Steelers - Steelers Depot",
+   "summary": "The Forgotten Play That Helped The Ravens Tie The Steelers &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGVnRndYVTAwRTdkQkl1elhWN3VyUEQwR1RyZlA1LUFoc1kzcFZXdHhZR3I4XzBXZDdaRE83SUJVdEFmUUdtXzdJV0lQd0VrOTNqTkdhTFlCWk9zWENzNk42N2J2V1BNZUVMc04yQXhPZTdUQVgwbG1kVl9STWdRZ1NVU0drSFQ0cmtPLXFVSUZNaEEwVnJwUQ?oc=5",
+   "time": "2026-12-22T05:03:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "bc24840c5c0e",
+   "title": "Steelers make QB change, swap injured Mason Rudolph for Will Howard - USA Today",
+   "summary": "Steelers make QB change, swap injured Mason Rudolph for Will Howard &nbsp;&nbsp; USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNGl4c1M1amRHa3lWLWxiOUswOGl2a2tidGhTMl9na3dVNFVnR0VFcnRwSXVTN1k5Z2M3WElKNkpra0lzd1lQX0RaSnE5Z1NnOWtJa01wc0JXM3gwZzJ5RWhpZ1F2cXp5S1N0N0JCbUdLTW5zbGVLRmhVeXAtcmhMSkY1SU1BX2hkaUJLR1VpOVRvZk1hQjloT3JsS25qblFoUWtuQm92T3Bma0Fva3hveFFJQlNvUFU?oc=5",
+   "time": "2026-12-22T04:53:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "ca284a7a3f01",
    "title": "Where are the Steelers in the AFC playoff picture after Week 15? - Behind the Steel Curtain",
@@ -211,6 +231,28 @@
    "time": "2026-12-22T00:32:00+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "a3d661b3a69c",
+   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Norwalk Hour",
+   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Norwalk Hour",
+   "source": "Norwalk Hour",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFg4ci1HX3RsdVpTTkRxTjVzcERZZE15andaYzIweWstWUhkaEZXMUUzdnJ1eExzbDZ3elVoMFBOSEh3NWRrb21mN1ZBVTZHUmdrMUtIaEYyRUkzRzRaeWwxcGdYSmVIVERGZDh5OWsydU82V0hBY05XMXFLZ0ltNnZYb1FNaWU0dVZJNnVSWWtXRVB6eFZZdXE0WkRpRkZRWHQw?oc=5",
+   "time": "2026-12-22T00:28:18+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "67e876111fc7",
+   "title": "Pittsburgh Steelers vs Baltimore Ravens Week 15 Reaction - BVM Sports",
+   "summary": "Pittsburgh Steelers vs Baltimore Ravens Week 15 Reaction &nbsp;&nbsp; BVM Sports",
+   "source": "BVM Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOR0NxQVRNRTRNNFFLNWdFLTU0cXJ0SlpPR1ZIVkwyc0ZnUlZaLTYwS1dYODVkQUF0eUJkMWdyZWU4Y2dsVTgtWXlRcVBBLVZNeXRiSk96Z0NUUndld2NjV1FpNXZSb2pSbHJzTUZJYlFLUE1iSmdId1hwNUZZYUgyWWV6VllJOXJoTktjbmJCQkxILW9N?oc=5",
+   "time": "2026-12-22T00:15:48+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -454,6 +496,17 @@
    "cat": "NFL News",
    "verification": "Rumor",
    "importance": "low"
+  },
+  {
+   "id": "76f3ba83ce47",
+   "title": "NFL insider reveals that Steelers HC Mike McCarthy is officially on thin ice following the latest turn of events in Pittsburgh - Yahoo Sports",
+   "summary": "NFL insider reveals that Steelers HC Mike McCarthy is officially on thin ice following the latest turn of events in Pittsburgh &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMGdqa3FMdWo0U09qTHZQdUpDUmJNQl9tYWlXNlFFc0x1ajFjVzh5Um9vdVAxMjhvaFVCbkNMZktBOFhLejZkblJxbDBTZmVfZUhWMGJ5Ul9WVWZVbzUtZkE4elBER2NIMzhfbXc4VlczT05FWUFpN0ljS0ZtcFdvcXAxQ3gxY0JBTURrdg?oc=5",
+   "time": "2026-12-21T22:51:57+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "high"
   },
   {
    "id": "9c8f55a8179c",
@@ -2146,61 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON21tODR3RFg3N215SGJTMXpDSXJCRVZVZVJWc2h0djZVeWc1Z1M2UEg3dVQ3b2Z2QVo4SmZsYjFHNExQci1OZjdWMHlJN1JvYkNMMXhZUk1nX2JvdVJlUzREb1A5aDVZb3p4czY3aGZkUnhPZGFpOFc2SzIwc1JZRWtJcEtaQVlqRHI4YWZR?oc=5",
    "time": "2026-12-21T17:00:00+00:00",
    "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f602d60ba030",
-   "title": "Mike McCarthy doesn't believe there was a lack of urgency late in Sunday's game",
-   "summary": "Many, including former Steelers coach Mike Tomlin, noticed a pronounced lack of urgency in the calling of plays late in Sunday's tie with the Ravens.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/mike-mccarthy-doesnt-believe-there-was-a-lack-of-urgency-late-in-sundays-game",
-   "time": "2026-12-21T16:53:56-05:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "9c73f3574b03",
-   "title": "Steelers Get Strong Patrick Graham Message Amid Mike McCarthy Turmoil - Heavy.com",
-   "summary": "Steelers Get Strong Patrick Graham Message Amid Mike McCarthy Turmoil &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUE03QVg0ZkNDYlZCLVV4V29lNGlHOHRXQTZILVBtQjN1S2g5X3pOZDBtMUZUMmRiNHpSenZudG1qNmRrZXpvMFplZEp6bUVKYklrNVI5dksydWQ0aFI5Y1JPaEQwNkxjSVpzekdzSnJ1MDJ4UUdJOXBhRzJNRm1rdV8zQlZFeEs5X3p0dFEtQXZjX2dmcXhTWjNYMDFzZmc?oc=5",
-   "time": "2026-12-21T16:53:39+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ef6a824b9a61",
-   "title": "ESPN\u2019s Dan Orlovsky rips Steelers\u2019 decision to choose Mike McCarthy over Aaron Rodgers - Yahoo Sports",
-   "summary": "ESPN\u2019s Dan Orlovsky rips Steelers\u2019 decision to choose Mike McCarthy over Aaron Rodgers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWm5yeVRrVm1wUnFVZVEzaFBBZmdId1pyMW5TYWVhcTdHRjM3ZE5oQzdRdzZqQ3lLSW44RE40MkQwU052WFkzSUc4dlBRTktRNjBmWEpNMWZPV1llQkppVUJXcUxEUW9ObUxiVkZuR04xOWI4cDliVVpjOTFMQ0tzclR3WUZBajdBaXN6RA?oc=5",
-   "time": "2026-12-21T16:48:40+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c04d2c1f972a",
-   "title": "\u2018Should have chosen Aaron Rodgers\u2019: ESPN star rips Steelers for \u2018masquerading\u2019 under Mike McCarthy - Yahoo Sports",
-   "summary": "\u2018Should have chosen Aaron Rodgers\u2019: ESPN star rips Steelers for \u2018masquerading\u2019 under Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVk5lQVBMM2sxQ3FNUUR3WUYxMVNTNE9hVWJRQkcyZEY4TkYtNjZtTUc3aTZtWlN2WkRJOEdETHB1dEMwUV9UZE5pRGF2QUJ5bVFIYjNJUUl6eVVSM1duLWl2Mjlxa043T0ZHdjI3S3RwR1RLUmFubFJFaWVXUXo5X1FMbWJwZFVtQUI0?oc=5",
-   "time": "2026-12-21T16:44:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2c106b97ef7d",
-   "title": "Mike McCarthy Not Enough to Shield Steelers Front Office From Overwhelming Outrage - Steelers Now",
-   "summary": "Mike McCarthy Not Enough to Shield Steelers Front Office From Overwhelming Outrage &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3ZYWDFGMFduSVM1cGQ3OFliWGhkMnJFX3NRLWN1VkhkNnlnS05KaURuSnQ2bkVCNlpHSmdJNFFOOUhOSC11dV9fbEV1Tm9mdExhelRUWU10OW9qRDNBdnI5MEEwa2RLOEJaMU5ia1JqcjBPaE14WXZwdC1SeFhrZkpEQXkxTF9YYWxOT0l1VHRSN0tPWTg4c2lrTWE0R3owMUxIeGJwckZ2ajQ?oc=5",
-   "time": "2026-12-21T16:42:14+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
