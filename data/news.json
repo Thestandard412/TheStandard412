@@ -1,6 +1,8 @@
 {
- "updated": "2026-12-22T05:52:33.529712+00:00",
- "errors": [],
+ "updated": "2026-12-22T07:03:44.035137+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
   {
    "id": "e6d879b635df",
@@ -8,6 +10,17 @@
    "summary": "The Forgotten Play That Helped The Ravens Tie The Steelers &nbsp;&nbsp; Steelers Depot",
    "source": "Steelers Depot",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObGVnRndYVTAwRTdkQkl1elhWN3VyUEQwR1RyZlA1LUFoc1kzcFZXdHhZR3I4XzBXZDdaRE83SUJVdEFmUUdtXzdJV0lQd0VrOTNqTkdhTFlCWk9zWENzNk42N2J2V1BNZUVMc04yQXhPZTdUQVgwbG1kVl9STWdRZ1NVU0drSFQ0cmtPLXFVSUZNaEEwVnJwUQ?oc=5",
+   "time": "2026-12-22T05:03:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "13ece262ec74",
+   "title": "Steelers QB Will Howard Will Start Against Panthers - Steelers Depot",
+   "summary": "Steelers QB Will Howard Will Start Against Panthers &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQUFN2blVhZzhybnRrTWVJcXA3cmkyNGxnVW9DZzRoYjg4UWZvRE5obUlhamhoYkhkYXZqemlFT1BDN1JyanR1aktQckZzYlFZbEVicDhqbU5mRzFvaVVxemM3NlJtSXp4OWlYMTRkWEZpeXVLaE9Da25aWnFSZjJlejl3dk5MRVNpZkdmOUZUZTlVZEtHWnBkbw?oc=5",
    "time": "2026-12-22T05:03:19+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -23,6 +36,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "2b9041421871",
+   "title": "Mike McCarthy Strongly Disagrees That Plays Are Not Getting Called Fast Enough - Steelers Now",
+   "summary": "Mike McCarthy Strongly Disagrees That Plays Are Not Getting Called Fast Enough &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbTVxbUMtTnpFeXYtUHl0RVk3OThGME1GSHBRWENDRFh4dGtiaFVnYy1hQVlQZWwzWFZWLUNLXzFtLXB6OExjaW5MblJpcmNXMTd2b2dySUVUQ2U5Rk92MWhzR2FKUmgzTUhiS2VNUXlLdVlPTVdaX251aGZvQTJmOFBBV0lrUFB5Q3dtSEJKYjQycUJBOFlQQnVaSEhjVFNvMGV2TW1R?oc=5",
+   "time": "2026-12-22T04:47:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "ca284a7a3f01",
@@ -327,6 +351,17 @@
    "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; GazetteXtra",
    "source": "GazetteXtra",
    "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPYzBneTBQa2JDYTRZbk8wcGZ6WEhhTmk4Q3RaSWtkU3JXWnNfenhmM3laWWZjcGcyTzJBUGs3UWJ3WmlwV01JT3NtUXQ0Z2dyQ1lRcm43OU5KMmxHUUVHTG5NVzBSQXhKd0locjJWcHZSRlhqZUZjekpvdGZVMVpyQ1d1SWJBYjhjRnhBVXVQbGRjUlc2dzRqRmhEWk8wOWhvRWY1ajJBaDg2RW9CU2NzTnJrX0d2dHByTXo5cW4zbVRCeVpRdWRhZFgxbmRoeG1wb3RmVUxaUGtrS1BfcWZkeklCSkx0WnVsMURPeUFZQ0ItZ052V1RJS3ZTOVBxTmFvb3RpUF9RaEE3QXE0Yl9CSQ?oc=5",
+   "time": "2026-12-22T00:14:20+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "73d0a8ff846a",
+   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - The Herald Journal",
+   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; The Herald Journal",
+   "source": "The Herald Journal",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQzFMamJfaUg3cENMUzFPNnRDb1VsSWNQRUZzVEdoSEw5ek1OMzRTdU1iTV9oejUxbnNnOFJUaHEzZ1BicmxYVkdfcXdXVDBxblQ1YUpOVFJNUWRxTy1mRTZ0R3RfVTB2WmUwWHBQanNPZDNUSzlCSDdlaUVfODV1RFhtZFFsQ0VqOHAwUUNGaTVwVm9GNWU4dXZoX1FvcWdROER3VW1WNFFYMFktamRPbUxuLXpZRUtHQTU5SGVncDVuc1YzcXcyeDhpNFMtUVJPa2pHdXFyUU1sZGNYbV9vZ29iU3F6XzRWV3BOSXh1ZEVMVkV3UnMzMXNGN3RNZkE?oc=5",
    "time": "2026-12-22T00:14:20+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -2168,39 +2203,6 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
-  },
-  {
-   "id": "a85e3fd98fa9",
-   "title": "Steelers' playoff warning became clear despite historic defensive showing - Still Curtain",
-   "summary": "Steelers' playoff warning became clear despite historic defensive showing &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNXBfaWl4SGNlWDVPY3RKWkxzR0JlU1VfVmVHT3FrWFFiZVIzRGFvUV82N3BseFcxZXNEU2JJb1VnM0VGTTRNWU9zTmY0dklHeXpIbkVOUlR2UUVjS2lSM2Z4MjZHcHg4dTZYcHFOS3hrU09wNHFEMjJFN0RkT0ZBLUcwVjlwNWx6d1FoUHJqVmZlV3FIcVNpWjdiVmxqLXBha1hNb3ZCRkdHZk44b2FhR05idFdlRExrSThoUnRBWVAxbXM?oc=5",
-   "time": "2026-12-21T17:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d4539c1a1564",
-   "title": "Pittsburgh Steelers may be left with no choice at quarterback against the Panthers after latest update on Mason Rudolph - A to Z Sports",
-   "summary": "Pittsburgh Steelers may be left with no choice at quarterback against the Panthers after latest update on Mason Rudolph &nbsp;&nbsp; A to Z Sports",
-   "source": "A to Z Sports",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLXRIWG9MQTNKLW5vZTZJc2ZHWUlfYm5vOUUzOUtocl9aZVRlTUpCVWdpSVBwY1dvSTJ6V1E2elFOdXJ0TFJyOTZXbERKSjZMMVlFY0RPZklyS2djZXVtZjdoYWxBNGJkcTZuT0RiM2hMTXpXVDRtd3VMS2NkTzBvUVlUVEZ3Y1V6OHB4bHgwSXdVdWhoRkVmZXFiUGNSOHdqLTVzd3JhQWYxTVM3Y083YmhvM3F0b0lfamww?oc=5",
-   "time": "2026-12-21T17:00:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "09216f6151c4",
-   "title": "Top Initial Graded Steelers in Week 15 Tie vs. Ravens - Yahoo Sports",
-   "summary": "Top Initial Graded Steelers in Week 15 Tie vs. Ravens &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxON21tODR3RFg3N215SGJTMXpDSXJCRVZVZVJWc2h0djZVeWc1Z1M2UEg3dVQ3b2Z2QVo4SmZsYjFHNExQci1OZjdWMHlJN1JvYkNMMXhZUk1nX2JvdVJlUzREb1A5aDVZb3p4czY3aGZkUnhPZGFpOFc2SzIwc1JZRWtJcEtaQVlqRHI4YWZR?oc=5",
-   "time": "2026-12-21T17:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
