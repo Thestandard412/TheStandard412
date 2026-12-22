@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-22T09:52:52.622223+00:00",
+ "updated": "2026-12-22T10:50:18.053780+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "564c91343f9c",
+   "title": "Steelers finally give fans what they've been asking for at quarterback - Yahoo Sports",
+   "summary": "Steelers finally give fans what they've been asking for at quarterback &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNcWJiUHlsaF85ak9vWnVBSzNkRHhwM3FOeGNYWW5XVFdaaHBWcjJMQlVlcm9GMEVvc3pRaG9QTHZmazFSamZfXzRpZEN2dEVENXJUMTdtbnBveW10OUlmdXZlNkpJaENnc0hrVXVURWN2UEo3QXFBamRtejMwUUhJcnBOVF9FVGUxSFdWU255S2JsQQ?oc=5",
+   "time": "2026-12-22T10:13:12+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "7d35b5e9d85c",
    "title": "\u2018He Has Zero Respect in That Locker Room,\u2019 \u2018That\u2019s Not What Steelers Football Is About\u2019 \u2014 Ryan Clark Rips Mike McCarthy for Eroding Pittsburgh\u2019s Culture - Yahoo Sports",
@@ -663,6 +674,17 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "041845db1d79",
+   "title": "How The Steelers\u2019 Tie Impacts Their Playoff Scenarios - Steelers Depot",
+   "summary": "How The Steelers\u2019 Tie Impacts Their Playoff Scenarios &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNRUlmWl9JbFJnWGFGVVo3Uzh3dGVXU2t3UFQwYzhvUW1YbE5FZXJPQ2JiNXZGekhTd3BaUllWbVYwd095bGc2eGVCemRSXy1uRHdySHl4aVV1a1liWnhKT29MYUlFZzJpUzh4S05PaFdTbUo4QzRiTVZhZUtrU1ZzcGRoRlhGaUFUN3NETzNUcmE?oc=5",
+   "time": "2026-12-21T22:23:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "2a9ac54c2eef",
@@ -2181,28 +2203,6 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "cb89f4ad15bd",
-   "title": "ESPN's Laura Rutledge Responds After T.J. Watt's Comments About Rodgers, McCarthy, Steelers Convo - Bleacher Report",
-   "summary": "ESPN's Laura Rutledge Responds After T.J. Watt's Comments About Rodgers, McCarthy, Steelers Convo &nbsp;&nbsp; Bleacher Report",
-   "source": "Bleacher Report",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQRU9LclBMcHJSSmxQWi1lV0NKckpXRGF4b0k1YlJBY0h1Z2J3UExja3pyRXVOc3hEQWtLTm9wN3J5RmVPMTd6cGZPa3dFU2J4bWhBMDd0Z3U3dldzQVE5NXpaSWlJWXNra192UW1BRFhRd1JfLU5MMWV2SmROSTBXUmYyeFdWRWg3cTJmUVhXN2ZEUk9iY2w4RndIMWNRRVhySDFybDlYQlU2X29yM1Qwd2E2NGVlU3hkRU5aWEJYSlJQbDBld1A4RFpwVVUtQllPdGc?oc=5",
-   "time": "2026-12-21T17:25:56+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a9f24699983f",
-   "title": "\u2018Wasted Playoff Potential\u2019: Orlovsky Rips Steelers\u2019 Offense - Yahoo Sports",
-   "summary": "\u2018Wasted Playoff Potential\u2019: Orlovsky Rips Steelers\u2019 Offense &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQWFA1VS1fVFlzWjlWQmNnRW9Xa3JtejAzMHJXWWY2ZzlrZ013emhyb01RbTJRNmRCckhXZnZTMUdMT3hwV0V2eWt2N1NhNG82ZjZvS0xDaWMyT3U3RjdyQ1owX3AxV1dhSWZhcEduVGpHMVNQZlVodmtHOWpHUTdCMHJNZFRiVGdWZVM3QkludEpNdTg4dFE?oc=5",
-   "time": "2026-12-21T17:19:54+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
