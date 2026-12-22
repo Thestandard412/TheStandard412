@@ -1,7 +1,86 @@
 {
- "updated": "2026-12-22T01:00:57.570058+00:00",
- "errors": [],
+ "updated": "2026-12-22T02:03:44.305167+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "3857d516f16f",
+   "title": "A tie at Pittsburgh was progress for the Ravens, but that's not saying much - WBFF",
+   "summary": "A tie at Pittsburgh was progress for the Ravens, but that's not saying much &nbsp;&nbsp; WBFF",
+   "source": "WBFF",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSzU0Yy1JREpaU3RxZjIwT3VaM1BpTUw5azNaZFc2WEplWkc0M01TNTd3VHZfYVBaTHpiZFRQN2tGSURuNi1VMS1MMW14YXdERm1zMFVyNzNFa2NfRDc2d1ZRbDY4ai04ZTZVbDZEd2xaWFRtVUtzOTJKOHdZVjVZTE5vYTFVOF96X0ZveklfblkzVm1vb0t0aTJLYmU4UkoyWkkwdw?oc=5",
+   "time": "2026-12-22T01:52:55+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "b50a17c01b2a",
+   "title": "\u2018I don\u2019t agree with that\u2019: Mike McCarthy breaks his silence on Steelers\u2019 communication issues - Yahoo Sports",
+   "summary": "\u2018I don\u2019t agree with that\u2019: Mike McCarthy breaks his silence on Steelers\u2019 communication issues &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWEtRX0VhRTBpc1A0Skl4ODFPelNvZnVfVGxMSVc3RVZFVkJURWhxM0tBcmotdVZlNzBQb3QzT3QxbzQ3ekNuMFhsZEJYdTdLN2VkVkxhUG5kYlZGaGVuaExtQXc4YnBPMkZHU3ZDN2FQQ0dXalB6ZmJzWTFzQ3RlcGhSS1U?oc=5",
+   "time": "2026-12-22T01:47:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3047a0b30aa4",
+   "title": "Steelers may not fire Mike McCarthy for 1 key reason - Larry Brown Sports",
+   "summary": "Steelers may not fire Mike McCarthy for 1 key reason &nbsp;&nbsp; Larry Brown Sports",
+   "source": "Larry Brown Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUVCdFdxOERialNrTVZKUFdldWYyUHpvaFhXLUxnM2tJRnBUM3Ruam5qZWNfYXA2UnlmcXJhUDZxTFVvaC03Rkc1ZE5mdWhWMmxxdS00T056VzRUVVA4NU0zRDV6dGhPTmp2YnVrSmxHb1ZKSkk3ZjRXaUVWVlRYS3kyQlJqREdESFpz?oc=5",
+   "time": "2026-12-22T01:37:34+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "980106535b36",
+   "title": "Steelers Locker Room Reportedly Revolts Against Ownership's Decision to Stick With Mike McCarthy Despite Ongoing Struggles - Yahoo Sports",
+   "summary": "Steelers Locker Room Reportedly Revolts Against Ownership's Decision to Stick With Mike McCarthy Despite Ongoing Struggles &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOMWZKM3UxZnNuaGxwWi14cXdhN0lfU0VJRUpkNXJGNW9JOHE1Mk9qZURjRXplY0g3TDVPQ1Noel9QOU5WWDFReG9xdTdyRm1tOTloaDIwSHRfaUNRNHRtZkZoMGM2cUhJRm1lOThwS2FUZlg3UTJONkh2YVhNbDFrX1Z5SHkwLTh2bHo0dW9OcnFPT09pSHJv?oc=5",
+   "time": "2026-12-22T01:08:00+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "de45b2794bb4",
+   "title": "Patrick Graham Shares Message He\u2019ll Send Steelers\u2019 Defense After Sunday\u2019s Tie - Steelers Depot",
+   "summary": "Patrick Graham Shares Message He\u2019ll Send Steelers\u2019 Defense After Sunday\u2019s Tie &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYTVXbWVZaUd1c1BHS1YybUVvdkZvYXV6LWNSaFhBYVFWYnpFcGM4MVB5NWpSVWhSMFhyY21EYXdOWjYyOFpQN3ctc0NmRE1NLU9oUG9CbERHN1ViQUlvc200TUMtWXk2YkN2UVd5ek54V1lPdF9lMldvYWxkSEZLaTZYMzlUTFRQUlQ1Y0NYY0JFMEJYR055cEdmQ0JiTkNaRS1FRG5oX0ZoUEMzRmc?oc=5",
+   "time": "2026-12-22T01:03:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "51207adc57c8",
+   "title": "WATCH: SNR Drive (All Episodes from Week of December 21) - Steelers.com",
+   "summary": "WATCH: SNR Drive (All Episodes from Week of December 21) &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTd6NjJjdmxSZGVJU0pJMFdjZFdTU0FUc09YeklTYVY5VDlpX3VkQ05TM296QVhDOTIyVnRhN3Mtb3IzcnRLRDcwTTJlT1JuSW83RThZYnNVYXY2U1JvUER1Ym9pY3luekJQN1NpblZVUXA3YUVhd1BiZFhkQXl6aF9ZbV9wcU5LSlNR?oc=5",
+   "time": "2026-12-22T01:00:35+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "2b22c19b3670",
+   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - kare11.com",
+   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; kare11.com",
+   "source": "kare11.com",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOR214SjkwbWRiZHpTMGJaZ085OTJQM1d6Zkl5XzVJb1dldk9Sb1BMZnMyeDNQLUdXQ1JabkZ0RnJUNUg5eDVUQXUyMXl0ZEhHSXBpQVlWZnhLMEFJeUVTTTNhdnJjSmVkeVdqUEpVX1NSQktndmw1UXZ4N2Jld1dLZkZTVXBlYVN6VExud19JdXNfNnNpSEdGWmFiNnJobUtiX2FFQ2wxMkdUckt5UFFxdjNLejRBZTU1cE5UZE5KVlE5bTFmcnFVVHE2Ny1KUlRLbXhMNGszbXpHdGUtcjQtam96blRJOGQtYnhxSVdCY0JmUU5xUEd2TWRXbjY4aFE1REZ0T0VHcGIyV09Xak9meHRVbF9wVXJIVGc?oc=5",
+   "time": "2026-12-22T00:51:45+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "0c8925a082db",
    "title": "A tie at Pittsburgh was progress for the Ravens, but that's not saying much - CTPost",
@@ -22,6 +101,17 @@
    "time": "2026-12-22T00:38:34+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "445c3bdafdf2",
+   "title": "Insider Gets Brutally Honest on Steelers\u2019 Mike McCarthy Hot Seat Rumors - Yahoo Sports",
+   "summary": "Insider Gets Brutally Honest on Steelers\u2019 Mike McCarthy Hot Seat Rumors &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZWpoa0h4dU11c3BKTENFREtOTW4ydVJjV01vYWJlMkR6LWs5QVN1M3FpdU1TUjViSTFkWXpsNjAyT1N2NTBkcTVDT2JNNjhTVnhkU3NJRC05Z3l6VFhkaFZWZ1dzcURkYW1ET0xyTTdFcFFGNGd2ZElDcWF2eUNYVWRxd3piS1UtaHk1Z1d0TEJTZ2hV?oc=5",
+   "time": "2026-12-22T00:32:00+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
    "importance": "low"
   },
   {
@@ -63,6 +153,28 @@
    "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; \u5df4\u58eb\u7684\u5831",
    "source": "\u5df4\u58eb\u7684\u5831",
    "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMHJRXy1qUjNNZ0tqMjJGZGlJRjRBSXhYMS1VOFVONU9pcnQyM01PNUUtZi1ubkRHUkRkT0V2dTdwUVVQSE4wTlZ2RkxXWjlIamx4REJfZkxfdnpqdlVUVll5empqaFJwRkVFQWY2MWtsVnRySW1fYVRkdXpJMkNoZWhiakxtdkI1bG9yM2NNb1kzOTJaUmpYNFFnZVRLb2ZzU29sSzNSbWNlT29kTXJxSTlVcW1tcWQ2dUN1OHBycm1FbUZ5RTY0a3ZyTW10UEtPbUNRb18yX0loZw?oc=5",
+   "time": "2026-12-22T00:14:20+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "bc1ce0f8e8f8",
+   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Times Argus",
+   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Times Argus",
+   "source": "Times Argus",
+   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNV0NvQk1DSnV3UjYwSG9OeWtEOHZ1Y1FHT3M4eC1nZEpFMFZYTlpfb25nckQ1LUpqU0lKMmU5eUpVQnhQQ003eXVZck9zNXRTU0lQRFFTSHN6WktZWkl2d3hJdGpHOHJEOXpZTnByZTBaZ09BTFRFeE1yeFhqMHpmYTNncnJIbVdwMnozOUo0NGEzRlNmUDZyS29aQzI3eWswNU92RkxXd0ZzRDc1bHZxRk5vNUlXY243azV5YmlXS2R5MTN3TDVFbF8wd0pVYU9maWgzaUxRRWVpUE5rX0dQcVpuSjQ3TDhROEJ6UEN2OGQtNnN1Z3c4cGJjamJXX3BPcW1oOWhEek5ib1FIVDNfdndEb3lOaFM5UzdyNEl0UQ?oc=5",
+   "time": "2026-12-22T00:14:20+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a4238fe18ce9",
+   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Beloit Daily News",
+   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Beloit Daily News",
+   "source": "Beloit Daily News",
+   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeHVoRzdveFJHaG5jWFJ0SW0yZ2NLdU15LXZJZGljeEtlVWtUS2ZIVEMyeUg3b1BhRlJLZDAzV2R2Rk43a3hEY3RKazRyX19FNDdWNjg0dlh0S2dRVHNwSHNnWVNNZVVGajNzQ3VKbXNnNVZQWl9Wak5FT19YMG1fWHJEWEpKMk1nRmFhWTlzMVV0VTV6RlNVb0pxYmVuLXc2TW92YW1OaDRqSGFHbUVJMXRTcmZscVE5YjI0Q1Y0YklhQ3dSU2tRLUJtdWVqd2hOTEw0cUN4Z3Q5UjUwVV8ycFREV1ZDdGQxNk1OSGJBb1dEcS04ZGNxblBLRXR2enplaXNUZlZMMnBPYVM3c1VudkxPTWlzbEtO?oc=5",
    "time": "2026-12-22T00:14:20+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -135,6 +247,17 @@
    "importance": "high"
   },
   {
+   "id": "3e78d1aadab6",
+   "title": "Mike McCarthy caught himself while discussing Will Howard \ud83d\ude05 (via @Pittsburgh Steelers) #mikemccarthy #steelers #nfl - NewsBreak: Local News & Alerts",
+   "summary": "Mike McCarthy caught himself while discussing Will Howard \ud83d\ude05 (via @Pittsburgh Steelers) #mikemccarthy #steelers #nfl &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOQmhwZWpxbXVwNy1uRWpMZVRsZlVreExVdGlubTY1SWNrZmJlMFdTR3BweEg2Q3ZwTVpqeFY2RnMzeWtRWWJTNE9jRXFRaHZWYUhyMXdwbmxzZVJYWlBEbERyd29LQzJ6Q1FZbVZrdjk3MGxUalh6bHBrbjJlNndOSE9VcEFZWHNwTFQxSEdJdEIycEdZam41VWJqVVk1R1NLWl9IY3RLMEJhLXJZcXF6clJlUHlFUk0wazNfYmRfVDhzWnQ4Z3BLQ1psWEs0RUtBX1RKVXB5U0tsekJPUXdMcC1GUHhiTVZBZjNLZ2VodnpYZVF0aXpFZnE3NWJKSUlFMTFz?oc=5",
+   "time": "2026-12-21T23:11:48+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "7019dc12f92b",
    "title": "Adam Schefter Stirs the Pot on Uncertain Mike McCarthy Steelers Future - Yahoo Sports",
    "summary": "Adam Schefter Stirs the Pot on Uncertain Mike McCarthy Steelers Future &nbsp;&nbsp; Yahoo Sports",
@@ -187,6 +310,17 @@
    "time": "2026-12-21T23:00:02+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "9c8f55a8179c",
+   "title": "Pittsburgh Steelers\u2019 Week 15 PFF Grades: Another Dreadful Offensive Performance - Steelers Depot",
+   "summary": "Pittsburgh Steelers\u2019 Week 15 PFF Grades: Another Dreadful Offensive Performance &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcU8zdlZDRjZfdXVMWXF1WEIyQ2pYbVZabkNvbjQ1VDBNQURrdk8xalY0V0ZiQzdnQTNvODBrZmZoSU9VTFUtSW5WcFhYNE5pTXBJZEQwNWFyd1c4Ykdla0Y1OTEtbWRZWHRNRVZici1aSDRwQkpvQXBEb2dhT3FLLUZGU0RpOXBRdGp1d2QwcEVFVHNxMFJuMmFjYkh0X2NSWG15bDRPcVZOTFRoMldwemtn?oc=5",
+   "time": "2026-12-21T22:47:04+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -245,6 +379,17 @@
    "importance": "low"
   },
   {
+   "id": "fb13f39d52d4",
+   "title": "Mike Tomlin decries Steelers\u2019 \u2018lack of organization\u2019 and urgency in OT tie with Ravens - The Athletic - The New York Times",
+   "summary": "Mike Tomlin decries Steelers\u2019 \u2018lack of organization\u2019 and urgency in OT tie with Ravens - The Athletic &nbsp;&nbsp; The New York Times",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcXZPQUlaN1hrVUNaYWZQQnBlNEQ4bkZUMllZU0hNX0x3X0R2MkVxa3VMMTNEWDRmUWE4dV9pUElKSXlyMmdoN2h6cWswRmVxWG5JYUprY01nZUF0VUwxVW52cEtkT3ZWUmVzNnd5TTBObWcteFZHVEIyRm1IVzd0aFRrV1NJT2QwdDZPNTdkeGN3U3BwRktCMlFNYzA2Y2hSMHBJRHZBOVBPSXZ2b3BEajd5RQ?oc=5",
+   "time": "2026-12-21T22:28:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "2a9ac54c2eef",
    "title": "Steelers Made a $60 Million Mistake on Mike McCarthy Amid Player-Led Revolt - Yahoo Sports",
    "summary": "Steelers Made a $60 Million Mistake on Mike McCarthy Amid Player-Led Revolt &nbsp;&nbsp; Yahoo Sports",
@@ -272,6 +417,17 @@
    "summary": "Steelers\u2019 Plans for Mike McCarthy Emerge After Players Reportedly Express Displeasure &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQenZTX0dicFduVmZ1WXNLTVZlT1AwdnZnemtla2dleldhdW1id2FZY0MwQnZraWJoLVU2MEZtZWFtVjVyc2pOTGdLUURYUXJYMWxrV1lFMTZSODdtMDIxQm5MTlNIc0JuUmdJRDdCblRZT19ISXlCY2FBaTNNcmFKRndvcEMwMHdfT1Z0OUtmY0VrZ2V2eUdseHlxMS1uMWZMTlA3MUplWXBXQ0tQZ05oUXBmdnZwWndFVEFMNGFJTQ?oc=5",
+   "time": "2026-12-21T22:19:21+00:00",
+   "cat": "Players",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "5bce497af7a7",
+   "title": "Steelers\u2019 Plans for Mike McCarthy Emerge After Players Reportedly Express Displeasure - Yahoo Sports",
+   "summary": "Steelers\u2019 Plans for Mike McCarthy Emerge After Players Reportedly Express Displeasure &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPMGJYb3EzUG54WGdLN0tNMmkteXRoWlY5enVXa01Jd1NBanp2RnExanVNZTlrZWgzbXRDVnZ1dDRYdUFpYXhpU2ZzaldWeDFjTnoyTjM1VWYzcDhURjFuTFRUSDFfbjRCY1R4MEpqYXBxX2RGVXF2VVloSHBmR1dTQWx6YXdyOTRxWEItbDN0eDlyZw?oc=5",
    "time": "2026-12-21T22:19:21+00:00",
    "cat": "Players",
    "verification": "Rumor",
@@ -318,6 +474,17 @@
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxONEJDdS12TUNGcFgweU83UWRVN0lSN1RoNXpEZHhOMGFrbl92bF9qaDIxa013dl8tU0lqRFdPRENEZkhnUGhRaVp2TmxBdFNRaXJUajNlT3ZYeENmLXFkdk1rVFZVek5hV1pxNXpZbkZDODBDeGdJZW5YSk1BUzVIQUV1VlpXRjkxZjVfV3F2dHRJRFlYdzREVDBLSEltZnRCS2g4?oc=5",
    "time": "2026-12-21T22:00:01+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "96eb3f09f802",
+   "title": "Steelers AFC North Round Up: Pittsburgh Fails to Take Advantage of Golden Opportunity in Week 15 - Yahoo Sports",
+   "summary": "Steelers AFC North Round Up: Pittsburgh Fails to Take Advantage of Golden Opportunity in Week 15 &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWXVnUUtfVEVab1haRUo5c0VsUzFtVjgyU0RaTDcwQTdRQVR1a2NQeVY5SGZQSm5UNkNBR2R4RG5FWWZrODluMEJIS3lBYnQzRU9Gc3BiZzdMY29PcVFKbFdnWU5KaF92cm9tbmpwclJRUVhPTVJRZ1hUdlRzaWNvZFZNSkM0NmlEcDVGSGRVeWlJQQ?oc=5",
+   "time": "2026-12-21T22:00:00+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -740,6 +907,17 @@
    "importance": "low"
   },
   {
+   "id": "82bc0ff876af",
+   "title": "Report: Mason Rudolph has \"extensive\" hamstring injury, could miss rest of regular season",
+   "summary": "The Steelers may be without quarterback Mason Rudolph for a while.",
+   "source": "Pro Football Talk",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/report-mason-rudolph-has-extensive-hamstring-injury-could-miss-rest-of-regular-season",
+   "time": "2026-12-21T20:39:25-05:00",
+   "cat": "Injuries",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
    "id": "2b8655f8e957",
    "title": "Steelers Get Bad News on Mason Rudolph\u2019s Injury - Steelers Now",
    "summary": "Steelers Get Bad News on Mason Rudolph\u2019s Injury &nbsp;&nbsp; Steelers Now",
@@ -1068,6 +1246,17 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "87390f4deecc",
+   "title": "Will Howard named Steelers\u2019 Week 16 starter after Mason Rudolph injury - Yahoo Sports",
+   "summary": "Will Howard named Steelers\u2019 Week 16 starter after Mason Rudolph injury &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTd5cUNLQ3pocDZNb2FEOXRkVWphMEphZUxoVlNod0swb25uNHZHT0doU2FJUkZTYm1nWWxYc1BCNHlyMXBjVkRMdzd1TE5zcUVkcC1QTlVFeGFOa2ZCelJ0alZST2FhWG4zT0tIU3ZoZkJxbTF4M0J5aXRseEFzSVBXTHZEMThSV3pGSmwyVzZqVmls?oc=5",
+   "time": "2026-12-21T20:17:46+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "10771aa4cb2e",
@@ -2013,193 +2202,6 @@
    "time": "2026-12-21T15:42:14+00:00",
    "cat": "NFL News",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "90f43d50ea3a",
-   "title": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie - Yahoo Sports",
-   "summary": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTWJ2Q0dQeW10SkxyNnBCQjNqRE9acmRfQ2pWdXBGbUJ0U2J6WjM4NjNjZlV3bUhTZWdyNUZhSTlhN1FvU1EtQ0x5czByQUlCWkt3SGRGSkwyMlA4MjRzZmI5dVRJVUd1OEozWnpFaWxHUGhveXFwOXcwdmg0SDd3bTdjZUlsXzhEZDl3Y2xR?oc=5",
-   "time": "2026-12-21T15:38:53+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "98ec5aa06d6b",
-   "title": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie - New York Post",
-   "summary": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie &nbsp;&nbsp; New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUjVHVTdheWFjUmxsWWljX2EyWGhULXdyb0R2ODdDenVQemhkbHhwTFk0TERUeVFpWWcxc2trYVVldG10b2xkR1lqN3VYY0hmS1M5bkZfUjNOd3FfOFVIN05tTE53bDVhdmZkV0dVTVUwdG5hQXFWQk14MHlzenFQVnpiZ2huT2w3WlRXSlVuOWRwNzg5T1F5dWdFWEZoVndsQkVXc2daMlU?oc=5",
-   "time": "2026-12-21T15:38:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "22c8a54849d3",
-   "title": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie - New York Post",
-   "summary": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie &nbsp;&nbsp; New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOemFRT29JZUJQTHcwNTlzZmpqNWE1U2FmWW5jQ2tZcXMzNEZDMlpyUmdJUGpRa29nTEszWnJncTg1NkFZUUwtel9jWVhzMWFxNlZjRDVjRTNFT2RVQk1pYmxOSG03dTNtS0I4Uk9BN1FqbkZ2S2w1cEo0aXpVLWhXWHAzVGRIbERMN1kwdmdTcnE2MEFmUjZsbnNqQ2JJUGM1cnJsX0tlTmY5WkNCT2Y4Und5UmpacGZ1bmJoY3ZfNmZJYTVkSFQyRVdPT2VSUG4wTnFtM041dTBHV3Vfc2c?oc=5",
-   "time": "2026-12-21T15:38:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0a468aa65f01",
-   "title": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie - New York Post",
-   "summary": "Mike McCarthy reveals what went wrong in mind-boggling Steelers tie &nbsp;&nbsp; New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMiywJBVV95cUxQOS1Cd1F6SHpkQzZXbFRpZG44OF9PbldXbF95MkYyTVNoZzdHXzVQYk5LSkY0MnlwTFdZWTRPTGQzZGVEQUJPcWhLV2IxUlJQQXg3RkhuaWNlaEU2ZGd3NXdsUWJXUk9ueDdadm5wYmdmRGNxUWlFUWFta1EtUl9KdFZSRDNJQThGYl9yQXV1d1BlaWk5TzhlYzU0cjJIbU53c3REdzdybms5WXRJemJPTjZSRTRhT2xlQUNaS1N5Wi15TGp2UGhFSzFBZ0hGeGtlNFVzSE1ockR5bV96aWN4bHNkR05xTFo2ODR4RXNCUDh6eGJHOE44eGpmaHEwaVRNZS1tak5memZNZDFkXzVZUkQ3ejROMXh2aVQ4aWhLOUpibE5YRnoyMEFkVzM0cUVEOXhfQU1YQTZZRElXa25JMjBHYkVjWTVhM18w?oc=5",
-   "time": "2026-12-21T15:38:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "84124473e4fd",
-   "title": "Mike Tomlin on late-game dysfunction: \"The Steelers lacked organization and urgency\" - NBC Sports",
-   "summary": "Mike Tomlin on late-game dysfunction: \"The Steelers lacked organization and urgency\" &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQLThtSTBKRTlEVjZxQm9TaHFxLUlfM2w3S3hlYW45UHdsbXZQMDRGSkhGTXJwM2N0RE85dUNpYzdsYVJSNmRMQ19vUFdaTmVvU3hueUtPc1EtSGlrZHl6U0xGVE1rRWZ0eUhKelpEYm1vRTVZVHA3UnBZMjdGdkJsTnBCcXBXZExZT2JSR09sOEV4eGtkYmN3Q1EtZ0lUdk80T1J5VjVGaWdieXkyMzQ2NXh5ZGltMU9DWGNsb0ZKRzBkNF9xcTR4cHJPZUVfbVU0T1VHVEhaUG1mZmM?oc=5",
-   "time": "2026-12-21T15:35:23+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "0fc1c376a059",
-   "title": "Steelers' Mike McCarthy Reveals Why Will Howard Didn't Replace Mason Rudolph in Ravens Tie - Heavy.com",
-   "summary": "Steelers' Mike McCarthy Reveals Why Will Howard Didn't Replace Mason Rudolph in Ravens Tie &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdWhZTFBla2VWekktRXBONG1MWVd3V2ZvX1BCamdfbThaaGJ2dVlJSXhOYmRZSk42bWZCb1NaOGRwdUMzTEtaQ1BQRHlCcHlxdHhFY19qR01LczYtcnU5Z1JVZ0FQZXRRZ1JfQ0lUOFViazJKMExkYklMT1hDT3VMSHV4SlpRSVNCTW9XbUZWMFllWnQxVWlxYXdDVXA?oc=5",
-   "time": "2026-12-21T15:34:34+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a68c3e2952ad",
-   "title": "Where Steelers Sit in AFC North, Playoff Picture After Tie - Yahoo Sports",
-   "summary": "Where Steelers Sit in AFC North, Playoff Picture After Tie &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOaXhzOFJ6SnNEVVNtQnltN2FUNEpwa3VGWldHX19UQ2l3c1Y1Z0ZMd1ZfZ3o3M1U5Z0tBTjBmSVc0NUYxTmVpYklObXpER1o2MktJUUdMLUJHZjl5S3VpRWpsZ3FXcGNfdTJuNTNYeUk1Y1lEM08tMTQyRzVjM2RaWHIxZGtYWHZL?oc=5",
-   "time": "2026-12-21T15:31:57+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f888fe431ca4",
-   "title": "Will Howard to start for Steelers, Mason Rudolph out with hamstring injury",
-   "summary": "HC Mike McCarthy told reporters that Rudolph will be sidelined for multiple weeks.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/will-howard-to-start-for-steelers-mason-rudolph-out-with-hamstring-injury",
-   "time": "2026-12-21T15:30:34-05:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "3752b174d562",
-   "title": "3-time Super Bowl winner has sobering read on Steelers\u2019 fiasco - Yahoo Sports",
-   "summary": "3-time Super Bowl winner has sobering read on Steelers\u2019 fiasco &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQS3V6WmFndURUcy1EZGhBNi1taTNFRU9LVm9zYjBvMFFYVnhjU0ZzbjlIS1o0LTRqRERzUWhidjBmTGFKbXZEdmtRVGwyQWxoeS1Sd1FyT01vSWJTUHg2WGU1M1pnSk9JMzRFMFpWM3NJUlZHdi1mLWxtZEs0SmxlbUEyYw?oc=5",
-   "time": "2026-12-21T15:23:51+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f0f29f44537e",
-   "title": "Pittsburgh Steelers 2026 NFL Playoff Simulator - The Athletic - The New York Times",
-   "summary": "Pittsburgh Steelers 2026 NFL Playoff Simulator - The Athletic &nbsp;&nbsp; The New York Times",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUtLTFItOWg5azJGcS1fTF9sQ2N1RlNaZ1VuOVdLZTBQTnZFMWdxVnlIUS1Na3c0R205c1hLQ0JzejRTRmJ2a2F3ZU5tM1N1ejh2NnAxMjhhdlFXdENMcW1uV1V3eFRublo1WFl2cVBQOHdMOHVUNjl0NVBDUVZDQ0NmUlZudkRKVTROOFQ4WjVUWm1GdTZHU0g0X3FRby1EX2twZ0x2WGlWdmgtc1NQX0lhRmM5LU1hZE44?oc=5",
-   "time": "2026-12-21T15:18:36+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "02083e1758fc",
-   "title": "Steelers rumors: Mason Rudolph injury update puts Week 16 vs. Panthers in question - ClutchPoints",
-   "summary": "Steelers rumors: Mason Rudolph injury update puts Week 16 vs. Panthers in question &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOcEZOa256Sl9KQXZCazJhaWp4N3RPZnhMTExYaXgtNTV5M2FkZl9UTG1vOWRWZERqdmVnbnlGOFdsWWZ0cGduT0VKX2ZGRGlBdHVaelA0SHJ3OTc3RS1WNTNHMDhLM2w1cUZINjlvMkNiQ0gxR05ha0kyQmdYSVJ1LWs3X1ZqN1JrNDdRQlFIY0tjYjNJQ3JXWklYMWVUaTgzSkhXX2E3UkJVdzk2WlpMaHlWRWJyOVRYZmQtemUzRGp0VFhf?oc=5",
-   "time": "2026-12-21T15:14:30+00:00",
-   "cat": "Injuries",
-   "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "c82817c9cd2d",
-   "title": "How to fix slumping Steelers: Mike McCarthy needs to take Aaron Rodgers' advice before it's too late",
-   "summary": "McCarthy didn't listen to Rodgers a month ago, but he needs to heed his advice now if the Steelers are going to turn things around",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/how-to-fix-slumping-steelers-mike-mccarthy-take-aaron-rodgers-advice/",
-   "time": "2026-12-21T15:07:23+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4f495942fecd",
-   "title": "In photos: NFL: Pittsburgh Steelers vs. Baltimore Ravens ends in a tie - All Photos - UPI.com",
-   "summary": "In photos: NFL: Pittsburgh Steelers vs. Baltimore Ravens ends in a tie - All Photos &nbsp;&nbsp; UPI.com",
-   "source": "UPI.com",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPXzg3cWtEbnF4RF9kUVRkblZ6RTh4bkN0dTVUY2FURE5JdUliVW9oaDBBUThpSFBPV2UzRFNRSGVRQnMwNGxmbHZsdk9wRnE1SllRQllYTXBTQkE3QVJKXzNpb3NzbEdiN0lodF9UWG1LVmx6OTY4bmFMelU1UGF3VUVKTGVsYkhXOHNkWUQtVV9GTVZ6VHVNdmh4UUZqRVpUVWV5Smxn?oc=5",
-   "time": "2026-12-21T15:03:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b146d159a33c",
-   "title": "One Factor Deserves Massive Blame for Steelers Late-Game Botch vs. Ravens - Steelers Now",
-   "summary": "One Factor Deserves Massive Blame for Steelers Late-Game Botch vs. Ravens &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORURESU01bmRrQnZzeXV0VU1zaHlVYVdqNmlyWThZZExpQnQtUVJERzFhY243MHZna0J4MVIwaXVsQ2VTQk13WUlIQjRwcWhBQTlkX1o0NnhGN2JxTF9RUXozMnJ4S0xQMkp2aTVKVjNFTXE2ZUtrUzlBV1g1MjNGbzhnRW9ycTBmRVRSeWpDM2JIQ3p4YUVZdXFaekdCUQ?oc=5",
-   "time": "2026-12-21T15:02:34+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f832050ddb22",
-   "title": "How the Steelers Stalled Offense Revived the Rodgers\u2013McCarthy Debate - Yahoo Sports",
-   "summary": "How the Steelers Stalled Offense Revived the Rodgers\u2013McCarthy Debate &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUlZGdm5TaDl2LUhDd0xjdEw5UFhkd0wyUGxxLVpkT3FkV2FIeWVyYW1OMUJrN0ZMMlZ4WXFnR0xiby1SVG1TcFJCQmwxamVKbEh3RWVPUXExYl9NZExRcEM1LUktTVJoQUZneWloMzl0cU5GNU96aFo3a1FWel8wV3FOME41Qk5ZTUk4OEhUSzlidmY5SFJFeA?oc=5",
-   "time": "2026-12-21T15:01:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0c03322a04e8",
-   "title": "Aaron Rodgers' warnings about Mike McCarthy are coming true in Pittsburgh - Lombardi Ave",
-   "summary": "Aaron Rodgers' warnings about Mike McCarthy are coming true in Pittsburgh &nbsp;&nbsp; Lombardi Ave",
-   "source": "Lombardi Ave",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMjhEcjVnWHJzNEptbG94MlB3Zm9BRG9pM2Zqdk5ndkRWUjBicnlYQ2NaZVVZZFVGekRhc1A1X2Flc2ZxTFVPZ3hYd0FkeVhQZFZQQlIyOEU4MkFueERtMFRZSlY4aUNWWXd1NHFFQU9ER1BtdEhhMnE0Uks5VUxFV3NMcDlvSDkyd2RhOUVtSVR5LUE?oc=5",
-   "time": "2026-12-21T15:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e433f985ebe1",
-   "title": "Steelers' dominant defense couldn't save a lifeless offense against Ravens - Still Curtain",
-   "summary": "Steelers' dominant defense couldn't save a lifeless offense against Ravens &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTVp1STBibHRWZ0ktNmtvRnVnOHdsemZYOVJ3TWVERVFvNFRUN01XMkZQLTlvSUV2VUZyR2JSYnlwR3BqZGVlYXJxTVBjbTVOZVpQNjR0VjRVZkJWcXl5M3RjTllHTjJoWnJRa3ZKVGpCZ1hmSHlEc251a3lSMEJCLUlEMFg4c1Z4S053ZkJrczFFMG9vTWE2Y0ZmTGx5aXZ3NXphcHgtb0lLSHMwOVpUZjhR?oc=5",
-   "time": "2026-12-21T15:00:01+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
    "importance": "low"
   }
  ]
