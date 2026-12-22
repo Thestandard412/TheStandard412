@@ -1,9 +1,86 @@
 {
- "updated": "2026-12-22T15:51:47.662598+00:00",
+ "updated": "2026-12-22T16:52:56.813461+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "a7b13e3d6f0b",
+   "title": "Joe Starkey\u2019s Mailbag: Would the Steelers\u2019 season be much different with Mike Tomlin? - TribLIVE.com",
+   "summary": "Joe Starkey\u2019s Mailbag: Would the Steelers\u2019 season be much different with Mike Tomlin? &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOeVlWTUpBeW5UR01YcE9KLVhOU2IxTmlZRmZqaDJnWFFPazlHQURQMFFrVGU0S2RQLVNEQ2xoREZFbWFjaVUxb2d1M0J0T3Y4aVdfN215MnFua3N1SUVjdnBUeFdGQnYxN3hoRFQ3dFBtNGxXbkQ5MklYTUNUcjdHdHF1QndVN0hpVGhvQ0ZSY3k2WFNMS2ZZZzZULTh4UjVCNjJ2cU9yRXNkaThhSE1R?oc=5",
+   "time": "2026-12-22T16:40:04+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "919509523a8c",
+   "title": "\u2018Aaron Rodgers was right\u2019: National sports commentators opine about Steelers, McCarthy - TribLIVE.com",
+   "summary": "\u2018Aaron Rodgers was right\u2019: National sports commentators opine about Steelers, McCarthy &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeDIxZ3lJN2dLLVM1RC11dGh3azNMYUpSVmJxQ21ILXpldEFteW1MTzdJXzJ1VTRrZVBuU01wT05LbWJMbFFxUl9VQ0xCSTljZzByZlp1ejNTeElXdnd3bkRlbE1FUW5TUDBWazV5cWVfMTZHTWoxUkhBdkQxUExiLVhIZS1QUzh6a2JUU2xZWE1rZjFlcTdpV3I2MU15YmlBbmhGMjM5RkdndGdoWlBTQg?oc=5",
+   "time": "2026-12-22T16:25:04+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2d189feb0ed3",
+   "title": "Ex-NFL GM Tells Mike McCarthy How to Extinguish Steelers House Fire - Steelers Now",
+   "summary": "Ex-NFL GM Tells Mike McCarthy How to Extinguish Steelers House Fire &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNVG9aQWFfRnRkVWxrTHNsa3k1QXprSllqU1hsT0VBZHB1VTVRWHZxOW9RejhVd1RlNkJacWNFdjF4Nk9NTVpwMmRpbXRoanZEakNuajRyc0hueWl4SjFTZ1NFd0hpcWFuQkVjRUd5OFNiSTV3bk1oUlpMMXRlOXNSdkZQX09OUzB6LVhWRjFkQmNOVVg0Y1Jv?oc=5",
+   "time": "2026-12-22T16:23:08+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ae2d36b05442",
+   "title": "Why the Steelers Ground Attack Misses Darnell Washington\u2019s Edge - Yahoo Sports",
+   "summary": "Why the Steelers Ground Attack Misses Darnell Washington\u2019s Edge &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUy1zc3BQQkVtMFV4bHdZWlhRNE96b09Jd3FSN0FWN1NQVHFoMlQydDhDOFBKTjJMcUxhTnF5WVY3cXJRUDFpb19EbElRNnNsdDNUeGZsSm9PUlA1QU44SEk1NHIzUXJoOU9Pejc1RHdMTUxySlY2QlIxZHo1ZndqMWFheUpLd25McjJQUFlqSQ?oc=5",
+   "time": "2026-12-22T16:15:21+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "86ef9729c6d1",
+   "title": "Steelers Power Rankings Round Up Week 16: Pittsburgh Tumbles After Ravens Tie, Raising Doubts About Mike McCarthy - Athlon Sports",
+   "summary": "Steelers Power Rankings Round Up Week 16: Pittsburgh Tumbles After Ravens Tie, Raising Doubts About Mike McCarthy &nbsp;&nbsp; Athlon Sports",
+   "source": "Athlon Sports",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPamptdjVwbmZFaWFHNWxSM3hIZ0ozZTd5VzhjT1ZPRm1NYk1EUzhVVDhXMWtvbkt3dVNYNHRDNGdqd1BHM0FPOExXRHZtVUluX1VyRU1wdEJZUk5ZQmdXdC1pUkdjTXMxY1EyeHBtRnlseGZJWUgyV092WGFKOXk2ZXllaDlDQ2QzLTlMeG5KNE55X2IwQXFVSl9YbEphSjRyUmdyMEdCRHRkd0NBQlNzRkR5NGRKVG9wdlBxY0lYd1VnaVNGZlZoU0lWMHdSLTlzbVRRRjlLNA?oc=5",
+   "time": "2026-12-22T16:07:46+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c15812b5f979",
+   "title": "'Appeared To Panic:' Dulac Says Steelers 'Were Concerned' By Rudolph's Performance Against Ravens - Steelers Depot",
+   "summary": "'Appeared To Panic:' Dulac Says Steelers 'Were Concerned' By Rudolph's Performance Against Ravens &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZHo3eDJFdTI0eTQyNlZQQk9fUDhobzdTTF93cXRSNE90OEpyYTczdmh1ZERwbGQ0clNpMXRiQlA4SkJESFJoQzVBNmZSend4WWFUU0ZwUGQ2TEppazc1YXhwZnRYb0ZvVlBlV0FkUV81dGFDMzFVQXQ5aHdVdGxjQmlVOEctYVBaN3pmVkM4NnkzMHFFNkJ6NTVMTWU1Wkl5MGZERFJJMkxPaHNzSmtFVjRWcENTdE83N1hNclYtdzRBZDA2?oc=5",
+   "time": "2026-12-22T16:05:37+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f07bd82f2436",
+   "title": "Everyone Knows the Steelers Have a Mike McCarthy Problem\u2014Except the Steelers - The Ringer",
+   "summary": "Everyone Knows the Steelers Have a Mike McCarthy Problem\u2014Except the Steelers &nbsp;&nbsp; The Ringer",
+   "source": "The Ringer",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOU0l2WUV4RUJMdldWaGRMRWRTZm9icVF0WEpsdHhsaXA5TjFFdTUtX0VzakxiRTd3WE5MdU42SlRWQmNUYUtUQzBqZGVVaDRBWHpEamZPZ0xLZ0E5UTQ1Z0JJSmZJTDhqWm5pQmlDZ290UUR1MllIa2hWWVVUYlN4LV9OSnRnNXdNRXFpdzlOejctYTYtLUlCVV9Td3g2ZTA?oc=5",
+   "time": "2026-12-22T15:58:43+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "3c4e4c3fc343",
    "title": "Steelers\u2019 Mike McCarthy Gets Harsh Offseason Reality Check From ESPN - Heavy.com",
@@ -46,6 +123,17 @@
    "time": "2026-12-22T15:27:25+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3cfeaa30f888",
+   "title": "Steelers locker room \u2018unrest\u2019 is real & could destroy playoff hopes entering Week 16 - The Big Lead",
+   "summary": "Steelers locker room \u2018unrest\u2019 is real & could destroy playoff hopes entering Week 16 &nbsp;&nbsp; The Big Lead",
+   "source": "The Big Lead",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNX3l5OHNvbzlQVXhIeDVVbzRZeUk5Tm40RVBubWxyQU1IMXdRZ2hYWENiSFV2Qkx1aXNJTzdic2xpVDR1eDhmLTdmbUdqdm5SZ1k4QW5XNDc0bFNzMVhacjl3M2VxTktHV2ZVV05jajEzbmZka0JpejhnNFVWSDY2alFiT1czaENuOUVFZUQtcFRxN1NvWHdQZ1M4bw?oc=5",
+   "time": "2026-12-22T15:24:46+00:00",
+   "cat": "Game Day",
+   "verification": "Rumor",
    "importance": "low"
   },
   {
@@ -245,6 +333,17 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "eba1da5a8aeb",
+   "title": "Pittsburgh QB Mason Rudolph out with hamstring injury, Steelers name Will Howard as starter for Week 16 - The Fan",
+   "summary": "Pittsburgh QB Mason Rudolph out with hamstring injury, Steelers name Will Howard as starter for Week 16 &nbsp;&nbsp; The Fan",
+   "source": "The Fan",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTVNRQmNWQVFOZ3pSYWpUSGE1QWg0NUtPT05qNWx6M3czNlIzdEwtU0tMT1BJdTZWTnJKLUo1NW80VmIyV3BMQjcyMmpQd1RWaVVEa0tydVNZc2RONWt2SlNOZlZqNEVJOWVSNWh3THdhUUE3bnJ4SU45Z2U5WVJqTTd5bjJWcFBZV256RjREVG5RWW15MWplV3drbDBoY2JqU1RnZTRYaDV0bW5xRmxpYzdnbnQxOWtZcUJUNThadmprZS1nSUVScE5CN3gyWlAyeFIxakxkUQ?oc=5",
+   "time": "2026-12-22T13:03:54+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "a49594dd09cc",
@@ -2101,105 +2200,6 @@
    "source": "Steelers Now",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE42Ml8taXBHc1FsVVRMTmNVN2Fsai1ma0hiSTRXMXRHeEcyQkhFNEE1RlpISHhGNGZCTGkxTmJyNElJVTRORWlFOTg0dWpTREFVemhSdzVRUkctcm5HRVZoNV9URlNwRjlkaEVOY1ZEWTE2Z2dt?oc=5",
    "time": "2026-12-21T20:17:56+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "87390f4deecc",
-   "title": "Will Howard named Steelers\u2019 Week 16 starter after Mason Rudolph injury - Yahoo Sports",
-   "summary": "Will Howard named Steelers\u2019 Week 16 starter after Mason Rudolph injury &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPSTd5cUNLQ3pocDZNb2FEOXRkVWphMEphZUxoVlNod0swb25uNHZHT0doU2FJUkZTYm1nWWxYc1BCNHlyMXBjVkRMdzd1TE5zcUVkcC1QTlVFeGFOa2ZCelJ0alZST2FhWG4zT0tIU3ZoZkJxbTF4M0J5aXRseEFzSVBXTHZEMThSV3pGSmwyVzZqVmls?oc=5",
-   "time": "2026-12-21T20:17:46+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "10771aa4cb2e",
-   "title": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury - ESPN",
-   "summary": "Steelers turn to Will Howard as QB1 with Mason Rudolph out with hamstring injury &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbGotTGU5c0JOZEFWcGN3d28xOTFiOGlzaENhc3NmaXpJNVY5djhLT3pHcHhiTjVYRlpETG54a3JNVVVUaDdCcU1vYUJLaGN1anc4Y2o4ZTlnWnBPeXotRlFaRkZSdldpcDF5aEM0Y0ZvSVZ1UGRXb1NURFpuWWhwQ2tRaElLM25BbzE1bVhKZGVlWldUNHhfaXF3NA?oc=5",
-   "time": "2026-12-21T20:17:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "459f20ed22cf",
-   "title": "Steelers to start QB Will Howard vs. Panthers - Behind the Steel Curtain",
-   "summary": "Steelers to start QB Will Howard vs. Panthers &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOZDY4cjlYSDYzM0NxLURoRFk1WG1iRUlXNHBtcTM0M00yUlhHMGF5OG1IUy1PUGNZeTVPNVFVX3FvelBWSm1hV2VpQVlGbF9pb0lOd1Zfb3lGNVZmdHBQZGRfUkkxTmhqbVNfLUJBdi1tYWoyUkpOelVvSlNsem9RdzlDb2tYekU1eFpqTVF4SF9CbEJQckNKbk9NMWZoWWZYYjYtXzdvZGVrVmo1dTJsSV9xcXNldXYwdUJ6M0g3d1BXeVp0ZkgxUDRjUVROdXIwRWlHVTZCS1Z1X19QeEtrQkUzQXNzN1BHZEpoTl92VWI?oc=5",
-   "time": "2026-12-21T20:15:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "303f9d123c99",
-   "title": "Steelers to start QB Will Howard vs. Panthers - Yahoo Sports",
-   "summary": "Steelers to start QB Will Howard vs. Panthers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbG43UGhiT2xMTmRwN3h1VEVGenhFakJsOUtIR1JfeE50b0tSLWVXZEpTeXk0Um5jZXZGS05uWnMyNktKVXB6bTltYzRHcmcwN055WVJzcXdYVEVvdkhWSmhsbkNDV2h2bzdXckpybHYwSEsxdVFEbURVOFJ2SDdOakwtNWtmYjQ?oc=5",
-   "time": "2026-12-21T20:15:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9a80ef5ce108",
-   "title": "Steelers Name Will Howard New Starting QB - Sports Illustrated",
-   "summary": "Steelers Name Will Howard New Starting QB &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFpjTUlBMjhqY0s0OWN1Wk1tMmRudTN6c3FFSmlNLV9qYlJOWW5kZXBFdVBEUFZ0RHVLdzJzbUxIeTdRSHVUeDhGTHJ0UDczN21YY0F0XzVHZ1g2X0FncW53c0M4MnNCTk5xQXlrV1BWVEZTNXBJTUdqcHNFdERDZEUzWXhNa2JCdGhEWF83WEtDQVl2OFl0dA?oc=5",
-   "time": "2026-12-21T20:13:55+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f306900050c3",
-   "title": "Pelissero: Steelers to start Howard vs. Panthers - NBC Sports",
-   "summary": "Pelissero: Steelers to start Howard vs. Panthers &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPeTFqX3B2VzhQX3RPOFB6OWNkVnBkLUtZY19lX3BlYmJiLUNkVk9UUVl0TlF0ZnhJZHM1UzA2cGdDV2M4bFF3d09iLS1ObFJaRmpOUzNrSXlMUjBEMEgyTV9nVDNQN3dxbW5pZGs4RlRhcEc4X0RJRUxfZTZJY2JwV2dPdEN3emJyMzlxMVhZTnF0THF1ckpTa29razktaXg4SWpVZzlyd1o5MDRfNFl5d0R3?oc=5",
-   "time": "2026-12-21T20:13:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ad0c48e687a1",
-   "title": "Steelers Will Start Will Howard vs. Panthers - Steelers Now",
-   "summary": "Steelers Will Start Will Howard vs. Panthers &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE43Ym1HQWxGaXJ0OGtxdTNQUEJ3aWRCQ2txNjcxZ1p0ZTRMOHVtbzNBMV94dGpsSUREbHRtR3luNGdrTWJraGhOdE5WMW1BSm41Tk9fUXFUMTVYYWVRYTViTFVIU0wwU3RSR1FhcFUxOVpMeDhpN0pv?oc=5",
-   "time": "2026-12-21T20:12:14+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cb441935f561",
-   "title": "Steelers to start Howard with Rudolph injured - theScore",
-   "summary": "Steelers to start Howard with Rudolph injured &nbsp;&nbsp; theScore",
-   "source": "theScore",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPLWtMTjZZcWcwMVloLVhObXR4aThXTWtEMEdudFdzclcyQW9waGJ2b3BrdlF0VzVvSTB3b1k0MnRmLUxIM2w0ZmRIRmVoVHYxdnUzQl9qekNIYmppTmhBdFIxdGVTMHlKNmVXZndWVGFrUldDN2dRY1oyRFpaYmtiY2tWRnBjNGJlTGZtWTFjVmk?oc=5",
-   "time": "2026-12-21T20:11:23+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "875429e5ae45",
-   "title": "Steelers Turn to Will Howard at QB vs. Panthers With Mason Rudolph Hurt - Yahoo Sports",
-   "summary": "Steelers Turn to Will Howard at QB vs. Panthers With Mason Rudolph Hurt &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQUpESk4xWVNONnl6S1hMT0hwWWNWM1hXQURJdmFicENEanZPS2Qxd05HRWFYTnB6UksyNXl6RnNPMjJHSjlLX1ZQTWM3dU9QN2Y5N3ZrU1NMYjRHQV9welVyV1dTWDRUNWE1RWIzWDIxZFFRZlZRUnlPUXZXNkh6bVUxS19DUQ?oc=5",
-   "time": "2026-12-21T20:09:17+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
