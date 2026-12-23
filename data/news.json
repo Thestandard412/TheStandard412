@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-22T23:39:54.899409+00:00",
+ "updated": "2026-12-23T01:03:25.398757+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "dda1403a16d2",
+   "title": "Steelers Afternoon Drive: What to Expect from Will Howard - Yahoo Sports",
+   "summary": "Steelers Afternoon Drive: What to Expect from Will Howard &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNMEprZWZFZFg4SXpyVlg4NnQ4SHNaelVFR0k3X21fWXFQTWpyOHNYLXJrcEpVWTVTbXFwUkg1MDcyTVpyNks2Y1dETTI1VzVmbk9RS0wtYndNTkp2WkdzaTRzOVhzX1NPdzZ3aDRUdm9zdUVJM1pNQ3RJb3RhXzhmZFZZb1d3Y3F6RnplSDZGVGptc2RvbFE?oc=5",
+   "time": "2026-12-22T23:51:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "471dc4d7cec8",
+   "title": "Steelers Try Out Former Top Pitt WR Jared Wayne - On3",
+   "summary": "Steelers Try Out Former Top Pitt WR Jared Wayne &nbsp;&nbsp; On3",
+   "source": "On3",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNdGtQOTJDQ202U2xTRHpRWTF4TEt4SEViakRFaVJnNXo1b2VmaDNNNk9UR2V4NTdpWmVzQ1lCSWpJUEcwNWE4OWl2VlBtQUVvRmgzZ2hIOGI3MUN3XzRJQ2dsN3ZsR1hyM0U5WUZTZEtyTHVYWXpBcm52RWx2MTZWbll5NXBPa29pZXFqTzQycDh3dTlfcXNvdFdMS2k?oc=5",
+   "time": "2026-12-22T23:45:58+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "a71ca68b10ef",
+   "title": "Steelers Share Updated Depth Chart For Week 16 - Steelers Depot",
+   "summary": "Steelers Share Updated Depth Chart For Week 16 &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNa05HMHFGd2ZpUVJrNWp5TmdJSmJRX1JGSV8xQlpydWZXOTd6bkk0SE9tNVQ5RTFBZF9YakZNODBMZlVGN2R6elBRMzZuZzlBUXE5d3lkcmZITDF4SU1CeXBBSnN0UUVhYTM5N1FmTnFraF9MUDBmdkQwT1BoekRraVMxZUFMU3R3?oc=5",
+   "time": "2026-12-22T23:33:19+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6a7319bb12c6",
+   "title": "Steelers' T.J. Watt has fiery interaction with media over 'private' conversation - Yahoo Sports",
+   "summary": "Steelers' T.J. Watt has fiery interaction with media over 'private' conversation &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPb0JDTllvbDhwbUZKcGM3clItODNEeF9uTTZRenJKcl9pZjdIYzZMRWk1R1M4OGlmWlE4WWI4OGxYVF90X2RjQngtUjMwTXFhdWFFN19VVS1FLUNmWkJjWE1weUwzdnpHQkh2U1dZVGxvRVBZYTFWQlpBX1BtTzh1Ym53?oc=5",
+   "time": "2026-12-22T23:30:48+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "e544d9c22c23",
    "title": "Steelers work out two QBs following Mason Rudolph injury - Behind the Steel Curtain",
@@ -16,12 +60,34 @@
    "importance": "med"
   },
   {
+   "id": "4ea1f32d1037",
+   "title": "Steelers work out two QBs following Mason Rudolph injury - Yahoo Sports",
+   "summary": "Steelers work out two QBs following Mason Rudolph injury &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVUprZE1zYjd0N3R0cDlIdFNjZ01Fc1pUcndCcjdXX1FhRUFtSENLQ3U1TDB1NVRFdUgxNEhRbnc5dnNpNkVYVVJpYV9md29VV0J1YjJlM2dhYTBhRldDTGMtbG5RQTV4TFd6V3ZhT1dETG9QSHRremNYZGc5WkN3UkFxT2hZRjdwNFB2Zy1R?oc=5",
+   "time": "2026-12-22T23:22:18+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "5535b53d25b5",
    "title": "Ex-Steelers CB Calls Out Mike McCarthy for Being \u2018Stubborn\u2019 About Play-Calling Duties - Yahoo Sports",
    "summary": "Ex-Steelers CB Calls Out Mike McCarthy for Being \u2018Stubborn\u2019 About Play-Calling Duties &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbzJ3djJlMnF6b3R2Z3F3dGtQM3k4UjNDMGg4N0hoTTQ3dGpXZml4eFdERVd2WDI2b0EyS1pLVW80Ti1GUkNfWDZNa0o4Qi1vZXJpNzQxSDlQVl9mUTVoY0RUWHU2WjRHNGVHT1drVnIxYnBjLWQyX0t2VVk3WFdCeWpZbk0?oc=5",
    "time": "2026-12-22T23:16:36+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8cdb892b1854",
+   "title": "NFL power rankings: Where the Ravens stand after tying Steelers - Ravens Wire",
+   "summary": "NFL power rankings: Where the Ravens stand after tying Steelers &nbsp;&nbsp; Ravens Wire",
+   "source": "Ravens Wire",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNOGp6cDhtbXVOSTJfemUtb24tSkhkTEI1MHJ2bHdlcEVodjlJa0NHZjY1Vl83TlNGRGUzbTliaExiejJxSkx6ZjczTjZUMW52R1lpZnBjXzFveEdQbFdpZU14U01tT2pUTFRPX0hBVkYtZG5yS01mRzZXVzBlOWVnQmtyVWtRZjFCOXIwTUt0a2JlRTZPUERIT1RHSE05alM5SVBTR0F2c0xKenZHQjJvN0UzMGctc200cXJCdnN0SEcyeXJmVW1uRzhTRmk3b2lzQjkwWA?oc=5",
+   "time": "2026-12-22T23:08:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -43,6 +109,17 @@
    "summary": "Haley: Big Ben was a little jealous when Vick joined Steelers &nbsp;&nbsp; Audacy",
    "source": "Audacy",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1lM1lxXzY5VkJ5dWpDLU12eTFPRUJBYkVVNDY5MlBTVW9HMVhaRlpyZmp0b2c4MWN5Zi1Sd1ZhU3BtZ3UtUExFeWlCenEzTUxoU0tXTkt5UEdnWDlEQjFMZ0VzZ29WUF9NX0w4?oc=5",
+   "time": "2026-12-22T22:48:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4e33700188bc",
+   "title": "Haley: Big Ben was a little jealous when Vick joined Steelers - Audacy",
+   "summary": "Haley: Big Ben was a little jealous when Vick joined Steelers &nbsp;&nbsp; Audacy",
+   "source": "Audacy",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPYWJ0S0JHc0hyS3pmamZ2RTVBX0xEWkU2OHE4Wnp3V1NPcHdjLUVCR21oM3V6NS1na09kOFFSWU9lU2tBSk5MTHZrZURBemVuSzVFVEFGaldUdkt0emhZTjNya2dHenJrTmdMRU1qOFRhdG9jQXNTY041Y01RUFNJV2dvZUI4dw?oc=5",
    "time": "2026-12-22T22:48:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -604,6 +681,28 @@
    "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; 13WMAZ",
    "source": "13WMAZ",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUk5HM0wwU243T2poWXlySjVXNlQwZkVNZ1JlbnFPNWZwYVhLUUlGWEJpbzVkeXVxaG9NS1VULXVid2dwTnpHOTVJSkxEUWxkckw1LWJSNWNtbkdCNUJPZ1ZkYXhwaWNjWFFmMWx1Y0paZjBjVDdPczRJTEhJOTBiLTlwdFJOcGhMUHR0eWJoS0ozVVlHem5US1MxTkxxcWRhb2dzSUdNSlJQYkhPcjBvRHdMb2V0a2N4YjJhMDRtT3NjME12SVNNbTFDZlY4Z2p1RllJVjVEOE5ZQzZmaUNCQkRWQUJMVUNjSVQxNFZ5SFBpb2VwYWhYODRFYXdURUpIMGh0Vlo4aUltY1BBb01pTmlDcWlEVkg5Mkk1VXZ4WGh3NDA?oc=5",
+   "time": "2026-12-22T19:21:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "566517f6b70f",
+   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - WBIR",
+   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; WBIR",
+   "source": "WBIR",
+   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNanFoVFJJRXZmTXgzM0ZTZy1WVC1fS0VqSHRWVm5uYV9CZ09OZmU5WmdaWjNpcjJjdThsdm93TjloZHVPaEJycDRVdnZIVlBqRTFxaVNtS0pTb21samliSmw3TXNEZ05YSGpsU0dCUXJtcFZ6UVJXTDZIZzYtc0h5eTZpV1VfTTdTbjRZNHNKWXF0dDV5M2I3YzFkRk9yR3FweTVvRnk1SE5vWVdwVzhXRFY1dERHSkRNdm9GT0Z0bHZpcEJUUVJ2eEsxa3k2dTA5T21kSXFIWjlJUm95ZDQ4U3lxZHMzSjVLQXlld0hndnJpTE5RckNmWXdrUDdCMVE5VE9aUkowOXNFRUV3bzJ4R0x2NGJ4MHBqZlpmdE5WNG8?oc=5",
+   "time": "2026-12-22T19:21:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "b1b03a7d3f93",
+   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - localmemphis.com",
+   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; localmemphis.com",
+   "source": "localmemphis.com",
+   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQX25ydGd1Zk11N1lDVktXTGo0MU1wMWpGRXRCNlBKM0p2Y0hqd0V1QzlnLWNrdUVRWWFWNGRySU5lQ0hsY08wRmltSWJzQUNhLTlNeGRPcE5adHR3RXNyZjBqTGFJX2FySXpGVTE0RkN2enl6RW1iSUpMeU5pZDBZTjY0V2tZVFlzWm51VVphOF9Scy1MOEVmdndjM2FVRGZUY29aZWZMaHFtVEZ5bmZmMjJmejRLUE1taTI0U0M4R1Vvd2NoUlhDTmNhR1JXNHh2bHJXa3dlOXhKeFd3ZFJNeTNfUERBOFRaXzNZYUVnWHljOC13NFlZSUlicjMwdEwxb1MwTVFFM3dfN2ZDVnJVamxKajNoMlVDZlB2aXpONzdHdVExTEN3V1lLUQ?oc=5",
    "time": "2026-12-22T19:21:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -2103,105 +2202,6 @@
    "time": "2026-12-22T00:15:48+00:00",
    "cat": "Game Day",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ebf27fd106af",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - The Killeen Daily Herald",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; The Killeen Daily Herald",
-   "source": "The Killeen Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQbHczRGNrV1R5YXlhUUlvYWRhTnNhR3dHZDhzMFk1S0ZVelYtaGNLenE1U0tCN3djd3daM182cVpxYXlWeThkZ3NJbnNST080V0tRdWpSNllzaHctSWo2UzBuMng0aUFvdC1ubWVUaERQR1ctaFd6UklBX2tZX1IxVk1fdU4yTDZQNTg5M2hrZ01CX1JwakZDNEhmYU1BSU5VbEo0UjQ0c0RYaXUtQllUZGZnbXIyd1k4M2tDalNxYlhqNUpfNGFfc1Vra3JUTUpjUnBJRlBTSFppRlJQdHp5bm8zc0M2N0QzR3RJSDF6eUdSS0poM3BmTnVSa2RHLVhs?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a75b221d56e3",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Oskaloosa Herald",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Oskaloosa Herald",
-   "source": "Oskaloosa Herald",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPc2F4QVdoQVVNQ0lvRGJMUlM4UGdES0NodE5XV1RPejVwaXBJbkxHZ2kyaWdNZklpY3UyM3BteFgxN0tNMjVCbmN0MHpRRlZxcUJRa0N5RmxYSnZWb3Q3RllwUUxsQW0xYlpjRUZOWEJadTFwQ1ZmUlBwaHcyMkZoaWVYTEF5emtPUUNGa0hoRXFOdkFMY05xRHM4X0p1QmowUzZfMFZqc01sbjlOSEg2LVRoT1pleWVkSExXQmJOd3Q5bncwTkZLZVFPREZyaXlCdFJzWk1YQXRieXMyb2ozelg3UDFvLWhrelB1M0RMa2VyY0NOcjdYQ0NvRjM3dVNkd1hlTkdxQTZMblc0cUxaM2xNNVh5Nm1Q?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a115eb94d788",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Bozeman Daily Chronicle",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Bozeman Daily Chronicle",
-   "source": "Bozeman Daily Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPS0QxaEFoc3RaZk1aRmFRZGYzM1dNX05ob3NYclZCa2lCM3RRNElFV2Z4Uzk1ckRfM3JhWmE0T3ctYzhrV0wwdnpXUzRfamNUNmkyYmgzMEFyUnlOUjFZb193Nm9IaktrczA2clFIcThCUk5SbmhLVGZ0d0FLbURfWVBzck4zR3k4aWdNSWVrejV4azRfdTA4RGd1MmwzTnA5c1hPV3dYR3gyUjlqUDR6NVJ2NVdGa1NzMl9sLU9ZNGJ5UHdLbTI2UzVwemVXWGliTmN5TmJ0bjc5UWg0Y0xldVdJay12Yk9kV0M3eE5iaDMxcXFEWHRqT3dYOEdOU0JzOWdYTUIzQjBBWmN4TExJVDFrOWdROTRmU0E?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3aece5496e6c",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - \u5df4\u58eb\u7684\u5831",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; \u5df4\u58eb\u7684\u5831",
-   "source": "\u5df4\u58eb\u7684\u5831",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQMHJRXy1qUjNNZ0tqMjJGZGlJRjRBSXhYMS1VOFVONU9pcnQyM01PNUUtZi1ubkRHUkRkT0V2dTdwUVVQSE4wTlZ2RkxXWjlIamx4REJfZkxfdnpqdlVUVll5empqaFJwRkVFQWY2MWtsVnRySW1fYVRkdXpJMkNoZWhiakxtdkI1bG9yM2NNb1kzOTJaUmpYNFFnZVRLb2ZzU29sSzNSbWNlT29kTXJxSTlVcW1tcWQ2dUN1OHBycm1FbUZ5RTY0a3ZyTW10UEtPbUNRb18yX0loZw?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "bc1ce0f8e8f8",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Times Argus",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Times Argus",
-   "source": "Times Argus",
-   "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxNV0NvQk1DSnV3UjYwSG9OeWtEOHZ1Y1FHT3M4eC1nZEpFMFZYTlpfb25nckQ1LUpqU0lKMmU5eUpVQnhQQ003eXVZck9zNXRTU0lQRFFTSHN6WktZWkl2d3hJdGpHOHJEOXpZTnByZTBaZ09BTFRFeE1yeFhqMHpmYTNncnJIbVdwMnozOUo0NGEzRlNmUDZyS29aQzI3eWswNU92RkxXd0ZzRDc1bHZxRk5vNUlXY243azV5YmlXS2R5MTN3TDVFbF8wd0pVYU9maWgzaUxRRWVpUE5rX0dQcVpuSjQ3TDhROEJ6UEN2OGQtNnN1Z3c4cGJjamJXX3BPcW1oOWhEek5ib1FIVDNfdndEb3lOaFM5UzdyNEl0UQ?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a4238fe18ce9",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - Beloit Daily News",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; Beloit Daily News",
-   "source": "Beloit Daily News",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxOeHVoRzdveFJHaG5jWFJ0SW0yZ2NLdU15LXZJZGljeEtlVWtUS2ZIVEMyeUg3b1BhRlJLZDAzV2R2Rk43a3hEY3RKazRyX19FNDdWNjg0dlh0S2dRVHNwSHNnWVNNZVVGajNzQ3VKbXNnNVZQWl9Wak5FT19YMG1fWHJEWEpKMk1nRmFhWTlzMVV0VTV6RlNVb0pxYmVuLXc2TW92YW1OaDRqSGFHbUVJMXRTcmZscVE5YjI0Q1Y0YklhQ3dSU2tRLUJtdWVqd2hOTEw0cUN4Z3Q5UjUwVV8ycFREV1ZDdGQxNk1OSGJBb1dEcS04ZGNxblBLRXR2enplaXNUZlZMMnBPYVM3c1VudkxPTWlzbEtO?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8f4ec9760b1c",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - GazetteXtra",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; GazetteXtra",
-   "source": "GazetteXtra",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPYzBneTBQa2JDYTRZbk8wcGZ6WEhhTmk4Q3RaSWtkU3JXWnNfenhmM3laWWZjcGcyTzJBUGs3UWJ3WmlwV01JT3NtUXQ0Z2dyQ1lRcm43OU5KMmxHUUVHTG5NVzBSQXhKd0locjJWcHZSRlhqZUZjekpvdGZVMVpyQ1d1SWJBYjhjRnhBVXVQbGRjUlc2dzRqRmhEWk8wOWhvRWY1ajJBaDg2RW9CU2NzTnJrX0d2dHByTXo5cW4zbVRCeVpRdWRhZFgxbmRoeG1wb3RmVUxaUGtrS1BfcWZkeklCSkx0WnVsMURPeUFZQ0ItZ052V1RJS3ZTOVBxTmFvb3RpUF9RaEE3QXE0Yl9CSQ?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "73d0a8ff846a",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - The Herald Journal",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; The Herald Journal",
-   "source": "The Herald Journal",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNQzFMamJfaUg3cENMUzFPNnRDb1VsSWNQRUZzVEdoSEw5ek1OMzRTdU1iTV9oejUxbnNnOFJUaHEzZ1BicmxYVkdfcXdXVDBxblQ1YUpOVFJNUWRxTy1mRTZ0R3RfVTB2WmUwWHBQanNPZDNUSzlCSDdlaUVfODV1RFhtZFFsQ0VqOHAwUUNGaTVwVm9GNWU4dXZoX1FvcWdROER3VW1WNFFYMFktamRPbUxuLXpZRUtHQTU5SGVncDVuc1YzcXcyeDhpNFMtUVJPa2pHdXFyUU1sZGNYbV9vZ29iU3F6XzRWV3BOSXh1ZEVMVkV3UnMzMXNGN3RNZkE?oc=5",
-   "time": "2026-12-22T00:14:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4fd7a76deb28",
-   "title": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why - AP News",
-   "summary": "Mike McCarthy understands the Steelers were upset after tying Baltimore, just maybe not why &nbsp;&nbsp; AP News",
-   "source": "AP News",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNLWNFUndnOEJUZXRGYTZUMDA3eXNSTnB1NW5ZMTdMbWpMOEd2dGxHZ1RYQU5wejhHbDRBc0Q3Mm9CU1lqZXRQYzhJamNhQWtJWlB1NGRHSG5fSENDNm52TWl3cU00dmw2eVltMEJMeS1hLTR2anctUFNIY3htVHFFdzNwX2EtOTZXUWtGVl9nMllrWGFZWkg5bQ?oc=5",
-   "time": "2026-12-22T00:14:00+00:00",
-   "cat": "NFL News",
-   "verification": "Official",
    "importance": "low"
   }
  ]
