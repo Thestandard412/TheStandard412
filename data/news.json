@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-23T10:51:25.705608+00:00",
- "errors": [],
+ "updated": "2026-12-23T11:45:37.598708+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "cab907f0b6c6",
+   "title": "Daniel Jeremiah: It Would Be \u2018Big Mistake\u2019 For Steelers Not To Make \u2018Changes\u2019 In Offseason - Steelers Depot",
+   "summary": "Daniel Jeremiah: It Would Be \u2018Big Mistake\u2019 For Steelers Not To Make \u2018Changes\u2019 In Offseason &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZVFfUjJldVFCd0xqS2hjYzU4b0N3b29hTVB0SXlJSnlsdXN4VWE2eHB6dDlSREZIVzZ2eW9xMGlLNUZ1NkZpRVltNE1uTzZmMGVhY2JzVEpwNlJOLWVmaHpFdEZnanYzMFdaUk5PN21EcldHS1BIYXp6OXktMC10aEo1WkNCY3V0dXNaWUhVVEViZ2U4M3ZSa200dnI2OU12X0R4ZVFMNm9FUFAwOEdhcFNmUVJIVlcwRzRzZw?oc=5",
+   "time": "2026-12-23T11:33:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6b21e04b0729",
+   "title": "Daily News & Links: Young Steelers Fan Wants Mike McCarthy Fired; Jon Gruden Pumped Up for Will Howard - Steelers Now",
+   "summary": "Daily News & Links: Young Steelers Fan Wants Mike McCarthy Fired; Jon Gruden Pumped Up for Will Howard &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUnRzRG5zQTN2c1BjMndxREhXUHJuWU8xZEx0R1NKTWNPLXZkbmYzcWUxVTNOUW1kUEJkYThkYVFudzRLMDh1UTBkem1MY2pMdi12dkhvbDd6bXFENXc3TGJSTmdNTE1MRlVMVVZYb2VUcE04U3R6MThSUUxpakhzOGFmaVZ6dVQxRkJERUlpUTVUY2YyZ194ZWRKNm5hdzB3eUFrN2tWTjVkU2RDaUlWY2pubk9fVkZuSG00Qi1rTGw?oc=5",
+   "time": "2026-12-23T11:07:14+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "ca4f763c9c90",
+   "title": "Steelers could be forced to sign another quarterback - Yahoo Sports",
+   "summary": "Steelers could be forced to sign another quarterback &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVHEtY0hZeUNRcFhORzhYSGxfcVJnd3g2RmxCbjJCS0FyNXV4UDdPTmtNbDMzX0d6ZC1EUkdHRnpUcDJES213alVFRWo0ZFhIcWZFOVhUd2tZa1F0RXctbTg2SmVDbG9aX3hyMjY5a0NkQ3BTZUxQRV9mU2sycmdXNkgzVVlfY2V4eVhNWTYyb1g?oc=5",
+   "time": "2026-12-23T11:06:59+00:00",
+   "cat": "Transactions",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
+   "id": "ef37d6e1b407",
+   "title": "'Worst head coaching hire in the history of the Pittsburgh Steelers': Stephen A. Smith says Mike McCarthy should be fired - The Comeback",
+   "summary": "'Worst head coaching hire in the history of the Pittsburgh Steelers': Stephen A. Smith says Mike McCarthy should be fired &nbsp;&nbsp; The Comeback",
+   "source": "The Comeback",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONkVNaTJyZWJ0d1o0WHU0NHNEYXp4QzRMQ2J4TFA0MDdPS2N1cWFJbVRwZFR2c1UtZG1vZkxSVlFWU0JveUh0TnVORFlBdC1nNVJQT0lBSFNKbExURTFtNmRqN29QREo4VV83Z1I3eFhWd1Nqa3JFLXpCNllPZFFLdlRyUEdpSnlURnB5YmdtZFlBX3lhV2lNY05YZHFmdHdmeXhEbjhJeUdiZWdMZ3llNmZLTUNGSUsxVUpFWVlMUXJtdkZ5ZTBNNTE2dUMxU3BVNWYwcWZqMktIakdlRXlRV3hER08?oc=5",
+   "time": "2026-12-23T11:05:01+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "3c9228c8872c",
+   "title": "U mad, bro?: Another QB change, dicey playoff prospects have Steelers fans on edge at Christmas - TribLIVE.com",
+   "summary": "U mad, bro?: Another QB change, dicey playoff prospects have Steelers fans on edge at Christmas &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQMjlkR3NSZGFFLTl0Z3ltR2w2X3hVdnZLUU1ZRWtfVUpGQkVvWkJZZlpFbzJINnNUQVYxR3V6UmpSSExmS3NlT2RFUjg5RnhMSXBMRFBmVlNadTNuWlE2dDZhUnh3S1NpM3FIRHp4ZFMwa05XYWlWTXFBVDRkNlVRc25LWk5ocXc2cGRGQzVzbjVEYS1kMnFZNVM2X3FJZ2ZGY0pwZ0hhcmY2RElnMWNUakJNc2c0eEpVMjFmaQ?oc=5",
+   "time": "2026-12-23T11:04:16+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "98414885c5c2",
+   "title": "Steelers Had Mason Rudolph Trade Talks This Season - Sports Illustrated",
+   "summary": "Steelers Had Mason Rudolph Trade Talks This Season &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPOW9BZ2lqUTBkLWZMbXFpSVZ5NHdZWERTeVgxMmRjTzZFa0h1U2FSbko0aEs0OXZ1dHZ5SEtic1M1dEtlVEkta2FxdUxiamJZbzMwMkhKbVZjbGRicGhyQW5qQWFmMlA1dGFqQ1o4THpuYTB6VG1laUYwOXJLeWhHUnNWM3JYdWpQQ2VyeUJsa3hWcDROdngxcg?oc=5",
+   "time": "2026-12-23T11:00:02+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "90c0a246c82f",
+   "title": "NFL Week 16 Odds Paint Picture of Panthers' Chances vs. Steelers - Sports Illustrated",
+   "summary": "NFL Week 16 Odds Paint Picture of Panthers' Chances vs. Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3Y1UVZQdVVZVFlFRVhiSUc0N3U3RXVqNkE5N1JNcFF3UW9wN0M2R2ZQdmNRUmwwY2xncnFic1FxMk80b2pBblRiTDhSMjZISktjamp4VktpR0x5NzUzNGR2azlCX2hTVkd4WV9ZbEllMGRfR3V3ZVlWMzBMTTRFUTlzS19taXRHUE9MRDFFbjhUVTBMRXFRMw?oc=5",
+   "time": "2026-12-23T11:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "96d4ed81be6c",
+   "title": "Steelers Could See Yet Another Ravens QB In Week 18 - Steelers Depot",
+   "summary": "Steelers Could See Yet Another Ravens QB In Week 18 &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMmNRWkd4bWdlTGF3VGRPaVF5V2F0c0hnX2dvQlA1R2ZsVEdmWW0ySFM0MGRuTEJkRXROTEJRWXZXX0NlWVFSN2xMaVRWMjBvX0QybGJKbmpVNzFZZE51V1AzdUVkZ2R5TTlBT1VkSF83OURzQ2xITW00UDl6ak5tNFItc3doeTVoSVlDbHY3TQ?oc=5",
+   "time": "2026-12-23T10:43:19+00:00",
+   "cat": "Game Day",
+   "verification": "Rumor",
+   "importance": "low"
+  },
   {
    "id": "6f8e96e329d3",
    "title": "Steelers get brutal injury update on Mason Rudolph - Yahoo Sports",
@@ -12,6 +102,28 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "a260650d60f5",
+   "title": "The NFL\u2019s 2027 QB carousel includes dysfunction in Pittsburgh, an uncertain draft class - The New York Times",
+   "summary": "The NFL\u2019s 2027 QB carousel includes dysfunction in Pittsburgh, an uncertain draft class &nbsp;&nbsp; The New York Times",
+   "source": "The New York Times",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNYk9NSzRVRkdwejAtTEQ2bVJlSXk3RGFwdzEtN2NTZzB0eUl6bkRLZDBFWUM4NVZCay1nMDJQSXBjNG9lQUlDODA0OGtYLS0yQ05kTk9xZzV0QkVxa3YyVXoyeUhxOThaaHVQRC1ONFZNNFVQZkV3cF9qQ28ybHRKNjZ1aWo2eUxTZVo1WmFxUW5GWVl3eVJwSmN6QUR0cnNSaDNr?oc=5",
+   "time": "2026-12-23T10:30:49+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ee15aac41078",
+   "title": "Pittsburgh Steelers Vs. Cleveland Browns | NFL Week 17 Game Preview Cracked Windshield Southwest Airlines Flight - Fathom Journal",
+   "summary": "Pittsburgh Steelers Vs. Cleveland Browns | NFL Week 17 Game Preview Cracked Windshield Southwest Airlines Flight &nbsp;&nbsp; Fathom Journal",
+   "source": "Fathom Journal",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE12N2VmdkRscUdLeG1CbEEzWlJEM3BtazE4X3VzNTN3d2FlYUVEZUNiNVR4VGZIY0JJdUFaQlU0YVZKT2tMZmU5Rk1KSm90cGlnV3BNQ1F5clhyY1JD?oc=5",
+   "time": "2026-12-23T10:21:27+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "1804bb17d3e0",
@@ -894,6 +1006,17 @@
    "importance": "low"
   },
   {
+   "id": "0cb4bedc1284",
+   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - newswest9.com",
+   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; newswest9.com",
+   "source": "newswest9.com",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNaDl5VHVDVUhsa3hjMTdmSkFfa0xMSjZHTlZmTC1XRXZwaDktUHpua09MX0lqNUxfaEpnVWFSaV9LZmYwOWYwYlBWWS1wOFNhWWNPWjBqZGE0M09UNC1mWUR0TV9GdVFjUVAtQjNuSlh3bnJWaG8wbUJzZFNuLVNoRDlkd2hfUmNoZDZlSGUwc1lJTDc1WW0tM3llUWNOaV85OE90OG4tNXdnQURyaEJ4S0MyZlJqQUl2RV9nODdvajdGRmZYWm83RVdmVnVoWHVhMVJlekF4Tl94NzBxbUdYOWZoWDZQWW9fNnIxdUVOclZrZ1hFQms2M2xxQklwaFk4U0w0VWZ5SkRVcDNCcjJuTXM0SDg0REZSXy1hODh1djI1Z0FTZExj?oc=5",
+   "time": "2026-12-22T20:24:20+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "40312853741d",
    "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - kcentv.com",
    "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; kcentv.com",
@@ -1317,6 +1440,17 @@
    "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; 11Alive.com",
    "source": "11Alive.com",
    "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQUXJnOFJ2WW1JeUxhMGFYdlc0UHBVZTRTVm9OeXNybWRZUEhMM2tqS0xKejJfU3hZOHUtei1GbU56SXNSUGtiS1BzdzgzSlkzeXhxVUg4Y3RKaGVEQ3VwbEcyTWtwM1VRM05xMHhXMUtUM0EzSFkzdXBheXNDaFA5Q1RMb2swTm1FRzZoTTFIRi15SDhRLTM2R3ZhaVdSSmM5SFNkNkp3YlhJa3JVOHVqZk9iQ1BjZE5uNW05VEY1eDBWdzNyVE5NbmRIRzB0UlpVT2JMb2xrMVh0SlJhUGZwQ3dqZlZ6SlFTaGlZQ1hKZUNNa01qU0Z5eFZSQVZ1aE50U1VGcmRpbkxKaXZLcnBjQnZneGdhYk1BcHBLaHdBZEVDMlhz?oc=5",
+   "time": "2026-12-22T19:21:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "417c9eeef47a",
+   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - WZZM13.com",
+   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; WZZM13.com",
+   "source": "WZZM13.com",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPYy1KdEdURzRUVTlDMENxQ2lkY1RqZm1WeUtQdkljck95UkN6SkRtSkY0X3o2eVhSVGNDblNsT3NuSEZaaThFQTdycWxCQmVpR2dxY25EMUJrSG5aeTJBNEx3MUVJZDZTSmdWOXhIUmRrSThkb3dGeWJ3OGhIbVNNdTlnR3FSZU9FaktMT0dxajZVWUU0VmlYRERZUEVPcUVKbTh3Z2thRjFHbHgwRUdNMGFyMFYzWDJQOEtpdFFLVjhJNFVCOHppYXVERl9qb3dpTHFKSGU1OUhZRDhHblBfbUVWMGZ5Wlo4SlROZElDTGtyZVlBNGVCWS10SW5TYXpsNVFmRkdKY1QwdVhRaUFUaHlEOU5KaU9IaVVzSXg2SmtXa2s?oc=5",
    "time": "2026-12-22T19:21:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -2068,138 +2202,6 @@
    "time": "2026-12-22T14:32:43+00:00",
    "cat": "Game Day",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9277e9b08ae3",
-   "title": "What Coaches Say Will Howard Brings to Steelers Offense - Audacy",
-   "summary": "What Coaches Say Will Howard Brings to Steelers Offense &nbsp;&nbsp; Audacy",
-   "source": "Audacy",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMThhWkNXVENYLS0xLTB5VDVHaGJ4bllYMjhyODJkem5OUGphbC04MmFzTW9lMTdkTF9HelJHa01CNUJNS0FFOEF5SjEzNmthU05sam9EaDRzNjkydEIybjFmMHd6ejBvQXhDSnRKMlZ3a1dLcFI3cVVfTjBIX3Q4Ylg3MmR5cm4zRUVIY1BYTm9TZ3dYbjd4ME5KdmxuQy1MM0hhODFVZ3BUX0ZqN3JCNU1OSnI1dw?oc=5",
-   "time": "2026-12-22T14:24:00+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "cf3900a5923c",
-   "title": "5 worst Steelers defensive PFF grades vs. Ravens: Spears-Jennings falls flat - Centre Daily Times",
-   "summary": "5 worst Steelers defensive PFF grades vs. Ravens: Spears-Jennings falls flat &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9IWU9abEZwZWZraHQ3QmNVQ1BqdGhoMTczNFh6ZjliaXpMTFlpc1ZpcVdPcUptbC1UYkx2cS1KTkk5MDFFSTFpWmd3ejlTc0tibDB1WFA2U2UzV0x3UzRyQWE2eEhJelk?oc=5",
-   "time": "2026-12-22T14:15:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5906f7221d55",
-   "title": "Steve Smith Sr. roasts Steelers\u2019 Mike McCarthy & cracks up entire ESPN panel - The Big Lead",
-   "summary": "Steve Smith Sr. roasts Steelers\u2019 Mike McCarthy & cracks up entire ESPN panel &nbsp;&nbsp; The Big Lead",
-   "source": "The Big Lead",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkNwMTNVai1vdmR1aFdhNHB3Z1ZxZE9fRU0waW4xZEFjV2VuU1BrYnZWVW84RW1rc3JNWWdJY2pCa0thT2w5NmFLMFlHLTJ0Qi1VbXpMZUZuVE0xZFFHNkJJdFl3MWVZUFJsNUtwRVZGYy1hc2pKSmpLZUtHSmRzNmJsVDQ0YnlTeHJkUG1hc2V4ejFaak5SellEMA?oc=5",
-   "time": "2026-12-22T14:10:17+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "16f28218e1a0",
-   "title": "Steelers Week 15 grades: Mason Rudolph wastes open receivers and a dominant defensive day - Pittsburgh Post-Gazette",
-   "summary": "Steelers Week 15 grades: Mason Rudolph wastes open receivers and a dominant defensive day &nbsp;&nbsp; Pittsburgh Post-Gazette",
-   "source": "Pittsburgh Post-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPV21HNk0wNERwa2N1QTNnSElNN3V4SG9mdGZkczkwZF9XamJuZ2ZzbFBoTEpsNU1IdkhqLW5mT1E0VWQzbUtaOHhZY1NPRXJJSXViNjIya0lOOE42Ni15X0ZKazZNSDdWem5FU0Z0Q0Y4LVNBSXFXNmY0U2V0SzdIeWtya1lleVRVVkxJZzNOMnNBMF8zLTc1TzRkMzZiMElESXNvZUo1OHExUQ?oc=5",
-   "time": "2026-12-22T14:08:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8fa819e2ba04",
-   "title": "2 Steelers standouts who were the lone bright spots in Week 15's tie with Ravens - Yahoo Sports",
-   "summary": "2 Steelers standouts who were the lone bright spots in Week 15's tie with Ravens &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdWE0Y2VXVmVlTnUxOFNCaFVnRUxmenQ5MC13VjA3aEVlR3lLaXdpN2ExOHg4LVZLNjdVT2hwRWJNRHVqcW4yaEZhR0lHSkExVm5LR1lGampqV2d1cUdCUlRtQ3JxU200dE5XdF85RTlkS0F5UTAtUF9kbEY4emc1cVp6Z0dWUlJNWlRz?oc=5",
-   "time": "2026-12-22T14:00:07+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ef0a5a07b1ec",
-   "title": "2 Steelers standouts who were the lone bright spots in Week 15's tie with Ravens - Still Curtain",
-   "summary": "2 Steelers standouts who were the lone bright spots in Week 15's tie with Ravens &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQQUJYSUZ4ZnZtcThHd2Q1Q0RpSG5VdTlOVnlOVnJnN3NWSDUyOU9rQTJ2Sm1PaXg4ckhsZU9Zd3dmMFgwTi1hV0FOdVpuWUd4VVlwT045VlJuMVI3MGlOVVB5b0ViNUtvQThvZUNLek91NlA5X053VTBRUi1uUnYzTUxmb1RFR0Zra1NyaGdBa2QyaVlvQnZUd1Z0T0k2U1B5dUV3UlhaQWJKLTk5?oc=5",
-   "time": "2026-12-22T14:00:04+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "470f30564a3c",
-   "title": "Gerry Dulac\u2019s Steelers chat: Dec. 22, 2026 - Pittsburgh Post-Gazette",
-   "summary": "Gerry Dulac\u2019s Steelers chat: Dec. 22, 2026 &nbsp;&nbsp; Pittsburgh Post-Gazette",
-   "source": "Pittsburgh Post-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORXEwczdPaXpXSTlsbnQ5eEd4aFl1LUhkb0NheDJwVGJkWENNdm56dWlhdy1TZHo4Z0lUMHNSLWozRnFGU2hBM2RkY0RXaWFSd0NpVWMtck0wR194LXo4MWlWUW9DT296N1VsSG5LRjJoR1E5TlhleUJFNzE4VUlMNUtGenFidms5SmpNNjl1QkxOVGJiY0FiVEU4RWozVUs3OGhiOW9R?oc=5",
-   "time": "2026-12-22T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "33bd0b3052bb",
-   "title": "Steelers Had to Make QB Change, but It Probably Doesn't Matter - Yahoo Sports",
-   "summary": "Steelers Had to Make QB Change, but It Probably Doesn't Matter &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNaHE3Qzg4cV9EZHZoUmpYZ1dfbWJFNnNIVUFzbDhjQmkyZXktZEVTM1VNaU40TklURkU5clpZbkRKV3JWdGd1ZGN6WUpXM1B2SXBTY1VWd21TaElLak5kbDRFQ2I0YkFjaWdhMzJBSjlxTlJzRE5fZTM4RkZrMVJFZnVoOGtTaTBUSm9ucw?oc=5",
-   "time": "2026-12-22T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "57923c9fd788",
-   "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start",
-   "summary": "Will Howard will make his first NFL start against the Panthers after Mason Rudolph's injury",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/steelers-starting-qb-will-howard-what-to-know-first-nfl-start/",
-   "time": "2026-12-22T13:54:13+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "092b17d2d587",
-   "title": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start - CBS Sports",
-   "summary": "Steelers turn to Will Howard: What to know about former Ohio State star ahead of first NFL start &nbsp;&nbsp; CBS Sports",
-   "source": "CBS Sports",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQZGt6RXM3MFV6UW1DanBiZlM5Si12U3d2SXJHVlZwUlFxTHRsSGRJMV9BNGJNNEQyZGJQTUUyc05HckZBSkxvR29hMFdldVk2bGM2X1p5Sm5rQ1dja1lkQl9Fa21HMUNWSElKR24yRHZTWnNRTGRaaWlQcWlNR3l3VFpaV3Q5eVRkR0lfYjRyWk5Db3NLUUtLUm92LVNGdw?oc=5",
-   "time": "2026-12-22T13:54:13+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "a47a1dfa7092",
-   "title": "Steelers' Will Howard decision could have massive 2027 NFL Draft implications - Yahoo Sports",
-   "summary": "Steelers' Will Howard decision could have massive 2027 NFL Draft implications &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYzNVNjVoM3dtNTNBYXJRMjZyVXFhYUN6a0dIUFRNMDFING5SbUQ5Z3o0VlRFOEtHdXI4eUpUc2xmLXotMVFNekpidGp1OG1wMnNZU1ZKQ2Q0RFJ1UUI5NENtVmloQndGamxLZWk0MURiRE5KdlROQXVOTm1OODhVNFd2ODZhNXdFbXdTSWZ0WTcyZVdHRVE?oc=5",
-   "time": "2026-12-22T13:30:39+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "f073d16dbb3a",
-   "title": "Steelers' Will Howard decision could have massive 2027 NFL Draft implications - Centre Daily Times",
-   "summary": "Steelers' Will Howard decision could have massive 2027 NFL Draft implications &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SSVRPVDljeXJFUjZZMWt3TDFCWU11X1hXMV92RlJlNEtwQUFTdng0T2d4VUtaazZVcVlFZ2NhVFFZZ2xENV9zSG90OU81TmZ1elRoS21UN1J1UlhJS2s4MEpZWDJEZTQ?oc=5",
-   "time": "2026-12-22T13:30:00+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
    "importance": "low"
   }
  ]
