@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-23T16:52:35.776782+00:00",
- "errors": [],
+ "updated": "2026-12-23T17:49:07.293265+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "28386e8c0644",
+   "title": "Steelers Leaning One Way With Mike McCarthy Decision For 2027 - The Spun",
+   "summary": "Steelers Leaning One Way With Mike McCarthy Decision For 2027 &nbsp;&nbsp; The Spun",
+   "source": "The Spun",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPLTAxNmVKSE1iVDU3NGVCcXhXMEc1SjRlbUZjWDZUaVJ4cjZiTW0yMTZTcjdNbVpxUUFMdUFveHJXeXl3SlNwQ01lZFJfN1FnQTAteGJ1d1R4RjVpYm9CZHhxS29pVGZSclBHb1ZkU0xTMDl0NkZoOGtNY3JHOGRJWjNfcVl2Slk0TWZkS3B3?oc=5",
+   "time": "2026-12-23T17:45:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "54212cfd6ffe",
+   "title": "Ben Roethlisberger jokingly offers to coach Steelers - National Football Post",
+   "summary": "Ben Roethlisberger jokingly offers to coach Steelers &nbsp;&nbsp; National Football Post",
+   "source": "National Football Post",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUDIzbTdpYW9LMm1KSW1OQ1ppVGxnSzlBLWd5YU10ZC1KWkFZV3dRdkNfakV4X0FPMjJydHZWQW1jUC1MZDRwODg3TGMyVVA3N2laTEdKelV1MG11YWdEUGNCN0JybUxnMzctc2VPc1FlaFFKNFpqamowazRMUzBjb0ZXSUdZVU5aUDIyS1JRNTRXZVlPcmxsV1Mxd005ZWRWcmc?oc=5",
+   "time": "2026-12-23T17:44:27+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "3b17a41225c3",
+   "title": "Ben Roethlisberger quips about replacing Mike McCarthy as Steelers coach - USA Today",
+   "summary": "Ben Roethlisberger quips about replacing Mike McCarthy as Steelers coach &nbsp;&nbsp; USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNQ21lNUJqUWZqYmhoZFh2T0NpYTE4Y05tcnZHQV9oblF1TTlNSDZ3anBVeTVKX0MtOFhoVERYUnFMd0JNMDhndE5yY3pDaE5YWTBCeG9kd0VtaldheG5pYzdEb2lKdUNBeEJXTVB3MktEaHRVYmhpVXozMVlBSTFKeC1vQnBQaml0akZqOERQSFlYSEtEOWFveUx4X1gzLVFQMEd3aldIbDRPR0tJYzVyX2VSaUxCa3lqd0JRcjB4bDZhUl8yS3BB?oc=5",
+   "time": "2026-12-23T17:29:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "383f76887e70",
+   "title": "Ben Roethlisberger jokingly offers to coach Steelers - The Lufkin Daily News",
+   "summary": "Ben Roethlisberger jokingly offers to coach Steelers &nbsp;&nbsp; The Lufkin Daily News",
+   "source": "The Lufkin Daily News",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQZmN0UFo5WF9KZ2FGUnVmOEROOWMtTkoyV3U2LUtNczVuaEZ1aUZvOE9ob2tOalNlY1FhclJBazdRR1VZNGlwUTFITF9IdV9oRGtiYTJpXzdGVWVaYWlVb3ZZM3M3cDBxVzU3cGJRRzBVenNSRWlCU1ZlUF9yQ0s4ZU1SaTBwS3ZRNjFKQ2ZaTjJLVjVpcnJpN0dBR182V2FNYVc5WnozVTg0ejBabmk1MnVTb2Nqc3N1ZlE3LW9kRnJGOTN0ODZjN0FpRmtHdE5vb05vajJHd3ZQaFA0VTV3VTdITWc?oc=5",
+   "time": "2026-12-23T17:20:01+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "ffddf0fd2a30",
+   "title": "For Panthers vs. Steelers, choose the under - NBC Sports",
+   "summary": "For Panthers vs. Steelers, choose the under &nbsp;&nbsp; NBC Sports",
+   "source": "NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDVoUmVFbGtrbGlTNTFFVFlhVVgwa2FhZjdmalJZQkFUUWticDQtSTZUcnY1WkdVYWMybktLaHRNSi1ZTmotNzdxVHQ1T1pOVi1RbTJnZDNaMUM5dm1UU19rRk1iZ21mT1IxX293Ti00SUNDcUE5eW1YZW1HcTFLVTJPT1dVVG1JZlRpdWVrYlpSa2RyOWJabGdxR081WkV3U096UHgxTnYxcVFSSFRENy1NRGQ?oc=5",
+   "time": "2026-12-23T17:12:08+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fe85f2355638",
+   "title": "Steelers host 5 wide receivers with local, franchise ties - Yahoo Sports",
+   "summary": "Steelers host 5 wide receivers with local, franchise ties &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnhIR0I5VUpzb1FEeEhYUFNWYTRveGVhcm4wc1ctMjR1eHJiYThTUDBwdFN1QVNvSzRJdHRMWXRsSzJEOE5uUURwd3FvTHY3dVB4NkZRV3NENGl2d19kbEhydjJibzhEMjJsbi00eWlaTEFIUS1ENWFicmlWZUk4MU40QTFQdHRscVU0?oc=5",
+   "time": "2026-12-23T17:07:39+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c6290122ed30",
+   "title": "Steelers Host Second-Generation WR Prospect for Tryout - Steelers Now",
+   "summary": "Steelers Host Second-Generation WR Prospect for Tryout &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNZF9qZ1dIU2MzSFRKTGhrR1NoajdBQ192T0YtRXRpMXQwNk5GUnJiRFJocVRFT1FmcUJUSTVhWGc2T2czY3R3c1dheHpCdlZIR3E2d0x6RDIyUWRWSXRWTHlMS1Z2MlFwcnNHT2VrM3BoRk1pR1BacWNsajNrbXhzSkdZcUNQZw?oc=5",
+   "time": "2026-12-23T17:02:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "51b3378a1ff1",
+   "title": "Mike McCarthy's Steelers future could be threatened by a potential power shift - Still Curtain",
+   "summary": "Mike McCarthy's Steelers future could be threatened by a potential power shift &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORE9vZ0xOTnpuV2JmNzc0RU53SGMzUkZ5aXZEWTZJbUljTFRZNkppTkExWWVQVTRNQUxmUkF6bUFZa20xMlJLcmhXNUtCRFNMNHZ2amY3YW1HZW5sRUJfMDBiYlFUZG5uZGlJM1ozOFFwVmtFWTc2eDE1eWhpZllPQ1pROG9ZVTdZb0JZRHpVSjBRTUFjUjZmd29PTm9MVENFRHE3elZIYThNUQ?oc=5",
+   "time": "2026-12-23T17:00:01+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
   {
    "id": "89ec54597e79",
    "title": "Panthers in the power rankings before Week 16 against the Pittsburgh Steelers - Carolina Panthers",
@@ -20,6 +110,17 @@
    "source": "dallassportsjournal.com",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXoyOEtkYnlrczh0V0dYektlWjg0NV9samx2LVJGTHZXM2dNY3A3VkZ3NE9laDh1b2p5djJXRWU4Zm10NzNZSlZXMlBEYnFiZ21Sbng3MkFOUVRkQjhKbGE4bk9vSFhsa190bGpOY3RHdFZxMmhlRjZxcFlWLWp2TGdZWlNzYnROZG5TYg?oc=5",
    "time": "2026-12-23T16:49:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7f21fad5e54c",
+   "title": "Pittsburgh Steelers Work Out 6-Foot-3 WR Amid Offensive Woes - Yahoo Sports",
+   "summary": "Pittsburgh Steelers Work Out 6-Foot-3 WR Amid Offensive Woes &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWJQSWhLd09ka09iNGNSaHJkWjJsbDJfR3NYS2xMYzFkNXl3T2FIV1RWNFlkbWFPd0hRcGxfLTRfN3pPaVJWeXRUWVA3MHdUdndoZmMzVW1faUFCTmZOcnpIM3Ffc1NFSjJEVDBQampGR0VGR3lhNklTUWxoRWxBTFNnOWlYS1Ji?oc=5",
+   "time": "2026-12-23T16:47:50+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -47,6 +148,17 @@
    "importance": "low"
   },
   {
+   "id": "c202f3ea3f6a",
+   "title": "Mike McCarthy Called Out by Jeff Saturday Over Steelers' Tie With Ravens: 'You Knew You Were Getting Worse' - Pro Football Network",
+   "summary": "Mike McCarthy Called Out by Jeff Saturday Over Steelers' Tie With Ravens: 'You Knew You Were Getting Worse' &nbsp;&nbsp; Pro Football Network",
+   "source": "Pro Football Network",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNcjEyZXZaNEJheFdmdGR3ekVfY09nQkh4YXNtTlpmZUo4N21xMVVETmh1Z0J1YXdoREFHQUpKQ0ZYLTlQUXZENmVacWZDSFJOQ3RRSlZlOGhQOVF5YVdQOVpQalVVNU8tdXF1RE40Yy1fSHB0TWE4cUh2dkFrWnEzNXc1Y01yUQ?oc=5",
+   "time": "2026-12-23T16:33:05+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "42bf6ec4e098",
    "title": "Steelers tight end terminates contract with team - Behind the Steel Curtain",
    "summary": "Steelers tight end terminates contract with team &nbsp;&nbsp; Behind the Steel Curtain",
@@ -64,6 +176,17 @@
    "source": "Sports Illustrated",
    "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQY1pvb2VqRnNmODFocTZIeEJzTF8ySUdtZUZrOGZPVmdPelp1Wl9UbDZYQlFJNHNSdTlZejRvNV9YM3ZtWGcwMGZpS090R2o4aTVMUnliU0lDZDF0OU9XMTRsRFViNUsyaERpVUQ0WTFqcUNiSERmNWNwbmwwc1hYU1FvbU1yYzVOZzdEdGNUMFN4c2laR3BEaXNyVkVPVlB2QThoUENZSEI?oc=5",
    "time": "2026-12-23T16:23:11+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "58a902acf398",
+   "title": "Stephen A. Smith declares Steelers should move on from HC Mike McCarthy - Yahoo Sports",
+   "summary": "Stephen A. Smith declares Steelers should move on from HC Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnc5ajBhTzFZU0dpQ3B5LU8tejhNek54Um9aYVFVWDZYRkZPT0VvNUVKaHB0TThiZ0VWcFBTTlczbUFyVU1FOTJxUF83YklxcE9aQW82ajFRQVZGZ05hMTFQMEpMZWdKQjlxY1hqcW00RG9oZndKVkxQZ0Y3MTY0SmVhdkN6cXFVb2FMY3VIcTRjd0U?oc=5",
+   "time": "2026-12-23T16:18:04+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -470,6 +593,17 @@
    "summary": "Pete's picks: Steelers turn to Will Howard with playoffs on the line &nbsp;&nbsp; Allied News",
    "source": "Allied News",
    "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQcnV4d2VsVVViZzNoTTNsMEl1SWt3SmdqRmdjV3ZMT0lpdC1vcGE2ekFURUl0akl3c3V3ZTJVVGg0LXB5X3RicTRoZE4tNlZidUZJZTAzRUt3R2NncnIzWDRJM2EzcnBOdUVtaXFBazRlU3lyeUMyUk5ONU9EZnN2MTlic1p5SHQyQlpBNURiZ0pkZGp0TWhYU2NsbkFyUXhNLVhJVVowS1JveEZ3enFKcDBlNmxiTnV2V0lBdU9WXzN4Q01Kd1JmdWhCZV9GVloyS2hQZ09PbGp2UHV0QThMZWhwVDk?oc=5",
+   "time": "2026-12-23T14:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "38db73768984",
+   "title": "What Was Once Perceived as a Strength of HC Mike McCarthy is Now a Big Problem for Steelers - Yahoo Sports",
+   "summary": "What Was Once Perceived as a Strength of HC Mike McCarthy is Now a Big Problem for Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNUWE5Z1hlcUJvLW5UR0dpQTZBS2Q5Vzh0UWlJRTEzVDZxdlZJZGJ2cWJ4TlRxaXlWRjhrMnYyWEJHSnNCMkdYQWxWd3dIdlNaVjk4VmJuOU4ycTFDMzhOal90ejNBSllabzBLbURaNElaWjYzczZmUG12bzZ0eEhqSFBvX1VsX19rT20tQQ?oc=5",
    "time": "2026-12-23T14:00:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -967,6 +1101,17 @@
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOEwwUkluNUhIbFdpcGZYcHdweUl4XzFRd1JNZTI2bGNsUFJUcHlXOFZacFlWMUtwTHliWFJHc1Bxc1BqUWJENFdqdEVxenhtZ2ZMQzhrV0FaQVhwMkx3N2F1SG5tY19FQU0xNHlPNk9FaDEtZEVvYlRYTEl0NE1ydC0yejV5X1o4MEpSb0dtbmFNUVJUY2c?oc=5",
    "time": "2026-12-23T09:00:00+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "49544b707b8c",
+   "title": "Pittsburgh Steelers vs. Carolina Panthers Fantasy Football Matchup Breakdown For Week 16 - FantasyLife",
+   "summary": "Pittsburgh Steelers vs. Carolina Panthers Fantasy Football Matchup Breakdown For Week 16 &nbsp;&nbsp; FantasyLife",
+   "source": "FantasyLife",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPdEFXSnQ5M3hucnphZ1ptaC1CZ3pwWERyX2tabDF4VXpxcUR3cjRIOUhaM0lHVVI1b3hHVWQyWEVSMkpHVHJNckI5TG5WUXRjY0lsY0hvazJtRE01dkFkQVgzQS1DZGxWR2FUeTlIU3pfdHZMNDc1X2tzbldDVVpySmRSZ2tnN3F3MGhWMDZCcnNBOHBabzJqQzh6WEdiSzlhdVFvUw?oc=5",
+   "time": "2026-12-23T08:59:50+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2056,149 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNWTV1QS1FZHBnT3lRLS1Ddi1yOEJ4cG81cGxHR0F3S09CMEE3QmNKVGxWRWN2RkhFSE9PaThrWVItemNxTnRPWE81WmlLX29OTjVyVl9nVjMzMXQ2UjB4aVU5QlA2UnE0dl94OVdRbXVEcHFZRl93R3F5VGxoTmI0eVRPT1pxNjB3X2RYYXFpVG9IbHc3R3lTVzcxcmo5UTZGQjR1LWlkV2V3Zw?oc=5",
    "time": "2026-12-22T19:30:00+00:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c736a40ef674",
-   "title": "Who is \u2018Phil\u2019? Mike McCarthy\u2019s name mix-up about Will Howard leaves Steelers fans scratching their heads - PennLive.com",
-   "summary": "Who is \u2018Phil\u2019? Mike McCarthy\u2019s name mix-up about Will Howard leaves Steelers fans scratching their heads &nbsp;&nbsp; PennLive.com",
-   "source": "PennLive.com",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSkFENC01VHdxZzFqazRtMjI0QWNiYzV5Z015X2NRc2VvUzdCTEVxRkJHT1Vwbmo2bnZ6VzM3OTN3OE1adnR2cGpOeWlrY1JHeUNxRWJVNFctZnN4YlhRQnpnZzNBQUZVN1F4OVRoMXBQY2RzaXJlbTNmYnE2ZUhSN0xqQU50ckYza296LVhlT0U3ZmdlcTFvS1dmcGxvbXZXOXBNWkh5amdUQUJpTVlJc2ozRTZyVGFDblJ1b2x3RURDVFF0bTFQbjdSWUgtaFR1UDVQbmdIbHNVM19KdUJwRw?oc=5",
-   "time": "2026-12-22T19:26:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a7cd3fff015e",
-   "title": "Steelers locker room fed up with \u2018dysfunction\u2019 after Mike McCarthy\u2019s end-of-game debacle - New York Post",
-   "summary": "Steelers locker room fed up with \u2018dysfunction\u2019 after Mike McCarthy\u2019s end-of-game debacle &nbsp;&nbsp; New York Post",
-   "source": "New York Post",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONDA5VWF6T0Z6YnRuMEZpRkhsQ294X3NrZkJ2dnZpdGxxRFdWZTFwMTNNTGdWWEJ4OWlUWWN2b2ZYZmQ1QXI5NHVoOXU4Nkgyb204STZ3ZjNXUS1pNFJlaHlPRFdRR0l1QjVrWkNWa1hTeFV0el9vcFczNlV5eU1tdktyem43TVhWR2hmZDdqUXhTNUhJNHVhcU5wSkNsclU3NVJ2ZFVGWWxNc2Nabk1hRA?oc=5",
-   "time": "2026-12-22T19:25:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6df7b9c4197f",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - kens5.com",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; kens5.com",
-   "source": "kens5.com",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPdzRaNXM5MlRuc2I5aVNaRF9wRGw1MjBCdDVxeDdYNVc4X3pwM0RtdnItSU4wMnhXWGU3R3cwam9kcUVRdGIxakNBaFhyX1QtSDNaVGdNVUZJd3dsTDdZQTVqSjE2MzlCWjRFeVRONGg3OHZDaE5PSFRPbHZkOU9aTmVGY01semlZdXN0WjNSWTc3VkdBWE9wVEtaWGVHWUFlaGw4UmhtQ1R6c3ZMSTEwQVVRS3ZCeHhrLU04dHMxRlRyeGRNNE9sTTQwZFJZTUFtVEdqVjdJSl9tWUlHelRKOTRMZjd4ajNreUFXSlpvUE5RemJYYUVDQ0k4V1RqYk5UcU1WOU1Dd2tGSVNoQWI0d1psN01RMHU1MjFrX0ozUGtrUQ?oc=5",
-   "time": "2026-12-22T19:24:25+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8cc0aabcbe9d",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - WCNC",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; WCNC",
-   "source": "WCNC",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPRDZNRXdvaEktR3YxRVNtcUVzTHhZNjJvWVhPdGRfd2lHMTRNdHFmZ05Sbm5NUzd5VjlWT2lubjZxREF3STFNdzZBajJDNDI4SmN0bVdwNVl4TklkV3RzMWp5SzRBMTdveXlSdzdIRU9BZ2FhVnFwdzRITWh1cUpSb3o4Y0NHbU1xYTlxbHRnNHZuV2FxRkdYbG1LSjBEbk1nNmFLdV9SOXZEaXoxdmJBRTZmQ0s5WXdiREV4TG9VSUVXNzBZNXlEbjZPLUh4T1UzNHZvZnlyd0hkTlNXb3QwVUpVRDMtSUQxWEh2aFdfVG50TjE1dTIyZm9mcjMyYUlqbENfamtuNXA2YlBqMS1RSHRtRnZqbmg3SGhmN21OeEc?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "bb6261d2c3c2",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - newscentermaine.com",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; newscentermaine.com",
-   "source": "newscentermaine.com",
-   "url": "https://news.google.com/rss/articles/CBMirwJBVV95cUxNbHYtU1hrQ1VuN2hYbHRnRkl5OG1FTGMtYzlXSnJZMXptT1RSdU5oUkFsV0hpcmxWS0FyT1ZKNDhqcWdlSzY1ZEJXbXhSSUNvT3ZRSU9kRnpuLUticnF5TDdsNzRkLWx2MEV5QTl2MnpYNlhzVUZDY1BUSnRBcmhmOGtWTFhDM3Z6QXZXS0xlZnFFWDV0Rk9lUlVpVWQ3djkyT3FtQ1doNEh0RlpvcHZha2xVbmNocEZTcWtCWlJYNHh4X0FzWkR0dmdRVmU0V1JRZkloR2syU0wtNHlsbDhjckhJbE8zTHZuQjdnY1QxN1FhVGFVLThqVGRTdmVSYndQUEkwUW0yNzdhNEhkaXZ2c2cxdW9RZWNGVldqVUFOalV6ZTV2SE4teGZUTERxaEE?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cf261bc31521",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - KREM",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; KREM",
-   "source": "KREM",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPVEV1YUZ5Rk5lTW5uYU5IdXhyZFF4OUpVNHBuVWZMUlYzYk5ZOTdQSmFySnMwX1ZNampDOHdfbHE4cHVfTHBYbjI2WDZzcXEwcW9sSklTTnJOLUJjQmdRdE55VmNOR0lUYzFNUzRXYUdibTkyOXpRY21NRTBXSC1NdFkxblhVZ2hwRWkyMXNZMzRuczI0LVhMcm81dXlWR0J2b2hPbkctTm9HcFE0eWhRN011WjRUOTF1TGtrV1duMlo2R1J1bGJuYW5tSGVrWVA0VWZkeDhxTXhqQk5Ud1VGb19yOWZVSkpJQ1VwTWs3ci1tY0xoZEx3ajJPbDVmUThvelVoY2I2UDFUQVgwTkpBbmRfNnBoY1kwajhPYkhCc1I?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6d39e20289de",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - firstcoastnews.com",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; firstcoastnews.com",
-   "source": "firstcoastnews.com",
-   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOMkNvZmVNUTlvcnF6NjhrNDd6M2RUNEJkdm5oTFdqenZjQnJFZUNoN2VIdUlON196cmpXRDVJVnBqR0dkSXZ6bTlZSkxLMUtJdkRBbmtrOG9wblEzTnZ4MzlXZzU4aVBhUHdRYVFFc3gycFdIN3hCUkhoNHppenNVV3I3eGR2OERWbEs4Z05kaHpfczNNQnpGbFVWU1h4dV9GWVhVaEdFdi1GcnJacTcxTWRWZnBLSGdmbk9ONjBlZjl2RGNqYjM2dllkcm15UG54RVR0RzAzWWtZMHhXM2kxOEg2WDhFZjM3QmhBX2NkRTJxQlYyZmdCdzB2Mmd3ejZSeFBfcndydXpweTZSVGhoRVNFOWdHVkpYTnlqeTN4Ymh6WFdIY0lnNDgzUXgwdw?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3400371d3d31",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - KTVB",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; KTVB",
-   "source": "KTVB",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPam9qYWlQVkQyZUJQZ2laNWFva29KOWxDQWQ4bnpxSDV5ZDUxbkpSMHVrQ0ZwbmZWNFZuWHRvYnRabE5Ta3RpOXZhTGg3QnNVNUxVTFNVQm55RkRtNmpZb1lVMDU4WHBRejZkdExidk9wVFNQUkxtcFR2aEYwaXM1emVRZV9LODZlOVdVVnRYX2t4WS1DX2VsdFg5M0JXVzU2Q0xvU1o1cnhiZHBHR21WQ0dsdUkxd254U05Yb0twa3hpa1Bxc0JjVVY3Q1BndzA5dzZvbUdzdk5ycWRFQmVUZ2Z3QU1yV3VTb1pHaDhyR3dTNFk1MElRVnhkSnlqZmlwMWtYUWpKUUJFbzU4NjBFNVhfU0Y0Rlg1ZF81ak5PZ0s?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "468cb296a6f1",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - wfmynews2.com",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; wfmynews2.com",
-   "source": "wfmynews2.com",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNUEJXYjJpX3Q3U2xvWlFfMFE3Y3djdE9QMlBxLVlBYXVmOVZ2RmJ3ckJhaE4zRVBRa283eF9oNEdKTHJJUDNSeDNCTzBfU2swU1hiSjNXcDlhSmN1QUFXcEpXV3hCcGZNRFVfWHJYRWw5UDl6V29jTDQxQ0VXd3RYWElOQ0p0aFdieXppV2JJY2hieWwtYnJCUUJTME5sWVJ1cXltQ3MxWmZ2RTRJRDdFWEZxUndHOEJYN3ZZVnp0UUtXRzBtSURWWEE0TWh0bHo5eTRuRDdFanVzTkRGaGlLbHFnY28zcVA5aC1hOTNuMFIxMDcyYlRWQXZWVFpweFBHZ2FJTi1udVJHMXRxWFotOHptUi02TnJmcEdjNGhseTRFZlptQURr?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f4b38a0bd67c",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - 12News",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; 12News",
-   "source": "12News",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNcUtPNkNhNnRQSTlqb0VZSEJWTldrRHhRNzE0QU15ejhXbDlpRV8yVUdNZzdBTVhrWjRBcFYyWHVmV2ZlNkxQemxjM05BNGRfNnZ1RFd0cGxVUlU3V3Vlb1Jqc29VMXo1THVHcFdZV2JVWDJUNUFkWWlPTXFWaGRjRWllTnh5RnE3MVdvVjZnbnl1MkVYRHRUcGQxS2M5T1Q3QWZWamVVTE9HdEJuRUZzbkpLS3JWOU5GNzFsTi1sYlh3V2FXQ3BxUU0wVmZfUU5WazBKQU5HX0V1OGhZdm1zMGpjbnkxaFNzb2x1aFRwOXBKdWxRcnY5MkdzRUFQU3lfdXVpRC02SWhDOTgteVk3T0JIU2lRNW01eWYzS1lpejZDbTQ?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "295360ba8844",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - 13WMAZ",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; 13WMAZ",
-   "source": "13WMAZ",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQUk5HM0wwU243T2poWXlySjVXNlQwZkVNZ1JlbnFPNWZwYVhLUUlGWEJpbzVkeXVxaG9NS1VULXVid2dwTnpHOTVJSkxEUWxkckw1LWJSNWNtbkdCNUJPZ1ZkYXhwaWNjWFFmMWx1Y0paZjBjVDdPczRJTEhJOTBiLTlwdFJOcGhMUHR0eWJoS0ozVVlHem5US1MxTkxxcWRhb2dzSUdNSlJQYkhPcjBvRHdMb2V0a2N4YjJhMDRtT3NjME12SVNNbTFDZlY4Z2p1RllJVjVEOE5ZQzZmaUNCQkRWQUJMVUNjSVQxNFZ5SFBpb2VwYWhYODRFYXdURUpIMGh0Vlo4aUltY1BBb01pTmlDcWlEVkg5Mkk1VXZ4WGh3NDA?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "566517f6b70f",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - WBIR",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; WBIR",
-   "source": "WBIR",
-   "url": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNanFoVFJJRXZmTXgzM0ZTZy1WVC1fS0VqSHRWVm5uYV9CZ09OZmU5WmdaWjNpcjJjdThsdm93TjloZHVPaEJycDRVdnZIVlBqRTFxaVNtS0pTb21samliSmw3TXNEZ05YSGpsU0dCUXJtcFZ6UVJXTDZIZzYtc0h5eTZpV1VfTTdTbjRZNHNKWXF0dDV5M2I3YzFkRk9yR3FweTVvRnk1SE5vWVdwVzhXRFY1dERHSkRNdm9GT0Z0bHZpcEJUUVJ2eEsxa3k2dTA5T21kSXFIWjlJUm95ZDQ4U3lxZHMzSjVLQXlld0hndnJpTE5RckNmWXdrUDdCMVE5VE9aUkowOXNFRUV3bzJ4R0x2NGJ4MHBqZlpmdE5WNG8?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b1b03a7d3f93",
-   "title": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? - localmemphis.com",
-   "summary": "SHOCKER: Pittsburgh Steelers Make BOLD Move With Will Howard\u2014Can Mike McCarthy SURVIVE? &nbsp;&nbsp; localmemphis.com",
-   "source": "localmemphis.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwJBVV95cUxQX25ydGd1Zk11N1lDVktXTGo0MU1wMWpGRXRCNlBKM0p2Y0hqd0V1QzlnLWNrdUVRWWFWNGRySU5lQ0hsY08wRmltSWJzQUNhLTlNeGRPcE5adHR3RXNyZjBqTGFJX2FySXpGVTE0RkN2enl6RW1iSUpMeU5pZDBZTjY0V2tZVFlzWm51VVphOF9Scy1MOEVmdndjM2FVRGZUY29aZWZMaHFtVEZ5bmZmMjJmejRLUE1taTI0U0M4R1Vvd2NoUlhDTmNhR1JXNHh2bHJXa3dlOXhKeFd3ZFJNeTNfUERBOFRaXzNZYUVnWHljOC13NFlZSUlicjMwdEwxb1MwTVFFM3dfN2ZDVnJVamxKajNoMlVDZlB2aXpONzdHdVExTEN3V1lLUQ?oc=5",
-   "time": "2026-12-22T19:21:00+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
