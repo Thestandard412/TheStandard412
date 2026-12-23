@@ -1,9 +1,40 @@
 {
- "updated": "2026-12-23T05:52:31.498941+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-23T07:03:41.826447+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "9d6c0da9d441",
+   "title": "With Mason Rudolph\u2019s regular season over, it\u2019s Will Howard\u2019s time to shine for Steelers - Yahoo Sports",
+   "summary": "With Mason Rudolph\u2019s regular season over, it\u2019s Will Howard\u2019s time to shine for Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa2t6WHliNmlQbUZQMmFCTlRyclhpUXZCNTk1ZHQ0WnB1clU3SmQ0M05GWE9Id0ItT1JDb1hRLUdVWC1JYURJbFRlVEFnaUJUcjNKOTFHMmxhWk14SEhDNExzT0pUWjlYVmhiYnRydWRhWEVWYjdoQVJjZktSNnRTMHdVSXdtV3pwSGdCRXVGbw?oc=5",
+   "time": "2026-12-23T06:29:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "58b04a55e2a8",
+   "title": "Roethlisberger Calls Out Steelers For Leaving Injured Rudolph In Against Ravens - Steelers Depot",
+   "summary": "Roethlisberger Calls Out Steelers For Leaving Injured Rudolph In Against Ravens &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNmFrejJYc0RFTEdrMmJtT0h3T1E3dnZfT0VXNnBLcW1BaHFZalBfaW5peDZYcnB1S0wwT3lkNVAwZXZMMEpsMUg5RElYVERHMU1EZHR6R1dTLVdUcXp3TV9XT01RY1FKQ3BmTzdNclJhWTlKSkxMeGNjTWE2a1VWZzNpWWIwcjZmZHRjdm1EaDBGM3VIN21ndXNraGFjaWNCem13MDBnSUNGZ052emRsNjBqX2g?oc=5",
+   "time": "2026-12-23T05:33:19+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "79815742ce73",
+   "title": "Steelers Players in \u2018Disbelief\u2019 Over Mike McCarthy, ESPN Reporter Says - Yahoo Sports",
+   "summary": "Steelers Players in \u2018Disbelief\u2019 Over Mike McCarthy, ESPN Reporter Says &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRDFHU1NSblItaVBmRVhsaW13YzJYdU5TUUlkVnNhUUVtSFpFNnRDTUR6NTRrSzdyVDBrTDNCNTJiTE4yX2pwMUhmN2Y2OTJjbzdPVTgwdEgzYzVaR3FWNW5aMThneWRMcEVJS1VMakNUNmYzYXRCNGJfdVR0R3oyQXRNTWpOODRSc2FjclFuVDlaNUU?oc=5",
+   "time": "2026-12-23T05:13:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "996e4d7f3418",
    "title": "Steelers pass on QB for DK Metcalf replacement in ClutchPoints\u2019 latest mock draft - Yahoo Sports",
@@ -137,6 +168,17 @@
    "importance": "low"
   },
   {
+   "id": "4c6cef712ea1",
+   "title": "Young Penguins fan hilariously calls for Steelers to fire Mike McCarthy on jumbotron - The Big Lead",
+   "summary": "Young Penguins fan hilariously calls for Steelers to fire Mike McCarthy on jumbotron &nbsp;&nbsp; The Big Lead",
+   "source": "The Big Lead",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNY042QklsRkg1cUhUODkwa1U2NUpFdUhrLWJUNzQxM1RHYWVaT2YtQVR3Rlc0dm90eGN5VHBxZlg4QXhDWjFoUkItV1FFUUJ3QkFGWllYN2tmNmltUll2RkMxNmQwZ2tqeXpzVGNlQlMyTl9MbG1majBpVlpuS1FTNGVBdEx6U25FZXFZ?oc=5",
+   "time": "2026-12-23T02:19:52+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "2ce053caa01b",
    "title": "Steelers Players in \u2018Disbelief\u2019 Over Mike McCarthy, ESPN Reporter Says - Heavy.com",
    "summary": "Steelers Players in \u2018Disbelief\u2019 Over Mike McCarthy, ESPN Reporter Says &nbsp;&nbsp; Heavy.com",
@@ -212,6 +254,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "08940c7f029b",
+   "title": "3 Bold Predictions for Panthers at Steelers in Week 16, Starting With Tetairoa McMillan - Yahoo Sports",
+   "summary": "3 Bold Predictions for Panthers at Steelers in Week 16, Starting With Tetairoa McMillan &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3FpVl9pRXE4NjRKV3VQTUZfWWNBV3RrNFdYYUFZaFBNVUJtbkdXQms2eTVjMDQ1Q2lqZGVzcENzbVlxc2Jxai16QTZhcmxZNjBTWGxta1FtU2Z0UDlpOWw5Ym5RU3J2Q1picHdQZ2JxYUZZQURpSnYzRFRWMXBuQXdOV0hNOGZRSFJvdnhYZldLS00?oc=5",
+   "time": "2026-12-22T23:41:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "d8f3ecca0d67",
@@ -1611,6 +1664,17 @@
    "importance": "low"
   },
   {
+   "id": "45173a5bb1b4",
+   "title": "Ex-NFL GM Tells Mike McCarthy How to Extinguish Steelers House Fire - Yahoo Sports",
+   "summary": "Ex-NFL GM Tells Mike McCarthy How to Extinguish Steelers House Fire &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9ITWNpOHRwbEN4YU9VR1dVQTJZb3MtYmIxYnRNUG9pS3NNVlJoYmI5ZUhRWWUzUFRoWHpNNTV5d0VNcmhnbVVzNlNLRTc2eGJSdFRXN29hY0xzTXpHTjg0N2I0Qk9RYjhwRTZzSUdZcnFkaS1GM0hwLVhOSkZtUQ?oc=5",
+   "time": "2026-12-22T16:20:49+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "ae2d36b05442",
    "title": "Why the Steelers Ground Attack Misses Darnell Washington\u2019s Edge - Yahoo Sports",
    "summary": "Why the Steelers Ground Attack Misses Darnell Washington\u2019s Edge &nbsp;&nbsp; Yahoo Sports",
@@ -2134,72 +2198,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNeXFITzh2QUNIazNrQWIyLUs4Tm00QXoybWV1ZDVQNkd4REtRNXF3bHdINDIyV3BqLUhqV0RDbWpoM3dvWVU1UU1qTEN3V0x0UE01djlITnExV2VPS1dWNHczczY4ai1Pa2VSUWw3WENqVXlyd1BNOThJS1VpRmlXWWVVZVJnUTBXRHc?oc=5",
    "time": "2026-12-22T12:04:30+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8595e9f162e3",
-   "title": "Six lessons from Week 15: Dan Campbell's Lions are everything the Steelers aren't under Mike McCarthy",
-   "summary": "Even without a host of stars, Dan Campbell's Lions keep finding ways to win while the Steelers are proving why avoiding losing isn't the same as building a winner",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/six-lessons-nfl-week-15-dan-campbells-lions-steelers/",
-   "time": "2026-12-22T12:02:19+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c63a9d940f7a",
-   "title": "Steelers' Will Howard decision leaves Drew Allar even further in the Twilight Zone - Still Curtain",
-   "summary": "Steelers' Will Howard decision leaves Drew Allar even further in the Twilight Zone &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcjR5czBHeHAydmFkM1lBaktqSWJGNWd2UGZLZGxzdWZVbkZVRHh0azVZQXNZYW5Ocy04bGlKNERhOVk0OHVpS2dnMTE0THhITEF6b1hyTnVQeHo0Yk5saVBHbzYzNkp1NmlmZ2FKRWNSWlhxN0ZXYy1kT3RGV2lfUVBKRFYtUHhlV21QRERVVFY0ZDREUVU2TWtnaUxMZnRqYjVvWXR2SHhnR2E2LVE?oc=5",
-   "time": "2026-12-22T12:00:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "76269d7b0087",
-   "title": "Mike McCarthy\u2019s lucrative contract could make coaching change difficult for Steelers - Behind the Steel Curtain",
-   "summary": "Mike McCarthy\u2019s lucrative contract could make coaching change difficult for Steelers &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPd21Fa1o1M3dZVk5WWHh2UHpYQ0FMc3RwSVNud3pXalVMNV9GeElWU2puYTBHeXlFTzBGS3J2dkFlS05PUTFsMUZndGQ2NWNkZHJ6NWExVElqaXNqQkVkOWlyby1MeFo0SmF4VFI2aGNRdmpxRHV4cElJS0dXT0VhVFNITDlsSHlmaHduR2hKQlIwRXdfNjE2bWxjYzZRTTd1WnBUX093eG5jeTVnM29XTWlOMnJ4OC1OeXFXcmVJT3FlOVJTc01ISVJUN0trNk5FOTNjVzF4MkR0anF5cUtOQ3pvSnBTY0xM?oc=5",
-   "time": "2026-12-22T12:00:00+00:00",
-   "cat": "Transactions",
-   "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "107d1e5d93e5",
-   "title": "Mike McCarthy\u2019s lucrative contract could make coaching change difficult for Steelers - Yahoo Sports",
-   "summary": "Mike McCarthy\u2019s lucrative contract could make coaching change difficult for Steelers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPQ29TVC05MlJSd29BOF9MX3dmYU5xQVdPVDViU1dpVmx5UWhEUEY3OGZqdUhXaU9CaGhOSXZaSVNwUlc0UXpfTGk2UXRQNzZTZVB5X25LWGNsaFlCR3BORGswX3l6ZWE1N2lOSFAyVzM0ekliZEdQWEZ6RElzc0NlLU8xcGJnc2tqaDM4WUR2ZDZfZjVjSmc?oc=5",
-   "time": "2026-12-22T12:00:00+00:00",
-   "cat": "Transactions",
-   "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "ee19553c0cf0",
-   "title": "5 worst Steelers offensive PFF grades vs. Ravens: Jaylen Warren, Rico Dowdle struggle - Yahoo Sports",
-   "summary": "5 worst Steelers offensive PFF grades vs. Ravens: Jaylen Warren, Rico Dowdle struggle &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNczNrVzNuZUkzSXNwOEZvT2RsTUZ5U1hmWXM0ZmR0YXplZzZ6LUl1WkZWODdjOHo5TVVCdFRUSHZVWW5TSTZ1TFZzbUFVcWlkbEM4eWREczZOMzNUV0dfeEEweWRMaTU0SUNCdjRaNTJCcXE3M245TGVFVlczUTREZ1dsSllNbUVTcnlJ?oc=5",
-   "time": "2026-12-22T11:31:10+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b42712dc1746",
-   "title": "5 worst Steelers offensive PFF grades vs. Ravens: Jaylen Warren, Rico Dowdle struggle - Centre Daily Times",
-   "summary": "5 worst Steelers offensive PFF grades vs. Ravens: Jaylen Warren, Rico Dowdle struggle &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB6MVdhbUJBbndSU3JpaGZCRlRVRUhJS1RPMExKaXJGUnNNbGlhSndWRG0yNWNSWUJvY210R3hhMVM0WUtwcUptaXBlTjBHYi1PUnNlRTFLZ0hUeGpra3Ffb3dqS21DSVk?oc=5",
-   "time": "2026-12-22T11:31:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
