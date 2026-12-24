@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-24T21:41:04.590965+00:00",
- "errors": [],
+ "updated": "2026-12-24T22:46:21.580789+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "f2dce7f8626c",
+   "title": "Ask Alex: Steelers Mailbag - Steelers Depot",
+   "summary": "Ask Alex: Steelers Mailbag &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MTUEwb3A5Q2RLeWJmNmVYUTFLYkMwYjBqZFJ6U0RwTE9FbkducVRPMlNfQS1nV3Q2X0NpNFU0ZU9KVDlUcm4wcHlpQU5NVnNwYkxtUzFELXJGYWZTcTZlTGl6ZFNHNVFmOGVWY0VZellYdw?oc=5",
+   "time": "2026-12-24T22:30:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "207c2ac43c6d",
+   "title": "Steelers TE Pat Freiermuth again misses practice, new ailment added to injury report - TribLIVE.com",
+   "summary": "Steelers TE Pat Freiermuth again misses practice, new ailment added to injury report &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JVzVWTEVtNGZCQjZTYmpjbW9KaERPVFg2eF95V3pZTVY5TndMQUZxT1pVZ2hlRFlWQWZxMTlwV1FFV3piR1N2ekhZYnVmUjFwdGpQV1FB?oc=5",
+   "time": "2026-12-24T22:02:50+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "45c2f572fc87",
+   "title": "Can Mason McCormick Save Steelers Run Game? - Sports Illustrated",
+   "summary": "Can Mason McCormick Save Steelers Run Game? &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTGhWaEZMOENLcklON2UwYjVKZ19tQk9zVGd5bGZrU21mdzRHdkl5ckZ0b0FmZjhrNFk1TDhyVWUxeVBzSE1oS1pfSDZKT0NMUXMwWDhFakpveHZvUG41NG82Y3ZTWlNwNTRVOXB5VGFBdjYtNDFjTkoyNkZsYWpmSTdmb21EeTZfWk9hc29VMHRyLXZs?oc=5",
+   "time": "2026-12-24T22:00:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "835c43df80d2",
+   "title": "Allar Embraces Preparedness with Steelers - Audacy",
+   "summary": "Allar Embraces Preparedness with Steelers &nbsp;&nbsp; Audacy",
+   "source": "Audacy",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWW9PT0ZHUldxZXJNVlNmWFdsaXpOWmZfNTNGSWl3dXlfbU4ycnZIazlGSE8zcHhvMV92WWZmZENPUUdUTEpIb3dScXRNekxHUHZjXzBQdHdJZFJDOWRJNG1uMHA5Z0RhODYxblBTWUR6SmxTZ3dBSk5KSjEtb3JhWnhsRHRTR2FMTW5WbE94a192czZlTWxJMDV6ck1qWmQta180?oc=5",
+   "time": "2026-12-24T21:57:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e410f4b93636",
+   "title": "Steelers get good news on Chris Boswell - Yahoo Sports",
+   "summary": "Steelers get good news on Chris Boswell &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVNmRUpJTVo3TzY2Zjd4cDI0bHk3TEc2aGw2T2YtaXZHYS02MVd4Z1RkNmliWHJ5d08yd3dtMThaS3BNMjFNVUZKRl8wdm9FdVNwMkU4NTlGcHY1Rmt2YmFnanZwbXVMX2R6a1lsNnBqQ2FETEFuOGJfSjJnWHlseEptR0xCMDZFcmZsbW9n?oc=5",
+   "time": "2026-12-24T21:51:44+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0e5c77b7a6f7",
+   "title": "Steelers Land Potential Franchise QB in Latest Mock Draft - Steelers Now",
+   "summary": "Steelers Land Potential Franchise QB in Latest Mock Draft &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNazk5N1JLT0dLeVlXMC1WSHZiXzZPY08wOXI3d1pSc1B6a2I0UlJfNjJ5Rm42R1FMQ3Zmb25TOERYVUtGcDVMNmNqdUUwMGFSNEp6S1FuUVBRTTdTQTFQeVdBQkJ3TG5YQkhaZGNaMFZVZ1FHT09MbWN4bERpUmVuVTV0TEZUaVoxbWc?oc=5",
+   "time": "2026-12-24T21:47:17+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "2ef91a56ecea",
    "title": "Steelers Get Good News on Chris Boswell - Steelers Now",
@@ -36,6 +104,17 @@
    "importance": "low"
   },
   {
+   "id": "fd8b57902056",
+   "title": "Former Ohio State quarterback Will Howard gets first NFL start with Steelers - WSYX",
+   "summary": "Former Ohio State quarterback Will Howard gets first NFL start with Steelers &nbsp;&nbsp; WSYX",
+   "source": "WSYX",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxPd0pZUXdETXVBQkh4Nk94WDNyYTRLZXdoVHBCNDQ4RE1BYlFzdFlHaTFFblc1M2x4RDhEY0UyOXRvZ0x4WE9WMlRLc3BZSE9LdUxMNTZtUEw3SGdfNGhPd1AxalRSRkpqS1U3ZmstY0Nnd0NuRFViV3FfcHROQW9rdnRNM1Iyb0VRQVJ5WlEyVzVIOWg2bjVOTW9mXzJrdEozNm1yT0QxWUN6TG8tWkZiNXV6WU1oZ3VsRXBEcEdZMm1KZWdKM3NRTHNoLUhYeVNYZmtXQUhnWGlldDk1MWJZVlZCellvNkhReVFwZlExZ1duMDQwY3RodHpwSHpWR3ZUQWczRzI4S0hOVFJCMmt6NWZoZzRNWjJqUzBSQmFyYzdjUDQ?oc=5",
+   "time": "2026-12-24T21:18:35+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "ce513443883c",
    "title": "How to watch Pittsburgh Steelers vs Carolina Panthers NFL game LIVE: QB Will Howard set to make first start for Steelers, online streams, TV channels, and kick-off time - Goal.com",
    "summary": "How to watch Pittsburgh Steelers vs Carolina Panthers NFL game LIVE: QB Will Howard set to make first start for Steelers, online streams, TV channels, and kick-off time &nbsp;&nbsp; Goal.com",
@@ -43,6 +122,28 @@
    "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTTJSaVoxam9VemxHOHVMMjMxNnFFVFB3TWZCaGY0TzZ0Ymk0WDNnb1QxcnBTZmdKd2J3QVNVa3dlRXhHbjY5UE5iTjZlWk5LdVE4T0hVT3ZUZXNyQmlldjVpLWFNeGltbGpISEJrbExnZ0Q3SkVKaER1SUE4MFRTRmpIZ1EzckhkZjg2bEdvMVZ2NDRYSlowSU00cW85VTJ0elhRdUFWSmNKOVpQUzFlYkFRaEI1M0JwUFlmS2p6WE1GcHc?oc=5",
    "time": "2026-12-24T21:17:47+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f0338761c9d9",
+   "title": "After Steelers' OT Blunder, Tom Brady Advocates For QBs To Step In When Things Go South - FOX Sports",
+   "summary": "After Steelers' OT Blunder, Tom Brady Advocates For QBs To Step In When Things Go South &nbsp;&nbsp; FOX Sports",
+   "source": "FOX Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPc1FhZ3JlZDdmZXhxMU1Ld2oxXzZzYnlTWWtrRzRteGFCUDJ3aGZzOFltVVJGRVpOR2trUlduR19VTnJOWGJVaWczQmJYS2x2cnlBSVloVEpaYTIyMm1GZlZ0akEteWR0UkVfM0Z4UFNqUUN6cHo5VGJmbW5FRUNNY0NCdjdCbGpSLUZrddIBjAFBVV95cUxQYzhvT3JoZnlEX0taZFdXR012dWhuaUxUZFJ3QjFvNnJteXBTMkZ4VXNMaWJPQXBBbEVHQnJiTUFtZFY1SHBfcC1UV3B6YWhQSjVtS1lHb25saDNCSnM1THhKNzEzVFpuZTRYSFdzeFRmc0ZmaEVSc2FUQkM1MnUwNzQyc1BFQVpmZHpnaQ?oc=5",
+   "time": "2026-12-24T21:17:27+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "919de348110c",
+   "title": "Steelers Afternoon Drive: Wasting Patrick Graham\u2019s Defense? - Yahoo Sports",
+   "summary": "Steelers Afternoon Drive: Wasting Patrick Graham\u2019s Defense? &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdXBvOHhoWm8wQkh4UG9hNXczelUzeWMyb0xrVmdXcVdiRThqamZ1d09uX2tiNmt2SU5EOEprNG91cHZ4dVJINF83a1J1bllmMjV1T3VrMVNicVUtcDZ6dXZFRTVJdFE5NHZUdUdmMVBQMXd5VUs4VG9wTjQ4enlpZDZNaDdZZDVmblhYZE4wN1F1WlNFcVM1NQ?oc=5",
+   "time": "2026-12-24T21:17:00+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -97,6 +198,39 @@
    "source": "The Big Lead",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHJwRF9VSFFtdkdIR3ZzWXViVmVMRFRSWUdNZWdxaWMxLUNIY0dyUXBVZTUzMGVMS3hZalNyTG1SdG5RU0V3NHQzakQtcGtULTlkU0txbmVRNUI0YThjbzN2VC1kcFYyS2NXX3RkTWNjWHZVellOTDdIT25ha3RZQ3BFNFZEb3gtU0RlS1JWNDhMdw?oc=5",
    "time": "2026-12-24T20:55:44+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "225da62ef75b",
+   "title": "Will Howard gets nickname from Steelers teammates thanks to Mike McCarthy - Yahoo Sports",
+   "summary": "Will Howard gets nickname from Steelers teammates thanks to Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQdjVCY3NmUmJOd2JXd0g1Wm1qdC1RN204NHFwdjQ3bUdBZmdPVVdlemtUX3pyRFV4WDZaLW5XOFMwSUZEclNDdkNJSXN4Z1RfRUl4TjgtQWZXa2dVMzQ1MFNKTFBKcmc1ZlpveThaTE02SmZuR3dwcUd0T2pOQldMOHVJQ2dibXRUVnlQVHN5cFc0M2g4QmJj?oc=5",
+   "time": "2026-12-24T20:53:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d3764d71225c",
+   "title": "Week 16 Injury Report (Panthers) - Steelers.com",
+   "summary": "Week 16 Injury Report (Panthers) &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySlBVYlRFM2NGNlNGSlp6NFQyNHRvX2lGX0FBemxLN3NDbF9Kc1BSSUE4VEpPYTFnck5ENFJuc3RkakNRb0ExbE02eVlLUFlBSGFHLXJ3ZU5wenZPUWRFRTItVFJCWUszbVpXeQ?oc=5",
+   "time": "2026-12-24T20:53:56+00:00",
+   "cat": "Injuries",
+   "verification": "Official",
+   "importance": "med"
+  },
+  {
+   "id": "83bd6f56b69e",
+   "title": "Pat Freiermuth misses second straight Steelers practice - NBC Sports",
+   "summary": "Pat Freiermuth misses second straight Steelers practice &nbsp;&nbsp; NBC Sports",
+   "source": "NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPeGtleVUyRURjdjVfNVVsa1RscHdRV2xBekZ6emJsclh4bHdibVN0QVczRk5IeE1kM2g0dWk4b2JCZVlNTVJTbldXZWV5SDJaWUZDcDU5YzZ1RDhhWF9HaUthN0NsMnJyZW1QbEptUUJyQXFhLVVpa3NCckI4UEFQLTdkb1dTTDZQT2dUYUV2OXpIbTlmT21jeXZzSVk0dWdJVjFRWm5EdEtoOGZSaVpzd2xUd19vdGNi?oc=5",
+   "time": "2026-12-24T20:45:32+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -256,6 +390,39 @@
    "importance": "low"
   },
   {
+   "id": "c20f241f72af",
+   "title": "Former Ohio State QB Will Howard Steelers starting debut set Sunday - Bradenton Herald",
+   "summary": "Former Ohio State QB Will Howard Steelers starting debut set Sunday &nbsp;&nbsp; Bradenton Herald",
+   "source": "Bradenton Herald",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1mbHU0UG5zQmRBbU4tQUhVSk53VGlmQmdndDZVTnpjR0NUcGtMS2dRNzBOUGFNeXBZTXQ1RGl5TF9JUVMtN3VUSWF2RVpnUnlOTXZOVFFoMVI5OG9MdzFwV0d2MUc?oc=5",
+   "time": "2026-12-24T20:16:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8f489c4086e5",
+   "title": "Former Ohio State QB Will Howard Steelers starting debut set Sunday - The Olympian",
+   "summary": "Former Ohio State QB Will Howard Steelers starting debut set Sunday &nbsp;&nbsp; The Olympian",
+   "source": "The Olympian",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1MRE9MeWFZWlRabnN3SkxxYjc4NGNaemplTXFKd3lYWHBnM09oRHpQbDdMdDVDRnJNVW1oWnk1ZTR4dXBrZHN4TkNFRHBNcHlxa245c25KRHF4NDlWLWVQaTNmXzR1MG8?oc=5",
+   "time": "2026-12-24T20:16:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a2157fcb5b3c",
+   "title": "Former Ohio State QB Will Howard Steelers starting debut set Sunday - Kansas City Star",
+   "summary": "Former Ohio State QB Will Howard Steelers starting debut set Sunday &nbsp;&nbsp; Kansas City Star",
+   "source": "Kansas City Star",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ESW8wNEdZUlJHZEFwd3NtemtaRkFieXRnOEkxSnlfSGNid21HOHlRZDUzZ25PVEFuaEYwc2hJeG02YmRNVy04WUNSZmpaalFkR0had0JybGhJVU9nYnoxbjBaWUpxUQ?oc=5",
+   "time": "2026-12-24T20:16:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "e075f3a96d9e",
    "title": "Former NFL QB claims Mike McCarthy has completely lost Steelers locker room - Centre Daily Times",
    "summary": "Former NFL QB claims Mike McCarthy has completely lost Steelers locker room &nbsp;&nbsp; Centre Daily Times",
@@ -273,6 +440,17 @@
    "source": "The Washington Post",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOYURtY0gtYjA5MzZxZkZJazdWak5UQ3VfYllMLWdZZVFtWWljb1hnaFVTdUJ4bWhaUE9qekJfUWVwYXlwVy1UdWc0bUotY01hb3lnQi03NlR5dF8tcXZ2WEpLeVhIUENIZjFwNUUtcUh4VkVGVFM3TFpteXpQQ2dKM0FlZEs0R0VjUDJySTk5dkIxZG5CMll1R0JJZHo5bjItTVE2dkpNcW03LWRpeURvZTd6SFRKZ0V3YUkxMWgwbm1UZUtzWFhpdDBHZmhBdU1SaE84bQ?oc=5",
    "time": "2026-12-24T20:05:08+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "01bbf58f7d43",
+   "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh - Toronto Star",
+   "summary": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh &nbsp;&nbsp; Toronto Star",
+   "source": "Toronto Star",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOTHV0VUxGZVA1M3JQekxlU1dmYkJGYWt3LXY3cGJzR0s0WUlQQzcxQm5xeUtJLUthMjhWQnlkYm1vWXNTcUZSeElkT0RRcGRxLUtxbkl1c1QwY0dqUWlYMWl0OGdzcF9XdHpHRDJzV09mdmJlX1ZnSVAtMzY5ak5nLUFxa2UtUVkxbG1EdklzRUtyV1JFRGFaWHRsTTl5TzhaY0NlanM1MWRWdm1LRUhzazlGMkp6Q0FBN2xueFNoZGhYZGhvMnFuTUxwV0t1ekZNZExQc3R4NmlPOWJhc0lMZUY3TkVYUVhqY3VhTnpOSkd6QzdMU3Nn?oc=5",
+   "time": "2026-12-24T19:51:39+00:00",
    "cat": "Players",
    "verification": "Reported",
    "importance": "low"
@@ -317,6 +495,17 @@
    "source": "Eagle-Tribune",
    "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPSmp6dFhOcWhILVlvclVnRGFLN1ZUNEZZQXBMUVpjLVEyS2Ixa094SVJXWXdlVm0waERNbEx6TEs5RWpVUHdkWVJfVnhFYnNId0ZhSUxfRkQ2VERJM21waFNpUU5kQnBXVTl1V3NRRTg1WGdmQ3lSbVI2RXRhVW1zaWFHbVNKMVR6UllFR1M5dXdnWVpwVzZHNUJCdmVpUnpKVFU1NlZ4SlZzUktxbmNsZVdBeHdjLVgzQl9jNlJBSEtZWU1JamtnR29FMXdHTDRzNGRlam1FVGxoOHR3d0o5SHlEMHh2SUZwdUhaSU1pRQ?oc=5",
    "time": "2026-12-24T19:50:18+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "886460d5a251",
+   "title": "Steelers turn to rookie QB Will Howard as surging Panthers visit Pittsburgh - The Tribune-Democrat",
+   "summary": "Steelers turn to rookie QB Will Howard as surging Panthers visit Pittsburgh &nbsp;&nbsp; The Tribune-Democrat",
+   "source": "The Tribune-Democrat",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOS3k2Znd0ZXE4WWpXc2VEclQ4N3FuUkkwbWQ3YkRNdWwwSG95cU1TemtjcnVjQ2ZEMlpxVy0zTkY1Rzc5UG5WRk00NW5FOVQ0VnF2Vm1jTjZEZGVLUjVORzBoRXZWWlA0eFhlQjBhYWZ6djlFYTUyYjZfX1djVEtVai02Y2tkSFAxc05RVTU5X3dnN1c3azFadUJuLV9hVDlXMEM2c2RNOGlUV3J1R1l6TWdvMTU4N2pGdFBIYmEzbm9jWXE1S2F3N2pzT1JZSXk5N1d4ZUVDajBySmF0ci12VFBOZkVwdER4aFVIUk1sRW1iUQ?oc=5",
+   "time": "2026-12-24T19:50:00+00:00",
    "cat": "Players",
    "verification": "Reported",
    "importance": "low"
@@ -1818,6 +2007,17 @@
    "importance": "high"
   },
   {
+   "id": "1acf6dda18f4",
+   "title": "Rockford native Dean Lowry rejoins Pittsburgh Steelers - Rock River Current",
+   "summary": "Rockford native Dean Lowry rejoins Pittsburgh Steelers &nbsp;&nbsp; Rock River Current",
+   "source": "Rock River Current",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1BVQjlzMkg3bEtZOVVFS0l5dUdFM212aTFxYWwxcF9JYkYyWDNReEFBdWtQWHFwdTYtY2dGcnRuNDBaTF9KMExKdDFjWkNmcEZMbUhYcVJiUHhVczJIbmNrS2pneHJ5blg2QzlMd0NqQUZHNG9Qa3JIcFRwVDFNVms2Zk5rMWpqMWdDSFdIWXROdDd0di1DdndJMDA?oc=5",
+   "time": "2026-12-24T02:03:47+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "464af130a335",
    "title": "Steelers bring back familiar face on the defensive line - Yahoo Sports",
    "summary": "Steelers bring back familiar face on the defensive line &nbsp;&nbsp; Yahoo Sports",
@@ -2002,204 +2202,6 @@
    "time": "2026-12-24T00:45:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c287ea971641",
-   "title": "\u2018You can\u2019t be serious\u2019 \u2013 Pittsburgh Steelers fans react to Cooper Rush being signed to practice squad - Yahoo",
-   "summary": "\u2018You can\u2019t be serious\u2019 \u2013 Pittsburgh Steelers fans react to Cooper Rush being signed to practice squad &nbsp;&nbsp; Yahoo",
-   "source": "Yahoo",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZ0xvYjhLaDR2ZFlkMDd5TXBpcDZhQXJlaFdVdlZQZWZfWk1WTnMxSGFtNkVMTlJKbnBkVnVRX1AyOW8xNU1pbnVLZW92V2ZsR2NGVXNud256ZzZDMmI0b2prWGRfUzJhVXhFNXhqTVRzZndDb2loaFFicm5UcGxGc19oUE00bWNDM0E?oc=5",
-   "time": "2026-12-24T00:35:00+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "b4b8d49063ed",
-   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - The Mighty 790 KFGO",
-   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; The Mighty 790 KFGO",
-   "source": "The Mighty 790 KFGO",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDI3Rng5UDZILWFqSlYtN1MtSTd1aUpTZm5MSjlmeWQzcFVHTGhUM09OdWdPR1htMnlPSUlYeDBJcFRaMF9raGc3N3Y2X01VaXBqY3ZLOEJPSDRNSVhNdkx1cDBmb3g4ZTdKSkpCOTNnT0tZU001RTVmZVViLVFGNEZqZHJ0dkM2TGFlSWU4WElLcHJO?oc=5",
-   "time": "2026-12-24T00:31:40+00:00",
-   "cat": "Transactions",
-   "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "f485a46df543",
-   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - 740 The FAN",
-   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; 740 The FAN",
-   "source": "740 The FAN",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVRScFZJQ0ZTendOa2l2Vm51TFVLMGNfMnB5NXFKREdVR1dKSW1Cd3N1U2s4Wmcwb2JHcnFiN2ZyTEdWMXJxbjZYS0hqRFQtYkdSOU5oekViRVFOYUxoQTFYc2hOZGwwcDRZSUhKYjVpeEEyMWNEcnNJYmpKaVh4NE5DZU05eGxvcmhUOE5TLVlXaTJjZHMyaTV5Zw?oc=5",
-   "time": "2026-12-24T00:27:51+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "170d202f918e",
-   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - WHBL News",
-   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; WHBL News",
-   "source": "WHBL News",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkVER3VQN3BxU0E1RWxzMlNWRnVpU09IM3NGUE9DMUdDQUVQS0ZJY3ZVbnlva29TYi0xbW5jVDFtTkZiTXhCTGM5ZkxET0dJQ0dXQll1S0FfcGFOMjN6YkRHcnRIVzhsNEtOUDNSc0xPdkNPaTZNVjBYY3QxaGpKa2tVcV9Pb3VwcEcwQVpfazdOWHlQ?oc=5",
-   "time": "2026-12-24T00:26:40+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "263fca6987b9",
-   "title": "'Screw That,' Steelers' Will Howard Says He's Not Auditioning for QB1, Eyeing Playoff Run - Bleacher Report",
-   "summary": "'Screw That,' Steelers' Will Howard Says He's Not Auditioning for QB1, Eyeing Playoff Run &nbsp;&nbsp; Bleacher Report",
-   "source": "Bleacher Report",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPMkEzZnlFOGRmaXdLSlJlSzFkMjFoZXdIaWhFMjZRX2IxT2lfUXo5dmJucFBmbk5Bc0ZaRXptT19HWjBwWVlJN2NzMnBnT2NNLU1fXy1uZWdSWEtqYUhfQk5iQ2NkVTV5eXhFYWRvOGN3dWRjNkVyWFJuQWpyRFdva2EwdVRlNF9tR3gyY0U1bTZXYjZtRFU0aE5scEJKblJlUlNJWWI3MDhxXzMtd2h3NHFaYWpfWWRKU3Fz?oc=5",
-   "time": "2026-12-24T00:22:09+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "141e2df223d3",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - The Washington Post",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; The Washington Post",
-   "source": "The Washington Post",
-   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNdFNPcGtwX1pKS2hMZFJrTjVha1VvOVNQRU1sS0NrY0dhT040enJVU3piZll6Mjc5djltRnV1emdzbUJ2YWdGNlI4cHFBcGpzWEdEQ3BDekEwdzNNUXVyOUZaajZsN29JMWMweVh3Vmk5LUhsR1pyZU1SUF9YNE96NUJPRVYwM2dzMVFVVUNLMHViSGFTdVhZWjZ2SzJpUHdDU0JmNVh1R2RwRFZPMVdCNnZrM1Y0SGwxMVlyR3E1NkpZeWhyWE1IbEFuT2Q4U2hRMXVzUFdVNzBrM1g2WmpV?oc=5",
-   "time": "2026-12-24T00:16:24+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "cd2320640ee7",
-   "title": "Steelers QB Howard isn\u2019t auditioning for the future, but eyeing playoffs in the present - TSN",
-   "summary": "Steelers QB Howard isn\u2019t auditioning for the future, but eyeing playoffs in the present &nbsp;&nbsp; TSN",
-   "source": "TSN",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZE9yVGFZQms0TG91aEp6RDQycVRZVGdjdHBNUzRpOWNBdURkdnZFWWFPN0UzcFVVMGRpelVZQ1RYZ1E2Z2tjUW5ROGRfeHlneXQ4ZTgxX3dlMWtERUhEODMyN1k4emRzOUJ2NTNUMkp2c0hOWlFQMEtmU1NtS1ZUZGhMbW04UktSSElZSk1EdnlmUy1ocTZBeWhYOE8yczBqclJWRmRLODlHZ0VJVXpzWXYwdjNIbFRt?oc=5",
-   "time": "2026-12-24T00:08:00+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "fe27b2cac22b",
-   "title": "Week 16 Blog: Allar, Rush will be ready - Steelers.com",
-   "summary": "Week 16 Blog: Allar, Rush will be ready &nbsp;&nbsp; Steelers.com",
-   "source": "Steelers.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JM05LVlpVSkdvcjFZMHVpdGw1X1U1LXA5TU13Yks4VVk2Y1pEN3F3cUFYVXB0bExLd0R6SW9pYkRRZlB2NkE1RE1MNW1tQWVVbWFaR2plUElzUWNnUTNzbmZkMVhWSHdmaEFDMzJCMEJKRnBPd1E?oc=5",
-   "time": "2026-12-24T00:04:27+00:00",
-   "cat": "Game Day",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "d663d615ab5e",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - Newsday",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; Newsday",
-   "source": "Newsday",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPTUJKZWQ4NEVTblFOcHM3OF9PTFR4R1M4VFJ3bEF5MTJaU3g5WmY2SUNsekRrZFVVdzF4NWtHbTk3WEJ6SXZqWnl4VXVYSkVPMUJRcE5IcUhteUc0by1GRTMzd0hYRGEwbFB2b3VmMnAzd3dYVnBiUTA2elFFX3lrcHNmTHdDekVaczNrUW9uZndRVzVlSEc4?oc=5",
-   "time": "2026-12-24T00:03:32+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "1fe156f020c1",
-   "title": "Schrager Thinks Steelers Can Sink To \u2018A New Low\u2019 With Loss To Panthers - Steelers Depot",
-   "summary": "Schrager Thinks Steelers Can Sink To \u2018A New Low\u2019 With Loss To Panthers &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxObXRZV3ZoOHVZc2xzZlhyU2VPX3VqNlp5cWR5S3Q2ZW05dWNLcVVyaHlXTWFBYTM2dFZZZHBYM1hGeXQxcEhZYnNwbXJqZTh1Mmo5MnRzbUxuVTRZellSMnF1cUlLeU1USFRKanZsbmpEdFpQMlFZZTExNDBlUEZlU0tZaWpaOVJxblJpTEwwSzlTN0tUdC1PWWVrQkg3TXJ0c0JlVFVn?oc=5",
-   "time": "2026-12-24T00:03:21+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2a7076f6b33e",
-   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - THE BIG 1050",
-   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; THE BIG 1050",
-   "source": "THE BIG 1050",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOa2tYRzhKRk0xRXlUNjUzYm9RUmZ3dUZwV1U4TUpUMno0MzhkUXFRSWFlX2RYdE9VcWhPenBiOU1xUzNOd1pDRnpNd29FdXBlWUFvX2ZuVTNTU05EcFJHYkVrdG03ak14YS1FajVwb0V4Z3ZwenhuaXd4RjVfWVZial9JcGl5c3VVVjFxTUxEU0tWN25rN0RuQzEtcDBMc0hFSGc?oc=5",
-   "time": "2026-12-24T00:01:39+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "3321ed7bf6c1",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - The Killeen Daily Herald",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; The Killeen Daily Herald",
-   "source": "The Killeen Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQQ3c4RmJxd2NCcW9SU3BGR2YzTTJDRVlMQTY0M1lnX2RjRTF5eXJwME5UTlE5UmJucnNiZ05wYmhzakdnalBHdElRTUVZMXpjeUhPY2FzdG1Ja2FVR0poMlp0dGdSc2MtRUJtelVNNXoydmhTLTgxWjM4bTdpN0t0VzJocU9FLVVaRUo0S1VHSUEyVXNIQUNLVUVPa0U4UXZFVVJDTjFNN2VFVnpOOVRvMHhaaUNsbzFNenpsRmo2SU9Db19DSlVHX1F3TEN1eUpuU2lfbEFVcFBzdmhOdEl4bkFfMlQyN05xb2dCQ28tZUdfWnRHaXByQjVIOA?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "5a4c4e55a5ef",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - Oskaloosa Herald",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; Oskaloosa Herald",
-   "source": "Oskaloosa Herald",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOUzdfVmd4d092X2Yxc0Z5RGxrUXBqRDgxT2Y1b05jR2dFUzUxNDM3SEZoVlhCWUtZSXFrTVBGUnd1Q1ZrRURfQjB2SFgwdkRxX1lIME9tbjF1b1lPS3lIYWdyYlkxNU1XaTJVU1gzLVdiSWdaRmloSzZYWEhScGZ5VVpibHhSOFlFNEY2SG1LbUFrQ215eUUzMm1RYWFweFVadnROWjBQVGFUM05YV3Y4WXV4b180c0plTGRYVnZQeU9SN3J4a1R0ekNiOWRfbzNULWpEV0dlaHVyRVZSWDdZUjNXamg0elpPa0M0MVJQS2hIcmE5dHJ0UXFYLUdySWJRUlJCSVhUbXBfbXc4bHBheHVuZw?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "a7245c14e086",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - Cecil Daily",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; Cecil Daily",
-   "source": "Cecil Daily",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQak42VFRiQkNWQ2VMbmNzMlMxTWhGSHRraU50OExCcldyQVE3dGVjazNMa04zX0VoUHdxOTg2endDZHJpa1QtaVJNRmRVMUJMb3UzVy1Wb3hQeGlvbi1kbElvMkZRYndDRDJ3TEJoejlqa1V6UWlHV2tpNlE3S2pHUTZUM0kydmF4YUFkZjJjc2QyVC1xbWhaSUdIMzh0ckk4U1Z1bjBtOG5Tamw0ZnNmVUhzZmdkbExwVVd0MTFLbW0tWFg5Z3FTVFdTMkYyMjlIdU9acFFlMUg0OEl4TVRGQjRRRjZ5T0NSNUNKOUFYaWU0Q25uRzg2aW93?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "b0fb1bfdf8dd",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - WV News",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; WV News",
-   "source": "WV News",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQR3MxODlPMmd4MjZUN2ZpZWprcXJtbjdJQWFfV3NueUNiWE5SaXdDWWd3ZDhhNjJ3NEVGbHNha0YwcHpENkt3RFVKNGY2ZjlfMkNWZVdWUkZDYlBlR05TdWtHaHJQQ2JWMWp6RmR0LUVRUEFPdTFYbF9Nd3p1Y21oSDBtWUxrQ3djWlA0LWRLcG8yOTdBT191cWFMeDU3UU1qZlE2X2FWQkR6czVKMWdLQUxPcE5hOWRqRVJyZUs4QTV4MVVaVnctYkxXaWZNcWxZR1FPeXBlVDNiaHZvWVA4Y0RVN0llNXl1UHh6b2dXYXJWZngxcmE3V2lGR2h1ejQ?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "574aa61b5ac8",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - Bozeman Daily Chronicle",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; Bozeman Daily Chronicle",
-   "source": "Bozeman Daily Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNdHRWZHpJNWZWOG81UFJTaEZad2xlNnJGaVNpNDNzRjhiOWJyTTF6UWhWdXJkSGZndGdFd2MzeVVRMzhlWm9ybUUtR2d2a2I4NTFhWTB6dXR3ZXVJbWdid3hkc0JWZWxFQV8wWjk0U2JkdFZHR1dON0tUNHRXS2ktUVR0QU5sTjBHV3JqVlVzYl9zZVk2Zm54aGItMDlGTF8zSUdSTUE5VVFaZXltcUs2blF4Q0ZuOVJLNDhSZlZSRkNyMTBpQmtwbS1YWnRLeExGQTE5S19zemRVMVM4TDl0a1RnSzU1NWJBdXRmUlRFaVdKXzhxMlh0Z3FlMWVIV21HLWozbVAxengyVzI5T01VR3lYMzU?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "f507ed26c3c6",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - GazetteXtra",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; GazetteXtra",
-   "source": "GazetteXtra",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOZUtZVGNIQTBWLVNzVkFpVFhNTFFxak5xUmY4WHlLN0pjUGdnRmdiNExiMTdiQk1qUjdvVVM2NkpLY0dUbUdHYzlMLTd6bGt4anplZFpiS05WdG9sNEpCSzllejlNLWxRRE5sREJFZTg2clhDVjN4VVBsUHpVSkUzWlIxb3ZhdzlLRENPZGNEZjAtNDFxQlBLMU53SHhnRnFacGgzZ2Q0RmVzekE2Smg3R2EtOWd3MS1HejFnRmNSOEpBMlZ1cHFWOHh6UkV5MDVBUVJ4TFZJNFJ6azhXMHR6NGJIbUVtUVVaOW1HT2ZOLWJmTDFmS25aTHBBOEZDMnBnRjBwa1I1cnlYZFE?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "2b6926fdcd21",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - reflector.com",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; reflector.com",
-   "source": "reflector.com",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPWTAtdTk5UDRsZ2pFMTZDMXFyS2xJQ1hHMVJ3dHJ4bjBUdXI4VHFZYTRaU3pUcFhQc3Nxdk54ZmRweC1QWk85VXNGZGo2RFM0bmgxVjVtWHRoUDh1bGJkdVVTWS1uM09sdmh6dEhsek44TEpxQzhwZnBVYmc1QldxMzYwV29ETGlZYmdBMmt4WFoySW84M1hDa0JYNHhwQzZ6UGxwV3BkYVRiNkszMFBEMHduTlZBd0JZQm5jRzBVTEdidjFJTTFra2NrNEtibW5uRk1kWDBFRmZaS2VSRzNYSjdnSzkxWVBjbm1pRGgzVmVrOXZJcWpLTnF0RHk4b3BGRVBXQXpROXJ6QlpfVjhueg?oc=5",
-   "time": "2026-12-24T00:01:07+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
    "importance": "low"
   }
  ]
