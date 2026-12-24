@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-24T04:56:21.416625+00:00",
+ "updated": "2026-12-24T05:53:13.640273+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "12aca6be594b",
+   "title": "Steelers news: Will Mason Rudolph return for playoffs if Pittsburgh makes it? - ClutchPoints",
+   "summary": "Steelers news: Will Mason Rudolph return for playoffs if Pittsburgh makes it? &nbsp;&nbsp; ClutchPoints",
+   "source": "ClutchPoints",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOW41R0lEd2dZWEFiejlSeHRid1BHM2VaQzZCQlo1Q0llMUNTNU8xLW4tRmpMSDF4ZTdkcVhJd1c0cjF5VUgzRnhxMlJaYllxRmNPR2xwOUxHazl4aVJweXNzaW1NOHlBYnNySEFBTUpnVldYckJZakt4ZXlqV05EVFB3S0V6eEJsUFlqT0lfV2N5N3hSSXE2MUhKNA?oc=5",
+   "time": "2026-12-24T05:18:04+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e9d2ab8e87fe",
+   "title": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers - Centre Daily Times",
+   "summary": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbnBCZWRfZWdydlN5ZUpaaWRTY2c3TUlPSWxwVmgtNHlMS3p3cnZXUUJ5TVZTbVN3ODdGSThybDI3bGNBbDBnOVU5X25ZamNjM1UxSkp1Q2U3cHBDR1VMS2c5cUxrMnM?oc=5",
+   "time": "2026-12-24T05:00:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "796df0f0ffa8",
+   "title": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers - Yahoo Sports",
+   "summary": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGc4Y2xkakFDUlBQdVgxa2FFVms5Wjl0RnRTQ1BpUVVmcEtkaUhXeW05UjNtYnJ1bUprd1VOVmxDS0V3NW93d2FUM1JvNE1CSE53cmpRTVE3Nm1ILUZ4UnlMZWpuSDFhZGZ1V0FTRkJXUV8tX3hLYXh1T3luQm1pZ1FtM193WmpEdkVzdndOUUdDYUtf?oc=5",
+   "time": "2026-12-24T05:00:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "d0174872bcf7",
    "title": "Steelers news: Pittsburgh's latest QB signing represents reunion for Mike McCarthy - ClutchPoints",
@@ -25,6 +58,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "806a524b0dc6",
+   "title": "Steelers QB Will Howard Sets Bold Goal Before Facing Panthers - NewsBreak: Local News & Alerts",
+   "summary": "Steelers QB Will Howard Sets Bold Goal Before Facing Panthers &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOSjFodVhRZ0RUNHpOcmVqc2JOeHNWVldNcXk3d1d2T3hvVHJsRVdLdi1nOVd5MkJpS2ktdjJ6UVpadV9tMVMxUlFESnFSVVQwSmpDa0xBcE9mLVM0UzJiaFdCc0pqdThiUWNPVzFTblltcFpSSWJNUHNTZWpsdGVGRS1jd29OeWVsZ2R2SVhadjBCR1QtQm9UTGxtMndPVEdrZXJ3eHVtZnhScXBUdHRsTEhncDRGYm1IRENKc1lsWkhVZ1ZiTkNZREtJRW5SZw?oc=5",
+   "time": "2026-12-24T04:09:17+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "037ca7abf2de",
@@ -91,6 +135,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "b3d68922ea57",
+   "title": "Steelers QB Will Howard focuses on this season during audition - TribLIVE.com",
+   "summary": "Steelers QB Will Howard focuses on this season during audition &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5FX2pIeHVJOUpmYk13YWFVaUFPdjdORllzOWZaU21OcTBtbW1NLVpjbGc4Y2lGUm9DMVVJX0RRVVN2dDBhcUpkeFVoNm5saENzdzRQS2RR?oc=5",
+   "time": "2026-12-24T02:55:20+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "63dbcb18b70f",
@@ -225,6 +280,17 @@
    "importance": "low"
   },
   {
+   "id": "811f30f7617e",
+   "title": "Steelers turn to Will Howard for pivotal clash with surging Panthers - Centre Daily Times",
+   "summary": "Steelers turn to Will Howard for pivotal clash with surging Panthers &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fSDFxVFhuWHc3TEVWM28xM21YMUZRYnZEU3FjME9CMUFFQk04SXhKeUhhWURFem1YREdHVVRCSGUybGZfaGhPbnZHZWlIOE1VR2tqTjdKV29RR0pDbWNfNFp5eUhvQUVfbkV6QQ?oc=5",
+   "time": "2026-12-24T01:26:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "1195ee310744",
    "title": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start - Fox News",
    "summary": "Will Howard's girlfriend Skyler Skoglund shares her NFL highlights ahead of Steelers quarterback's first start &nbsp;&nbsp; Fox News",
@@ -267,6 +333,17 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
+  },
+  {
+   "id": "b4b8d49063ed",
+   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - The Mighty 790 KFGO",
+   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; The Mighty 790 KFGO",
+   "source": "The Mighty 790 KFGO",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSDI3Rng5UDZILWFqSlYtN1MtSTd1aUpTZm5MSjlmeWQzcFVHTGhUM09OdWdPR1htMnlPSUlYeDBJcFRaMF9raGc3N3Y2X01VaXBqY3ZLOEJPSDRNSVhNdkx1cDBmb3g4ZTdKSkpCOTNnT0tZU001RTVmZVViLVFGNEZqZHJ0dkM2TGFlSWU4WElLcHJO?oc=5",
+   "time": "2026-12-24T00:31:40+00:00",
+   "cat": "Transactions",
+   "verification": "Rumor",
+   "importance": "med"
   },
   {
    "id": "f485a46df543",
@@ -797,12 +874,34 @@
    "importance": "high"
   },
   {
+   "id": "70b01c155ece",
+   "title": "DK's Double Shot of Steelers: The Mason McCormick effect! - DK Pittsburgh Sports",
+   "summary": "DK's Double Shot of Steelers: The Mason McCormick effect! &nbsp;&nbsp; DK Pittsburgh Sports",
+   "source": "DK Pittsburgh Sports",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMW9CYk9Ja0tXdVhrcWpnZFE3ejlMR05lWm4wVkJrU0ZmSmlRNGhjVVBWQV9ESW13MUpXLW1TY3B3MHRRbUFZbzRBWW9TbzZQYlRhci0wdEh0VDBoNjB4Y1pwdVJtcmxqRUpsMmFGaTJnUGpPckdmc0Rla3NrdnZ0NGRGZWNBd3pPQXp0VlVNUURkM0owMWRfTUtfN0ZEMjJ4VmtlTWVBUWlSYXNDNkFqb014NA?oc=5",
+   "time": "2026-12-23T22:00:35+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "7171f928dd20",
    "title": "Steelers find DK Metcalf's eventual replacement in new 2027 NFL mock draft - Still Curtain",
    "summary": "Steelers find DK Metcalf's eventual replacement in new 2027 NFL mock draft &nbsp;&nbsp; Still Curtain",
    "source": "Still Curtain",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaHZUb2pxU3BoMy1haDFlbUR6MkFTZUhKUUV5UmpFMEoxVDktM1hTU0dLYzVlX3FNOHpDUVBtNC0xMEdRUEVMYjN3eUgtMDBDdXhDSTlyckV3RXZWM2lvSzVyczJkeEp5YUN4LTMwWXVYMXdxSXVMNzhGeUF5VndVaWp3RTF4ODB3bE9ESzY4dWFHbU05eUJ1ZXZLVnNkbEMwODlibnR3a0VDbDlsdmRncWVtcw?oc=5",
    "time": "2026-12-23T22:00:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6f8682059c49",
+   "title": "Brandt Believes Steelers Would \u2018Rather Fold As A Franchise\u2019 Than Admit McCarthy Mistake - Steelers Depot",
+   "summary": "Brandt Believes Steelers Would \u2018Rather Fold As A Franchise\u2019 Than Admit McCarthy Mistake &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQbU9BV0g2OHZRQ3NjbkUwQWNNUEx3X01ob3dTZUpEWGZMcm1jWmpvckdXeEl0UXBnWkpBTFNRUnRzUk03QkFDU1AzWGxQQWRsY0NqM3lrbk5LME9CSzdYaWUyQk5LQXJfb0NjeEc0SVFZMzJKM2IzS21WQ0J2N3VsVElEaEFaXzV5WkFtclh0SERERzdjV1NqaVJIcnc4Z0Z0NzNUYmRnbzdYQ1RGenBKQ2NHU3NuOGQyMFFESg?oc=5",
+   "time": "2026-12-23T21:58:21+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -1479,6 +1578,17 @@
    "importance": "low"
   },
   {
+   "id": "db377b2c1c76",
+   "title": "Pittsburgh Steelers sign quarterback with Mike McCarthy ties - Yahoo Sports",
+   "summary": "Pittsburgh Steelers sign quarterback with Mike McCarthy ties &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOYnhTZjVtdGlOT0JzZ1pxbmhlQ0NOaFEwMnlENnJyUWhTNm1JTzRHT0ctQ0RGdC1kNXd4NjV1c0N3bVJzNTBGQWkwWl83VWF4VG5laElqcnpGZ0t5UDNrLThGRmZLdGpZTmM5eWlkeW1mSm1VOU95aXdKS3NoUHRTRjFMZ3YtX25NekdHSDJtQ1IzbGJtQ05fZ0N3?oc=5",
+   "time": "2026-12-23T19:47:29+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
    "id": "7ad6ccf484d5",
    "title": "Comeback Coming? Steelers Get Great News on Mason McCormick Injury - Steelers Now",
    "summary": "Comeback Coming? Steelers Get Great News on Mason McCormick Injury &nbsp;&nbsp; Steelers Now",
@@ -2090,116 +2200,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQnc5ajBhTzFZU0dpQ3B5LU8tejhNek54Um9aYVFVWDZYRkZPT0VvNUVKaHB0TThiZ0VWcFBTTlczbUFyVU1FOTJxUF83YklxcE9aQW82ajFRQVZGZ05hMTFQMEpMZWdKQjlxY1hqcW00RG9oZndKVkxQZ0Y3MTY0SmVhdkN6cXFVb2FMY3VIcTRjd0U?oc=5",
    "time": "2026-12-23T16:18:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "efed63367436",
-   "title": "Pittsburgh sports radio caller has shouting match about Cam Hayward - Yahoo Sports",
-   "summary": "Pittsburgh sports radio caller has shouting match about Cam Hayward &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNUliaEEyeEEtQnFFRDZuMVd4U0REU3JmU2ZuX0FjU19UMFFFcndGbkVlYl95d05KMUM1X0FRckVqNmtYNjU1c3ZDMkdVaW9RWjItcUxVZkpjZjBXVk16b0cyVkdxVlMtRkE3THFEMlBkaHZ6VkFPQUQ0c24zbWFMVUVJRUQtZWdBTmFHaVJnOFdnUFhlYkxV?oc=5",
-   "time": "2026-12-23T16:15:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f9eb9eab6fd6",
-   "title": "How to watch, listen and follow: Panthers at Steelers in Week 16 - Carolina Panthers",
-   "summary": "How to watch, listen and follow: Panthers at Steelers in Week 16 &nbsp;&nbsp; Carolina Panthers",
-   "source": "Carolina Panthers",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbm1IRUVjcHk2VktMcG9xekc4bjQ1ZFF6dlU5OW83SmFpaXItdHRzSlMxXzRlRVg0Ql9JbmRXRlhVRGYwckhDajhpMUVyeV9UczhqMTZPblkxdEhYOVpmZm5SNVJRSW5YYXVHMHZNZ3RqLVNfdTczNFJVdjkzbGxwanhxNTFpM2k1VDFFQ01vdHc3X0ZaYURN?oc=5",
-   "time": "2026-12-23T16:10:27+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f441f130cc1d",
-   "title": "Marte Mapu released by Steelers - FantasyPros",
-   "summary": "Marte Mapu released by Steelers &nbsp;&nbsp; FantasyPros",
-   "source": "FantasyPros",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUVdRdXJuLXZFcGtIWE1vWWROZUVWTS14U2pST2JiZXEtTG5DRmlsNkFNTzFuNm1XZjk2Xy0tZVdGU3FON1hEd3d4TmFPS1R1MnNsRnF2cUhQMUdQQzY4YVhmeXVoRGVMaEthVW1kNU00d2tKbV8wamh6V25zbHBtN1FLeVhiZ9IBiwFBVV95cUxOMzJhb3ZTVU1Dell6RzdfMDUyTmpKc0FvQUhYMUZadzJUTnZlbVhuakZTamI0X0lLMk1MMXJmSWlpa21hYlBqTEF4VGhKNXhVN01LUlRJX0diQ1ZMVmk4UUg5YzRoTlZkNkEzczVMeWNyUmI4Ml9oWkxJNk50SkN6aTNRcGhROUNEQ1hj?oc=5",
-   "time": "2026-12-23T16:09:57+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "448a4ac1da4d",
-   "title": "Steelers legend Ben Roethlisberger offers to save franchise amid Mike McCarthy disaster - The Big Lead",
-   "summary": "Steelers legend Ben Roethlisberger offers to save franchise amid Mike McCarthy disaster &nbsp;&nbsp; The Big Lead",
-   "source": "The Big Lead",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQZlA2aEdSU3h0UlRzdVN0dlhZd0VpR1o0SGZ2dzE2NWtobjZ1cVd5eWx5ZmtOOG10ZG9fQ2V0a0Jlam14M3Blamw2TWM2dEk0RlIwZmc1SmZQZ1lkbEhPN3U4bWtyNEg4d3VOVHh6RVh2MGVBQTRiaXNoR0h2OGRDS295SUZtdWRpYmVYRERRcVM5bWlPMVV6UFctR2V6ZFZMM3RR?oc=5",
-   "time": "2026-12-23T16:06:14+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "096edbfab9b0",
-   "title": "Steelers Confirm Play-Calling Decision Ahead of Panthers Game - Athlon Sports",
-   "summary": "Steelers Confirm Play-Calling Decision Ahead of Panthers Game &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSjhXWnZHVkRpbk5iNUIzeWpkSWZKZ2pzTGY4dDBNZDJzdlEzc2hRMHNCY0VqQVRWSzVFeEJVNjNVZmZEMm1pR0Y4bmNRR3VlM2lDYzZvcmNNa05RUTVrYm15N3FmMEdDZzVrWG85VlhseFRJbHFCWXVGMlBqWG05WXJHSDNtTXZxY3pOMjhoR0dOclZRaEZKZ09jSElMT0NHaDZYV2JTUmVlTjFjWjVYVHYxSG5ZRUFFdWsyU0JvX3ExY29OY0pRUnVDbUY?oc=5",
-   "time": "2026-12-23T16:03:53+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b623e26ee3ff",
-   "title": "Ben Roethlisberger says he\u2019ll throw his name in to be Steelers\u2019 next head coach - Behind the Steel Curtain",
-   "summary": "Ben Roethlisberger says he\u2019ll throw his name in to be Steelers\u2019 next head coach &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNQUxVdnlIQXhNMWFZU3ZwQUdhNFpGcFJUWWg0eDRMcVhDMXl5bE1mZWJLRzlIRmM1VW1BeXhtcDF5SGttZHFoUVdSY3ZtY2ZDZHA2TU1tOGR5bVBjX3A1SFdieVBJeThZZlZLS00xUjdPTXZLS2tHWDdRbjBsczRSQS1DWllYMTVpTW9aWEMydjBsSWR1SVRrRUstWmtBbnlzaWMtdzFoVktZZ05iVlR1Wlp3Zk5BR3V3QnRRN2J6Y1RENm8?oc=5",
-   "time": "2026-12-23T16:00:00+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "b496cd43237f",
-   "title": "Steelers Analytics Week 16: Does the Pittsburgh Offense Stand a Chance vs. Panthers Defense? - Athlon Sports",
-   "summary": "Steelers Analytics Week 16: Does the Pittsburgh Offense Stand a Chance vs. Panthers Defense? &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMm9rX0FNNjJoVUQ0ZlNNRTFBeEhfU2IxRi0tX3cxU0xDMXJpU3dDMXdUZTV5YlRRMS0yOTVkLTdCSElqdTRwU2l1dmZxX2R0YXJmaXl6V0c4Nl9yUlJGQWpLV005NVFLZzNCNVBPUWNfRzZCZEdKazBtQjVWNExzdjZ3SEpNdXdneS1kUnkwdkIzcE5BREhQRDJHTnRkMWViSEhyN3VqSE1fUldHS1B4YkU4aXRIa2p5dWc?oc=5",
-   "time": "2026-12-23T16:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6109c43928b0",
-   "title": "Steelers Analytics Week 16: Does the Pittsburgh Offense Stand a Chance vs. Panthers Defense? - Yahoo Sports",
-   "summary": "Steelers Analytics Week 16: Does the Pittsburgh Offense Stand a Chance vs. Panthers Defense? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaVVuWkNXWVN6ZTV1SkMwMUxQRkZVQmZYVWVIMFJqcUF1bUZXaENRWmEzNy1XTnVVdnhTcVN0dzh5bjM1N3g0cE5ETUFWQ0ZSenhQSTRzc1hyaWZnLWt4VExjNGFpVk1TRHhLbVVkbUtqeDdPMUVud3RaN29JUVRPTXAzNGVKWjdlTllHcg?oc=5",
-   "time": "2026-12-23T16:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "eb338f6ff6aa",
-   "title": "Mark Madden: Mike McCarthy\u2019s dream job with Steelers has become a nightmare - TribLIVE.com",
-   "summary": "Mark Madden: Mike McCarthy\u2019s dream job with Steelers has become a nightmare &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9LQkczSGl0MzY0eXhLNHhOMFZ3NlpVTTgwWjNzNmIwXzQ1aldLNnkzbENwclV5ZkpwVTd3bW16M0poTmhKOVpTRkRzdHktWnNYQWg4WXBR?oc=5",
-   "time": "2026-12-23T15:53:46+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "46e66b077b5c",
-   "title": "Young Hockey Fan Calls for Mike McCarthy\u2019s Steelers Firing in Shock Jumbotron Moment - People.com",
-   "summary": "Young Hockey Fan Calls for Mike McCarthy\u2019s Steelers Firing in Shock Jumbotron Moment &nbsp;&nbsp; People.com",
-   "source": "People.com",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMjRkX3piT01VUkxCb0gtM3V3S3pwaEp0b3pOLWRiMUFLdzB6QXJqSW9QZURqSkkyX2xvcDhKb2ZMWEZZOGdRbGc0NUp5N1daTUhDTzVBZ3k1ZVNTMHV0ckNNWGlTV1c2OWg2XzZCSUMyNDlXU1ZjRlJsczBMX2Zyc1BpNVFfc3VncTNJSDU0NmNWS1VGcHpRdEVuQ2plQzlmZFJSZG9ZVHpTcEpTazgzZTh3?oc=5",
-   "time": "2026-12-23T15:51:38+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
