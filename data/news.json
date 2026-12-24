@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-24T07:04:41.571561+00:00",
+ "updated": "2026-12-24T08:14:39.178598+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "e7ce93849240",
+   "title": "\u2018How Could You Not?\u2019 \u2018He\u2019s Got Value\u2019 \u2014 Steelers Urged To Trade T.J. Watt For a Haul and Spend That Money On Offense Instead - Yahoo Sports",
+   "summary": "\u2018How Could You Not?\u2019 \u2018He\u2019s Got Value\u2019 \u2014 Steelers Urged To Trade T.J. Watt For a Haul and Spend That Money On Offense Instead &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNFpWTWF0UFA4N0FOWVJGaGp1SG1EcnJYdDBGTkIxMy1FNHVnalNTZ0RRX1NsNF8wVUEtbl9TTjhwMDNwWlEyZXFzN2V6eTVvNHZ0MF9nd3JodzlCLU95dzN2dmZseWltaFhTZkxRZTc3WDZnUTFYR2l4d1JBOENYV3pfZEZzUWNM?oc=5",
+   "time": "2026-12-24T07:09:00+00:00",
+   "cat": "Transactions",
+   "verification": "Rumor",
+   "importance": "med"
+  },
   {
    "id": "48adb7aff717",
    "title": "\u201cIt\u2019s a Disservice to the Other 52 Guys\u201d: Colts Legend Rips Mike McCarthy for Moving on From Aaron Rodgers as Steelers\u2019 Playoff Hopes Hang in the Balance - Yahoo Sports",
@@ -407,6 +418,17 @@
    "source": "740 The FAN",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOVRScFZJQ0ZTendOa2l2Vm51TFVLMGNfMnB5NXFKREdVR1dKSW1Cd3N1U2s4Wmcwb2JHcnFiN2ZyTEdWMXJxbjZYS0hqRFQtYkdSOU5oekViRVFOYUxoQTFYc2hOZGwwcDRZSUhKYjVpeEEyMWNEcnNJYmpKaVh4NE5DZU05eGxvcmhUOE5TLVlXaTJjZHMyaTV5Zw?oc=5",
    "time": "2026-12-24T00:27:51+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "170d202f918e",
+   "title": "Steelers sign veteran backup QB Cooper Rush to practice squad - WHBL News",
+   "summary": "Steelers sign veteran backup QB Cooper Rush to practice squad &nbsp;&nbsp; WHBL News",
+   "source": "WHBL News",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTkVER3VQN3BxU0E1RWxzMlNWRnVpU09IM3NGUE9DMUdDQUVQS0ZJY3ZVbnlva29TYi0xbW5jVDFtTkZiTXhCTGM5ZkxET0dJQ0dXQll1S0FfcGFOMjN6YkRHcnRIVzhsNEtOUDNSc0xPdkNPaTZNVjBYY3QxaGpKa2tVcV9Pb3VwcEcwQVpfazdOWHlQ?oc=5",
+   "time": "2026-12-24T00:26:40+00:00",
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
@@ -1611,6 +1633,17 @@
    "importance": "high"
   },
   {
+   "id": "e55109c0200e",
+   "title": "\u2018It Ain\u2019t Happening:\u2019 Former NFL Exec Explains Why Steelers Won\u2019t Fire Mike McCarthy - Steelers Depot",
+   "summary": "\u2018It Ain\u2019t Happening:\u2019 Former NFL Exec Explains Why Steelers Won\u2019t Fire Mike McCarthy &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPeDhDZmlEYW52amZkT0tlWlZLa3hCZEM0bFQxVXdla3AzWjQyYUpPdXJCS2dGaEI5U0NaeUFlaHYzYUpaYlpueFlHaHAxdU9RMHBPa2hhaDlhLVQ1RmlzRXVBRVk2b2hkQXBqYmJtNmxNOHVfYkxvSGZHbmdCQmpSZXZwUlZteGZGUzFmdWZtU1g0SVZKM3JZOEFlaVBVV0QzLTRYS3gxV1lIaVc0WTFDNklqSlQ?oc=5",
+   "time": "2026-12-23T19:54:46+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "5d9340179d87",
    "title": "Steelers Open Return Window for Mason McCormick - Sports Illustrated",
    "summary": "Steelers Open Return Window for Mason McCormick &nbsp;&nbsp; Sports Illustrated",
@@ -2169,39 +2202,6 @@
    "time": "2026-12-23T16:50:17+00:00",
    "cat": "Game Day",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4e302ada084c",
-   "title": "Why ESPN Insiders Lean Toward Steelers Keeping Mike McCarthy - dallassportsjournal.com",
-   "summary": "Why ESPN Insiders Lean Toward Steelers Keeping Mike McCarthy &nbsp;&nbsp; dallassportsjournal.com",
-   "source": "dallassportsjournal.com",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXoyOEtkYnlrczh0V0dYektlWjg0NV9samx2LVJGTHZXM2dNY3A3VkZ3NE9laDh1b2p5djJXRWU4Zm10NzNZSlZXMlBEYnFiZ21Sbng3MkFOUVRkQjhKbGE4bk9vSFhsa190bGpOY3RHdFZxMmhlRjZxcFlWLWp2TGdZWlNzYnROZG5TYg?oc=5",
-   "time": "2026-12-23T16:49:19+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7f21fad5e54c",
-   "title": "Pittsburgh Steelers Work Out 6-Foot-3 WR Amid Offensive Woes - Yahoo Sports",
-   "summary": "Pittsburgh Steelers Work Out 6-Foot-3 WR Amid Offensive Woes &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOQWJQSWhLd09ka09iNGNSaHJkWjJsbDJfR3NYS2xMYzFkNXl3T2FIV1RWNFlkbWFPd0hRcGxfLTRfN3pPaVJWeXRUWVA3MHdUdndoZmMzVW1faUFCTmZOcnpIM3Ffc1NFSjJEVDBQampGR0VGR3lhNklTUWxoRWxBTFNnOWlYS1Ji?oc=5",
-   "time": "2026-12-23T16:47:50+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "84fb8fe63bc3",
-   "title": "Steelers Fans Won\u2019t Like Latest Update on Mike McCarthy Hot Seat Rumors - Heavy.com",
-   "summary": "Steelers Fans Won\u2019t Like Latest Update on Mike McCarthy Hot Seat Rumors &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQN3lBWHVISktoZ25pUTlMV0JNOTV5ZUptQ2hIM2Q1bGw4T2NDTUZiV1pMMlFBRUpBQTNYR2tDNllfWEZqSEFRdnJubjRPQlpoVmE2WmtvNnMzaUtvWjR4dVkwZGlNNFRlaGRKTHJ3WVF4M21lRktQb0tOQzQtWGhmeTlhNWdhMnJ1S2NkVFZySQ?oc=5",
-   "time": "2026-12-23T16:37:01+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
    "importance": "low"
   }
  ]
