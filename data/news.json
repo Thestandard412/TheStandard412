@@ -1,10 +1,130 @@
 {
- "updated": "2026-12-24T16:51:08.742378+00:00",
+ "updated": "2026-12-24T17:44:25.894119+00:00",
  "errors": [
-  "Google News \u2014 Steelers: HTTP Error 429: Too Many Requests",
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "76d1784b0c91",
+   "title": "Drew Allar impresses Mike McCarthy in first practice as Steelers backup: \u2018Had a hell of a day\u2019 - PennLive.com",
+   "summary": "Drew Allar impresses Mike McCarthy in first practice as Steelers backup: \u2018Had a hell of a day\u2019 &nbsp;&nbsp; PennLive.com",
+   "source": "PennLive.com",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNYkFSSFVnNDRlTmtQYVJGSFEwckVfeFhfeGV2WGs4RHBVTFdPcDJCejlackJzNENjM2d4dnYySTFOdWhiYVFlakpsQWYxeHVFUWNnT2ZrSWFiX25jU0JNVHpIQzhVVU9MVDVyTFRQcDlVMWZ4XzJlTDdPSmlaYTdXelJBb0FfSDV6TUFNX21aNFcyNEEwd0pzNnJ5RFh0dTBVcGNLRnZtSU1nSHZEZFQwSzczMUs4bVk1Q0JGNW1DU09hdGNURWtLUFljQ1hUNGZqamdfQQ?oc=5",
+   "time": "2026-12-24T17:17:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e5db91bb0cf9",
+   "title": "Mike McCarthy's contract could be the only thing saving his job with Steelers - Still Curtain",
+   "summary": "Mike McCarthy's contract could be the only thing saving his job with Steelers &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb3pSYlhGc2RtY3YyR3A1UFlhc2lWUkNwWVphTzBET2tyekM1cXFCOHZxS1JlMFJTNWZaOUtrejFfbmFmMDM0X2hkc2ZPbTFtd3hSXzh2ZEdiUU1ldmR4NzFHd0h3cW5qWU1fbllvOUxNZFFqaXNuMmRSb2k0cjBYaEQzLTJIQ3c5TUdfb0tGbm1EdzNvV3lTcDl3a1gtS2FQNW9xeG5ZWHVaMng4SnBGbHJaV1dDbms?oc=5",
+   "time": "2026-12-24T17:00:02+00:00",
+   "cat": "Transactions",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
+   "id": "7bec17da9087",
+   "title": "Steelers QB Will Howard isn\u2019t worried about the future - Yahoo Sports",
+   "summary": "Steelers QB Will Howard isn\u2019t worried about the future &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOamNRdy1CeFlxbndCSDQwS21GbmtUNTB2RGpWazRoR3RsTFpld3l2S0xwNlpvSXk4OEk0WTZjcDA4VHVSWC1ZMUtPMzUzTEtSX3VLNnQ2RW94Mm5UNzE1dVVWSkYxNS01eEdIckxIYTZxa280b1RUWnlzVDdNSFRhTThMQQ?oc=5",
+   "time": "2026-12-24T17:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "993d967ae14c",
+   "title": "Would the Steelers pay McCarthy's buyout? - NBC Sports",
+   "summary": "Would the Steelers pay McCarthy's buyout? &nbsp;&nbsp; NBC Sports",
+   "source": "NBC Sports",
+   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZGxqVUxHQTEzLXNaVzRyYVotaVY1N0ZzTEZFUVJ5TEVrSm9VbmFVUTNFMUVuRjM5NzdwOXZ4bGg2QkxhTG5Xa3FxX2IwcVJkTXRENEFOeC1LcHFUZ015Y1c3ZFJaTElMUGpVWm8zQzhoQXE2VE5HRDZPaUkyNzl2LUtTRkdIQTNmUTJnaEc1NU5YODdaa2NubGZJaEFsVlVKR2dqQ05KaUUxbWE3Y1VQTG9qbHFGTmM3Tk0yZUlZS2p4dlNaZXJ3?oc=5",
+   "time": "2026-12-24T16:56:56+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "96b6aac75a33",
+   "title": "Pittsburgh Steelers Acquire Long-Time Defender From Giants - Yardbarker",
+   "summary": "Pittsburgh Steelers Acquire Long-Time Defender From Giants &nbsp;&nbsp; Yardbarker",
+   "source": "Yardbarker",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMkdQckxDNHIwWjRKNVRkdzU1d1NxQTlIZkVjLTl5S2gweHpua2trY015bE5TMDRzbWs1SWxVLUF6MmpoUktzLXhxenFTUTZtTmNaRHAtendXRFA4RjIwWW9vbHhLUmgxZDdtU3NiWU50WUQtTm5ESkZGbU9oR0dQdW9qUW9fRU1MckR6VjhSUTdhVlFOWEctVFZNUTliUDB2STNod0o0a0FVNUFlN05sS1lJM0pBb2s?oc=5",
+   "time": "2026-12-24T16:52:37+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2ebaba55218b",
+   "title": "Plaxico Burress after Ravens tie: 'Not Steelers football offensively' - Centre Daily Times",
+   "summary": "Plaxico Burress after Ravens tie: 'Not Steelers football offensively' &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Ua2xyOG5VSGQ2U2NteHlEM0M0ZzEwVWQ3T3VBMUNaSlhCaWJnLTJzeUloWWtsREhReFVuX2lNejdCYnktR2RxeHVSNnFkcmZTZXQzbXQ2Nnk2V3I0emlTRUZGWWhkc3M?oc=5",
+   "time": "2026-12-24T16:10:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8954eb49eff5",
+   "title": "Pittsburgh Steelers Bring Back 10-Year Veteran DL, Sign 1 Other Before Panthers Game - Heavy.com",
+   "summary": "Pittsburgh Steelers Bring Back 10-Year Veteran DL, Sign 1 Other Before Panthers Game &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR1RUZmZycDkwc00yS1AtWERHMTdTLWJ6OTdZVC1KZXNsN2pZMzBZUkE5ZnE4eERrWXFzc3J4X0lqNG9FN2xVWnFGU0JFNlV5ZDBNUjUyOE5jYjVBN2FLcDFlazZHcFFiODFyWVZpZ2pWS2xLYTZmVC1qbkhnODRxU0ZqYTlkWGY1eW9v?oc=5",
+   "time": "2026-12-24T16:04:45+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "2b65c9adeee2",
+   "title": "Putting together a Pittsburgh Steelers 2026 Christmas List - Steel Curtain Network",
+   "summary": "Putting together a Pittsburgh Steelers 2026 Christmas List &nbsp;&nbsp; Steel Curtain Network",
+   "source": "Steel Curtain Network",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQZ2ZBYWMxbTZiZ1NtSXF4NFRNYmE2aHN4LUlhZE1jQkRYY0xtdkxEdjRzZldrZVdPQ2ZNa0pzbnFaNWVVNDBYdHlnTzUtNEtmUVRNcVZhQWUyVnZDZnE5VE9oYm9lY2xwNWVGcWlYQTZnY2FmNzh2Ym1jNUVRaWgzRkUyWlp1UQ?oc=5",
+   "time": "2026-12-24T16:00:55+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1eee8276dce6",
+   "title": "Steelers Already Have Mike McCarthy Replacement - Sports Illustrated",
+   "summary": "Steelers Already Have Mike McCarthy Replacement &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZTZ4MHgzN0t1MlJyYUFBaWhWTUlFamxXbXpwUmlDX1dUSEtmYUhubVdNeEM0eVVYYUVDa3U0dGNqZ3V1SzJhWVQ4S1RLTXo3dzRBSkJ1alJpQzUtVlNmdlBxaU81cDg3ZGtWYUd4ak85YWtxZFE0dUNteXNkV2dwUnpJQUhGRExwZDdyQ3lLb1cwcnVaRUpSUTBkWQ?oc=5",
+   "time": "2026-12-24T16:00:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9484dd742e1f",
+   "title": "Mason Rudolph and 4 other Steelers who might be spending their final Christmas in Pittsburgh - Still Curtain",
+   "summary": "Mason Rudolph and 4 other Steelers who might be spending their final Christmas in Pittsburgh &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeWwwQmJmYjVybF84RmxVeHlXTlRfLW43Q3FDUGJEX1pfd0d3VVR0NlBtbnBfWWQxWlJlQ29TZGVjZkZ4WHVTTEZtLTFudkFWdHhLRldGbUZ4Q3NFWlk4RjlUNnhwaTlpcGxjVUxNXzBULW9HbXJOcTE1MmVua2owa2RZVFNfQU9lbDlBbXhEZU1GNDNNTVo4eUktZXg4aHpwalhr?oc=5",
+   "time": "2026-12-24T16:00:01+00:00",
+   "cat": "Game Day",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "ac2810fda31a",
+   "title": "Steelers making a QB change as AFC North race heats up - Lexington Herald Leader",
+   "summary": "Steelers making a QB change as AFC North race heats up &nbsp;&nbsp; Lexington Herald Leader",
+   "source": "Lexington Herald Leader",
+   "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VRDFuMl9IZExiZnQtdENZS05sZmx6a3RUekp3MmJhcHBJczBBVno3OGpWZ0ZsZFRjTDdrcVk5SUo2Ry1EQ25oWmRfWlZjVG5PeWpUMXdZSlU0MjJzXzcyRXJlQQ?oc=5",
+   "time": "2026-12-24T15:55:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "d1603c35bfb8",
    "title": "Former Pittsburgh Steelers Star Antonio Brown Makes Career Change to... Stand-Up Comedy? - Sportsnaut",
@@ -193,6 +313,17 @@
    "importance": "low"
   },
   {
+   "id": "7ffd659d1fa1",
+   "title": "Things That Don't Make Sense About Mike McCarthy's Steelers Offense - Yahoo Sports",
+   "summary": "Things That Don't Make Sense About Mike McCarthy's Steelers Offense &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRDV5MzhubUhuUFBzemlRNzRpdDdZdEx4dHV3OWtwbXZ0Q3JuWE9sS1dxeGNlTnFRQkFINFdaSHpmX3JVeVhDNWphWWNFbFd1c05GejFoc3pNR0dXTWxfb21PY2JsRjJqZVRuOHgtNGl4ZGxGUTkwQ1lnZ2R4RUlfTUlQcndjTW1WNXk3THd3?oc=5",
+   "time": "2026-12-24T14:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "b07edd322221",
    "title": "What happens if the Pittsburgh Steelers take Ben Roethlisberger's joking suggestion seriously\u2026? - MARCA",
    "summary": "What happens if the Pittsburgh Steelers take Ben Roethlisberger's joking suggestion seriously\u2026? &nbsp;&nbsp; MARCA",
@@ -209,6 +340,17 @@
    "summary": "Will Howard rejects 'auditioning' approach to Pittsburgh Steelers debut as he makes his goal clear &nbsp;&nbsp; Yahoo",
    "source": "Yahoo",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOElqdWVGT0c4NUJ4SC1EWUNNUzdJZGc5MU1RRnRCbUR1b3JPRGpTZC1kTmFlUWkzcXBhZWM0QVhsYlpOcWpkQVhvb2RaZDVlUVY1NzZxa0N1Z2lVSk03aU94VUlQeUo3MkZxMlZsNzBBUGR3OXZ2TFphN1ROaVM5WHlRNFlkbVdvQWIwNzZHcE9ubWhITFJ5ZTRn?oc=5",
+   "time": "2026-12-24T13:40:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "30d8b90142e8",
+   "title": "Will Howard rejects 'auditioning' approach to Pittsburgh Steelers debut as he makes his goal clear - Yahoo News Singapore",
+   "summary": "Will Howard rejects 'auditioning' approach to Pittsburgh Steelers debut as he makes his goal clear &nbsp;&nbsp; Yahoo News Singapore",
+   "source": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemdUVjRLQl9PeXNzXzJIemd3bmpWY2N0NjNnU0pIY21LTFFKRmNEUWtPckJNbWxyaEhVT2w3OVIzUnRZd3ZYdWtyYVZ4d09LWWNZWTVIZFlyMkhxcmRncVI5aVBxN3RVQnZLTzFJT3VJOS1WcWtpNm1uTHotRm0zN2x5N2hmaFZOZkRva3hFaVk?oc=5",
    "time": "2026-12-24T13:40:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -266,6 +408,17 @@
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNS3YxMXoyWmlrUTJKQzRiMmZ3QkZoLWc2X282V2FXNmMwMFJqYmVmTHYwM3FLLTBsbTBjRHRxUWtNLUdrZUYtUDBMZmkySTBBcDFuUmtWempYZUlwVXg3ZndjSllxYmd2bzU1N1I1ektuWHJGM1dCeWRBMVFodlRWYXV5N25ORDZ4VWhUSmJPVkFKSjVVdjBqdHNPeDVyakFjT0p4TDFOdUtVTVVR?oc=5",
    "time": "2026-12-24T13:00:00+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4b71d5420a20",
+   "title": "Ben Roethlisberger\u2019s Jealousy of Michael Vick Infiltrated Steelers Practice, Recalls Ex-Steelers Player - NewsBreak: Local News & Alerts",
+   "summary": "Ben Roethlisberger\u2019s Jealousy of Michael Vick Infiltrated Steelers Practice, Recalls Ex-Steelers Player &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNay1XblJkSEJId1BhSWtpOG1aWng5Tk9jNXV1NlpYZFJueHJFQXdBek1POE1JbUtoY2ZMWXVQSzVUSllQVmZVUWJncGt2RF9GWHgyV0R6dlgycHJwMEpPUzhsZGJndkJDcElxQWNYbHFOcDJ2YkFBcjN4aldsbGtvLTlqWEZENzQ2dXE2LXVGbVZkWjdySmZRSnBvQjE2cEwtMlhocTYwY1JCRm04STJ1ZFFJWVIyVng1M0RWdE5KRzl3LWFLeDBoaGdjZ1dqSDRZdWFialN6algxejFHSWdma0FoaVpDd0wxV0k5OEZqMXZTeEJTYkhOaEF5S3h1blRa?oc=5",
+   "time": "2026-12-24T12:53:40+00:00",
+   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   },
@@ -567,12 +720,34 @@
    "importance": "low"
   },
   {
+   "id": "7a23b1efc338",
+   "title": "Predicting how Steelers QB Will Howard will perform in first NFL start - Centre Daily Times",
+   "summary": "Predicting how Steelers QB Will Howard will perform in first NFL start &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YS1R0Sld2TFYzWDVsTTIxdkdhb3BTeWRTeEF3RS1sQVFOWWZINENxVkZLRTB2NUoxa184SUp5c1FLNlpTSGp5bjZYOTJKNkJqM0UxUWExRnBfUkx3Yy1xdU1qMDNxMFU?oc=5",
+   "time": "2026-12-24T09:31:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "fea65dacb6ce",
    "title": "Steelers sign veteran DT following troubling injury update - Yahoo Sports",
    "summary": "Steelers sign veteran DT following troubling injury update &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxObkViWHRDZWhRcktCMEc0Sm84cHNXa2dLZjEyRDRtZTRhbjc2YWNnTGVUM2RnTG9HTTVmT0ViUkxuUnZEOW8xZV9sLTllSjg1Y2dCTHM3bUxuOXVyRHdkLV92OVh1bjZ0SjhoSEp4TW5rTEM4a0ppclZfcG1YTm9abFN3VTZKWnlTYjBMMzViVEQ?oc=5",
    "time": "2026-12-24T09:03:02+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "51fb7ad992c2",
+   "title": "Steelers sign veteran DT following troubling injury update - Centre Daily Times",
+   "summary": "Steelers sign veteran DT following troubling injury update &nbsp;&nbsp; Centre Daily Times",
+   "source": "Centre Daily Times",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1PRUhLdDU5OEx0Tl92Y3RkeXhQakFFak9USHdVcDFkdWdNYkZXdUtlbnN0MHpFY1d2RnVoNC1uWjAyb21ZcEtyaVR1a2RKVS1VcGRSempxUEZKdFJXU1M3MUFCMDFJWTg?oc=5",
+   "time": "2026-12-24T09:03:00+00:00",
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "high"
@@ -2026,182 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVZmSGpFQi1TeG9FUzJFM1pBbHdkMzR1dDRDZmtGc05PWmozR3RXNC1Mc1NyWS1sQTg2Q1lkT3FLelJSZ21kZFF5LUtObFlEaUVocWJwR3k4dWdrSG1Ic01KWkxHSHBNWE9LM1dUcjgyNmdya1lYOVVJUGZNY3JWdTBIM0hrVl9MU1g5NVhmVWFCZkJMTkhwYmlkWThKRGgyTC1YN0FSbXBxdUdCZ25CT0YyVVlMVjNaVnJHQnZoRHBiN24zLVE?oc=5",
    "time": "2026-12-23T20:24:00+00:00",
    "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "42d1758fe688",
-   "title": "Former Falcons QB signs with Pittsburgh Steelers practice squad - Bradenton Herald",
-   "summary": "Former Falcons QB signs with Pittsburgh Steelers practice squad &nbsp;&nbsp; Bradenton Herald",
-   "source": "Bradenton Herald",
-   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvcGVTWkZNT3BlQlplXzd6bUVZN2tQYTRHX3VPZFFSOVd0ejB6N3pXOXJSQUU5Qk50LWUwQ2NCQnhTb3ZiclpaLVhlSndOQTJGT1R5MGlVSDlqR1lheTA4aFotNFk?oc=5",
-   "time": "2026-12-23T20:24:00+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "d6a341627ccb",
-   "title": "Steelers sign QB Cooper Rush, who played for Mike McCarthy with Cowboys - Yahoo Sports",
-   "summary": "Steelers sign QB Cooper Rush, who played for Mike McCarthy with Cowboys &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUVZQazc5anN0dTBDeHNKQXNwYVdidFZyMlRVdzhqUjdDYmdHWnBxSW9oNUh0eUVYUkNhX3djTGlMQnk4SWI4ZWJkQ19CQU92bWxZbmZhdnJFOEthSUI1bnpXZXY5VHFiY1p2VDFKMF80RE1IWnJ1NVBhMkNiUnB2cWIxNE5LVk9hS2trUnN5ajc0MmNTY0JINUxOc2FZMzRrUGFhakdmY1NCMzF1UGRxb2NJaXdMekd1XzMtRlFkWGNURkJiV2NObmctWnplNkV3Tmc?oc=5",
-   "time": "2026-12-23T20:22:04+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "58c9213d277c",
-   "title": "Steelers place DT Keeanu Benton on injured reserve - Behind the Steel Curtain",
-   "summary": "Steelers place DT Keeanu Benton on injured reserve &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONU5rN2lsdjBmVmlqdGREbE5EY1pTc0ZXZEEzS1pfaHpCN2ZBcm1qeUpzai1Qd3ptSy1XWlhyd1NhYTdabjdTa2lMcVBYZjM3MWlKU2E1OWkwejdCYW8tS2RnUWMyaG9laWJoVHRkOTh1X1RtVTVVblFmYVhuZVRQSzhYMl9aUlI2XzY4cWQ2UU1ieTBvZHF6SXZ6VmNPd2djQV94YjgzdFl5eVFaQVlCWFFOSTRpalVEYWJRR005bTl2X2x2ckZaVlJrbmJVT1FKTmM4cFZsOVZPOV9DLTNyQw?oc=5",
-   "time": "2026-12-23T20:21:56+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "0f7e8a800d0e",
-   "title": "Steelers Announce QB Move After Mason Rudolph News - Yahoo Sports",
-   "summary": "Steelers Announce QB Move After Mason Rudolph News &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZlZNcTRsNXJReWJvR3ZGb3ZQemJrcnVyaWdocTBsamhlcmlhMU9ZM2RER2xBR2hpM0MzeWk2UHhKbllEZmkyYW1ielliUll5YTZxUEFGQmZsMUF4TkNwYzBnenp0YmhiaEE0VENMTGlZQklPcHJaclNTWkdPWUZGTk5QVzRFYm5Qa3F3LQ?oc=5",
-   "time": "2026-12-23T20:21:09+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "66433ce89577",
-   "title": "The Steelers lose Keeanu Benton for the rest of the regular season, but Mason McCormick is nearing a return - Pittsburgh Post-Gazette",
-   "summary": "The Steelers lose Keeanu Benton for the rest of the regular season, but Mason McCormick is nearing a return &nbsp;&nbsp; Pittsburgh Post-Gazette",
-   "source": "Pittsburgh Post-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSWktOGNVSHZjbk5QM1lHUFFqdjBIamJ6dVVGMFBNTFp5YUJySWNJQlN6Ql9PZi1hYVl0bDRGS3RXOUxnRlp6WXRqMG1aN3hGVjNKdlhFVlpPYk9QdU9BWTZQVEJVZ0M2eUg3S3d3a0FMX0FtanpBaFlMV2FJRTd1TmlFdnRTNC01T0NyN3NoSVU2Y1l0eElOY0xIMEEzZW9rTDBWbHpBUERzaDN3UU1vbUNjRUR2Rmc?oc=5",
-   "time": "2026-12-23T20:21:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c6eebc92ba0a",
-   "title": "Pittsburgh Steelers sign veteran QB Cooper Rush - WPXI",
-   "summary": "Pittsburgh Steelers sign veteran QB Cooper Rush &nbsp;&nbsp; WPXI",
-   "source": "WPXI",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVC1xVVl2bHo5TzhNSk10WmZuYWZLbXpzYzdYR01sWkhRUFlndnlXOTVTRTJfeml5WGFzRU53NDNtS05NcTdvUG44SjhqaDloTDRpMncta0h1MjlPd2NPUUJtUDNRMVBhcFR5VngxOTlJWjUxeVpEZXVvQUF4SDlFMjFiQWVhWHRNbkdod1NXa1pXbVoyaHZteEJEXzl4UkFtSGFYZ3hFMUJxdEnSAb8BQVVfeXFMTVpKUzNEYnhjVk81V3NpLWczQWVjMVZOZWZnWEJ5Y1N1OVNvQW1TQm1rbzZTRVRmcW1hY0QtbVNQVDMwaktJWHB1SEZtNHBQb2wxckJoYUVTZ1FHU0lmcWk0UEpQTlNwUi1KTmhIaTMwam5NZk05ZnV0dFdSd3N3UnRUUF9TMTdFTzJGNnBFSUt5RTI4Smp2MXlKbGRTelNsLUhhMFlBSkpSNXlTTzlWR1p5TF9vWHhtS2JGbnVpMHM?oc=5",
-   "time": "2026-12-23T20:15:13+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "60c534de6724",
-   "title": "Steelers Sights & Sounds: New QB Arrives, Mason McCormick Makes Big Step - Yahoo Sports",
-   "summary": "Steelers Sights & Sounds: New QB Arrives, Mason McCormick Makes Big Step &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObmNydk50dXczb3JabFBNd0l6MHc0NkJJSDRPaEFjX2l3cDNPVE9IZGt0RnZkZkdrU3Q0U3NxOVdsSmlwVUw1WUVNWGtKeGV5WGZ1S3Q3NnFCVXNtZ3ZEeUZWNmJtejlrY00tc2pQcUM5aXdvOWdIVW9jRzJqZlo1UG1NbU1reE1CY3czaGpkaw?oc=5",
-   "time": "2026-12-23T20:13:07+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c0b666b03e25",
-   "title": "Steelers sign QB Cooper Rush to practice squad following injury to Mason Rudolph - Yahoo Sports",
-   "summary": "Steelers sign QB Cooper Rush to practice squad following injury to Mason Rudolph &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQN1Y5Xzl3cU1QWmZJZW1SRm53MjFQQ1VtaU16a2NSdmVualFEcTR4NUMxYVlhMVlLSEJPRGQ3RUxjTzRnZlB5YVo4VkxYSmpEMjEzZGRsRG5ubEdMdUtIWmpGbDFnQmFHOERtREdFNGhMeUJ4TGM4azI1bnlVcE9TWUo5MFVaZWpZ?oc=5",
-   "time": "2026-12-23T20:12:15+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "176fb6a34e96",
-   "title": "Steelers News: Ex-Star Hits Mike McCarthy With Reality Check After Embarrassing Tie - Heavy.com",
-   "summary": "Steelers News: Ex-Star Hits Mike McCarthy With Reality Check After Embarrassing Tie &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQ25IQ012TDdEc3RTYlg5c3lLZnZDWHVRMXpvaFloQ1V4WnhTOFl0MVZpVExmb3Z0MjNlSWJheGpORTZuYjVzNURpNDlrUDVUN0QtaFNCaXFFWFU5TDloSWNzbHZKY2dnckZEYlE3M0ZjVHFrUWExQ3RzMGFLU1dOYTZCa1pibWtFXzJQMkRmTTdoNlg3X2RpMFgtYU4?oc=5",
-   "time": "2026-12-23T20:10:19+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1f5257bacac2",
-   "title": "Steelers add veteran QB in series of roster moves - Yahoo Sports",
-   "summary": "Steelers add veteran QB in series of roster moves &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNSnIxd2pNdk81LUhGbXNDSl9fUEdRWWJuVmVzMVI0Qm1rUUFqT2pjMkpzZTFjc1hRbWY3cjhKMlZ6ejd1dTZ2UEhRMm9INDVxM3FsNVpPOUJMT21FSTBhVk5KdmNLZEIxV1UtNWt3TTdRQTRhZURJU3o0dWlhWE5uZHV6TVFfSW95eEJ3?oc=5",
-   "time": "2026-12-23T20:10:18+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6b5e101b0d5c",
-   "title": "Steelers add veteran QB in series of roster moves - WKBN.com",
-   "summary": "Steelers add veteran QB in series of roster moves &nbsp;&nbsp; WKBN.com",
-   "source": "WKBN.com",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPX1R0U2YzQU9mbUUxR2VQVDlnS2U2X0taZmdWNmxlU1R3WDlWZlpmRDBDUmFOcFlwRHV6X3F4QVQ4MF9yWE5wRWhfd0lwaEVDMjJyQ1VKQWNlOFhmaV9UZWJxMUtTTlU3U3czV3l1b0Y2R1NqZmZkS1hNWnVnM0xNaUFheXBUZE5TY2J5YkM1NkVVbkYyS2ozZ1hkZGJaTHfSAaQBQVVfeXFMUGRPZFUwTmZ4blpuRUFPRkVQMVJpWENSTlowRVYyRGVNQXBucHEtRXNzOVVKRWRFTmFNemNvdTdDQnhYTVhZTEc2YVNJSVNQck5VMGpKZ1ViNzUyVlQ0dUNpVzYzdGtueEJWSHdRRzFFNm5CWTNTQjNQNXlWYVBEUlhaWmJJbWxuSG12ckRnTUYzS0pkN1JSRVJCNFZXUGVCb0MtUHE?oc=5",
-   "time": "2026-12-23T20:10:18+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "80f283c64f28",
-   "title": "Steelers Lose Keeanu Benton to IR, What it Means for Pittsburgh's Defense and Playoff Hopes - Athlon Sports",
-   "summary": "Steelers Lose Keeanu Benton to IR, What it Means for Pittsburgh's Defense and Playoff Hopes &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDU3cDFsUS14djJFdDBFekVZc0RGbEJOM1pOU2g1anoxY2UyZzZQLUp3bVA4RVdfc2lhSUJRaHd6QUVNeGdINHdGVEFFeUZ0QlRkbmxNR0hHMzhRTHY0VWRqN1R6R0plalRTVFlnR2ZRaXRGSEtkSmpVMVM0anlMUzB2cmFzY2k3Q2xxN3lERHVsVldDRy1DTGtPbmowTTlOU053RHV1dUlDcEpkRnEydEpoU05BZ3ktcGc?oc=5",
-   "time": "2026-12-23T20:10:12+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "80955b409b15",
-   "title": "Steelers sign veteran QB they faced this season - Larry Brown Sports",
-   "summary": "Steelers sign veteran QB they faced this season &nbsp;&nbsp; Larry Brown Sports",
-   "source": "Larry Brown Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalQtWDZnSFc5ZEltYXhlSzBJd3VLM3JScW5KT0ozdW9yQ25ZV0NGS3FQUDVIeDNyQTBvOVdER3ZaYUNieDZjRnlyUDMzc05DNlhtcnBxanY2RV9SUUw2dkpGQUNONmZxTDFlY214Mkx2dnEtWjVHb3prNkY2VGVKUEI5SUo1MXdKWDFjbQ?oc=5",
-   "time": "2026-12-23T20:06:45+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "4413efab1512",
-   "title": "Steelers\u2019 Mason McCormick returns to practice - Behind the Steel Curtain",
-   "summary": "Steelers\u2019 Mason McCormick returns to practice &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPQU9sUDdjTTBwak1SanpJZ1dJX3lOZ0hvNXBjLW9vckgzblJsSHBzQ0tjZWk3M3N4dDJXWTRpNVNrMzd2VXB1dWxaalR1S3BENjBLa0xmUGlCeEd3Mk9uM3FWTmg1czBHOC1uLWE5eVY1Mk0xWk4xUncxUTM2YWwzdVYzZy1FcmJ5Qy04TmdDdTlvQ2dIcHhzT1ZCQjUtN182Y2hXZEZLd3RpdXl6a2RyQmNQYTd5TmdlOE5GTFplS3BNWDRTc1dPZ0dRaFQ4TWpNeEprZmFzeFVFUHVfR2N3eThfbDUyNndIUW1lR1d2b0xMbHhYYXV3?oc=5",
-   "time": "2026-12-23T20:05:25+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3a48196d5e44",
-   "title": "Steelers\u2019 Mason McCormick returns to practice - Yahoo Sports",
-   "summary": "Steelers\u2019 Mason McCormick returns to practice &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeHFUTUV4UHl3N3RrMEwtcF9lREtKVXR1aERvbFItM2ZzRE93Y240Z3pUa19tMGZaUVhOSHJVSjdRaWZlMEJHMWdnMzRhNlluRm13UXRfT1o3VGxvSGlGckdUaHphMnl5Q1lEVmJfb1Q4WmZxVWNHbEZEVGdXcGEtLWZBdWRXaldHSHJWb3h4QllKRnUzWjMwY2J3?oc=5",
-   "time": "2026-12-23T20:05:25+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0c5d122cf1d4",
-   "title": "Steelers Place DL Keeanu Benton On IR, Sign QB Cooper Rush Among Flurry Of Roster Moves - Steelers Depot",
-   "summary": "Steelers Place DL Keeanu Benton On IR, Sign QB Cooper Rush Among Flurry Of Roster Moves &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPcUd6RC1XQmp6dFFSbzZxZHVYLXloV19VSGFFS0t4YW92QVE3T3E5WUR4T25GeGd5UDJMbWVHeW1SbFZTNlg3VkZ6clBBWUdwRWg2bXp2anZqTnZDeVFRNnpCNGNOc0FBTkZJNFpycmJQMVlwMDA2dlQxU2NYMU9pcnl2UDVod0NUSEEyNGNtRUJJN05aLTRiVjJqV0VnMkhyOUdfeGJVVE5Ob1F6cXEtZmxJdWk0dmhfTURyQnBR?oc=5",
-   "time": "2026-12-23T20:03:45+00:00",
-   "cat": "Injuries",
    "verification": "Reported",
    "importance": "high"
   }
