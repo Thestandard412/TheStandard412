@@ -1,9 +1,62 @@
 {
- "updated": "2026-12-25T12:53:32.748135+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-25T13:55:21.731574+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "cf40e4f7f0ca",
+   "title": "Panthers Offense Scouting Report: Points, Points, Points - Steelers Depot",
+   "summary": "Panthers Offense Scouting Report: Points, Points, Points &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQMWZZWGhieFhKQnZyaGRGUUNaVnlqbXBEQkxLbU82Z3FHdlFXWmZQSi1FMU00TVlJbERxZmlWbjlveHpOZURWOGotVE44NW01LXpVNVRsemw3dzFlNW1ZM0VkbG5MeXVtUEZoSVRMTkJNdzJIQ1BkYjFNSTJSdGpsS0hsT1ZEckJoY2FnR3FPMXpzdw?oc=5",
+   "time": "2026-12-25T13:34:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "87bdeb2a78ed",
+   "title": "Steelers receive massive injury update on All-Pro specialist - Yahoo Sports",
+   "summary": "Steelers receive massive injury update on All-Pro specialist &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSWFFRjdKMHVFYlRqUEM1SkNmNmNpaEQ4cjF3V0hDRDNaamVsYmM2MWdmMWRIcm1aZ0Zvbkt5S0xyVHBTWUVsRGhmNWdBREJuRjdYV0dYZW9ZZjJSTXVZLUNoUlgtdHVVNXRYV2ljejAyOC1MWXF2UGxIZndxdTBUSmQ5VnI4NWZZbmVxR0R0bk5xQQ?oc=5",
+   "time": "2026-12-25T13:02:19+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "81030f74c89f",
+   "title": "7 remarkable 2027 NFL Draft prospects on the Steelers' Christmas wishlist - Still Curtain",
+   "summary": "7 remarkable 2027 NFL Draft prospects on the Steelers' Christmas wishlist &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd1BvYWUyN3dYblNsWjVmNHVmRVlySTIzc1BIb1VuVzdDVWxiQ29lMmZzMmhEUkI4eWJWOW9weDloalJxSTZMM0tEVUdlZ1R1dW8yX0djNGpMODlrUHBNYnRGd1l1dkZXa0hEYkZJZUQ5WXAxVkNyblRtX09jM3lGTjUwMkJnT1gxS05BcFFkN0lLOWdsYzJxdGlUejBWWUlNWWZ6dnBheUFRc0hDNEE?oc=5",
+   "time": "2026-12-25T13:00:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8db14546eb0f",
+   "title": "Panthers Bold Predictions: 4 Feats Carolina Can Pull Off vs. Steelers - Sports Illustrated",
+   "summary": "Panthers Bold Predictions: 4 Feats Carolina Can Pull Off vs. Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMGp4UHdaSWFCem1xa2FYWXVKdWJ3bVJueWZQZmt1N011bUxuNEJnUWF4Nl9TOF9Qd1EwcWpHRkE3SmZqQ0cyQlh0Yk1NVjF0R0NnV21pUmZ3d1RaQnlBTnU0bHc3eG1aVHQ2czlZU0ZuZldwS3BNRFlEVUNLMlE3dmFma2JSN01EOC1HSHc2VjFxUkxwQ1hfRXpWV3FLdw?oc=5",
+   "time": "2026-12-25T13:00:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5542a13f186d",
+   "title": "3 Christmas Gifts Steelers Fans Want This Year - Athlon Sports",
+   "summary": "3 Christmas Gifts Steelers Fans Want This Year &nbsp;&nbsp; Athlon Sports",
+   "source": "Athlon Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNeW1YTTJGb0ZORXRfa25OZC1BaTBNdnpfNnlXdWh0NUtDNGRNdENXTHRHc00tSUU5SFF6ak03akdpdEF2QnJwd0E5U0R0V3gzSnJ5dmJXX1dkM0ttV1laYVFrOEx0MjNMcTRwX3JadHVEV0lnQmhQZkF5bFlnTkNoVg?oc=5",
+   "time": "2026-12-25T13:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "419edf6e32f3",
    "title": "Steelers 4 Downs: Rare undefeated home season on the line vs. Panthers - TribLIVE.com",
@@ -170,6 +223,17 @@
    "importance": "low"
   },
   {
+   "id": "66f89a4896c2",
+   "title": "NFL Fans React to Aaron Rodgers Spending Christmas With Family in Tennessee After Messy Steelers Exit - Pro Football Network",
+   "summary": "NFL Fans React to Aaron Rodgers Spending Christmas With Family in Tennessee After Messy Steelers Exit &nbsp;&nbsp; Pro Football Network",
+   "source": "Pro Football Network",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQSkhQMFNmV1pkYWRuelBMeTFNME9mTWtUOEtwYnA0dG01b3puWmFMMTc4QmU1MFJWZ1NMdW9Wd2sxT0tSSm01ZXNlSk1rYTgtc29FV09iWkhzb0t3RHhpekFNN1Vfekx0cVdZbDgwMjFCWlI4V2lFRzdTWjI0MkoycWlNTng1TF9nbW5NYmdB?oc=5",
+   "time": "2026-12-25T09:08:40+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "c1e316bae6e2",
    "title": "How two brotherhoods helped Payton Wilson find his voice and close in on Steelers history - Pittsburgh Post-Gazette",
    "summary": "How two brotherhoods helped Payton Wilson find his voice and close in on Steelers history &nbsp;&nbsp; Pittsburgh Post-Gazette",
@@ -189,6 +253,17 @@
    "time": "2026-12-25T08:43:05+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3ae2121d76a8",
+   "title": "Predictions for Week 16: We picked upsets, sleepers, TD scorers, more",
+   "summary": "Four sacks for the Bills? Touchdowns for T.J. Hockenson and Isaiah Likely? An upset for the Steelers? Let's predict 12 things for Week 16.",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50867345/week-16-predictions-upsets-touchdowns-stats-2026",
+   "time": "2026-12-25T08:12:14-05:00",
+   "cat": "Game Day",
+   "verification": "Official",
    "importance": "low"
   },
   {
@@ -300,6 +375,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "46070f1f9213",
+   "title": "Steelers and Ravens play to an ugly and mystifying 13-13 tie - theparisnews.com",
+   "summary": "Steelers and Ravens play to an ugly and mystifying 13-13 tie &nbsp;&nbsp; theparisnews.com",
+   "source": "theparisnews.com",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQRlNFUUxmVnNLTElKSmh1b21QdkJNN1d1a1pad1N6aHBYQzh1Qm5hVDhCOWw4SXZ4dHJsd1JXczNyYjNPNS1Nck9VY1VuZGlta0huNGRfUUZLNW5ubExyVENTZG53aEpteVZRZDJBeEhRb3YtazJBaWdSM2Zvc2ZSdUlfcHdjeDV1VlIxUURGZ0xINXBTX1VuRlh4ZERreC1TdUs3NUJsSDhUZDl3aFBPMS1UaG02YUI1VTUwdHRuX21OTFh6ZTg1N0pmZm5sT3lJSFEyZFcxdmdaU1VWOHc?oc=5",
+   "time": "2026-12-25T00:00:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "8b26b580a564",
@@ -2113,94 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNeDlweW4wRWV1ZmxCQjJGcDB4VkNsdXFzcnN5d1M2MGhDSU1nRWJEZHQxUFJmOWJRaUFBeXJFeURUakhpMmJNZUdEQjJrXzVtU3VHNlFwejBMSnVRZnE4Yml0VDZzZmpDSnNQcXBMa3J4bWRqZ3NHdjFYalAtR1IyRHkxVE9seHhsNjFUMElDcGNpVjdRdmZaNA?oc=5",
    "time": "2026-12-24T12:30:00+00:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d6fac3a1c716",
-   "title": "What really happened during Steelers overtime delay according to NFL touchline reporter - Yardbarker",
-   "summary": "What really happened during Steelers overtime delay according to NFL touchline reporter &nbsp;&nbsp; Yardbarker",
-   "source": "Yardbarker",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNLUNvVEtsa0R1LXA4YnlEbkMwWkptZVpacGZEdFZrellNT1NqVVkwYzJGai0xLWdXRVY4VEl5TElXdE1xajZFUGZ4VGRtRXk5RVdYbXNDMDZMbzBBQTdhOEtLRmlVektKNmF3VGZRbFZ6WjFHSEVOWk5ONWZVaGVheHhLaXppWkpZdTJrckZQTXBWTGthdHJkS09mTU5xS1RjTjVrbDdtY09xUTZucDVGLVVtblBLMVBBZE0zSFc0T1dzN29qN0VrSktiMDdLeGtacHRyTUpKcU00YkFkcHc?oc=5",
-   "time": "2026-12-24T12:15:50+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1303c414a0e9",
-   "title": "Steelers Get Bold Aaron Rodgers Advice From Former NFL QB - Heavy.com",
-   "summary": "Steelers Get Bold Aaron Rodgers Advice From Former NFL QB &nbsp;&nbsp; Heavy.com",
-   "source": "Heavy.com",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUzdOU2NWRFBHb2Q3T01UMEpBdEpwSTNQY01PRllQM3ptbTMyM0NtWFRfUFZsV05UeTczWWl1MXQtY1Zad2JiN05teGRUNVdOZTBQU1BNN0V0dThPU2Y5eGpjQXNycG1LWktTUW5HUUZRZ3hBX214d3pCT0J5THBGYWk4MlQ3NzBhYlVQNzN1T0FzdElva05kUGFxZHpIdlJWVW5sTDlvZnMyaDA?oc=5",
-   "time": "2026-12-24T12:15:45+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "61d0b9da3d15",
-   "title": "Pittsburgh Steelers 2026 NFL Regular Season Players Stats - ESPN",
-   "summary": "Pittsburgh Steelers 2026 NFL Regular Season Players Stats &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBXQllZWjdhd2RZRUpuV19hVHJvWlpuVTZHMF9WWDA3b3ZPbGVhTE4ydkNMZklUMkFLR0o3ZC1CaVFUY2ZxdmZTWWVfZnJwaVJLdXNSeURHR3dTcDB2eV9rUHpITm5scWp3bGlWcDY0OHI3cmZVckdZdQ?oc=5",
-   "time": "2026-12-24T12:10:26+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e5aff0f25dbb",
-   "title": "Steelers legend hints at shocking return to Pittsburgh as a coach - AOL.com",
-   "summary": "Steelers legend hints at shocking return to Pittsburgh as a coach &nbsp;&nbsp; AOL.com",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNU2h1YUhmeFl4NUZZSHlvQVVxUVR6TWVMQkx1NzFlVVdMNjdaS2I1YVJOZ2pPWkUzanpYMDNXZF9PSDdSckdXS09rRlNCZEszeDE4SXhwV2QteGtEQUpPMTk4QVB4WUh2QnA3QzB5WjlVblNSYkdKeElKQXBLTkVBZHFnZWMyMFhV?oc=5",
-   "time": "2026-12-24T12:03:02+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "b0ff3936e534",
-   "title": "Christmas Came Early: Steelers' biggest gifts of the 2026 season - Still Curtain",
-   "summary": "Christmas Came Early: Steelers' biggest gifts of the 2026 season &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZXpNb1Ftc2tUTFo4eFZfRU8xdkkxeUFHT2ZibnV1NFNTVk4wNUNUQ1JJTEhyRHFnLUl3SHUyNGxsaGdCOXpiYkxjZkFSUmR3WDZqcmh4ZE9vOXJUakZzdm5YVEt1ZDQ5aWJTZHdoUkJSM2t6NjRYeW1yQVk3UzVZT1dYblFJZXUxY2RGX2ZSMmUwRVE2cjhOMEdOX2M1UUd2VGtB?oc=5",
-   "time": "2026-12-24T12:00:05+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f0effc4056ae",
-   "title": "3 Things Will Howard Must Show in First Steelers Start - Sports Illustrated",
-   "summary": "3 Things Will Howard Must Show in First Steelers Start &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLTVvQnlIQWRTR005WF81QXJaYXhOY2hycmxFakVTXzctYnhnTk5RR0cxeUp2cURtV3E0ZFRkWGFqWEhjU2JFZGk4NzQ5U1lTc0pFVUp5UHBOeERCSDg5a2V1OThIaUJ6ZkdFa3BBQXl4MmZuam90UWUwM1E5TkNWenc1cktzNy1yUXJSakNseTJBTERiRUhCWjZOZlE4N2ct?oc=5",
-   "time": "2026-12-24T12:00:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fe6022815c3a",
-   "title": "Steelers vs. Panthers Week 16 broadcast map: Here's what fans should know - Yahoo Sports",
-   "summary": "Steelers vs. Panthers Week 16 broadcast map: Here's what fans should know &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPekNkWTZWbjdZdWNiVmNvbUJJQTdIWUtTM2F3MVBXekJENmJScEZUVnYxcEZwZGZjM0FFc1d1MkswMGpCZmhqYm5lajN2aXkwcVNvU0lrejZsbFRqcDBka2RPamdqRXpDU05aRU9Oa09RQlRhWDJBQkg4VUtrNkZuUVpDZ3BnZE1N?oc=5",
-   "time": "2026-12-24T11:31:10+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "097ba7c25fb8",
-   "title": "Steelers\u2019 Will Howard isn\u2019t having any of the \u2018auditioning\u2019 for future narrative - Yahoo Sports",
-   "summary": "Steelers\u2019 Will Howard isn\u2019t having any of the \u2018auditioning\u2019 for future narrative &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVHZZMUxxOGFhbnptQldXbWJzemhnbVpkYVlHRlVSV2Y0SndwS3F5UklZNDc3bDAxX0hBaHM3TXJEWTktZXh2aWZGaEVLRHVfT2xtNDYwdkdDWW0xd0FNTFg3TExKU3FETTNaRWV1V2J6QW9zRl9wa3lPVl8wTHh0Si1rUE5TTkp3?oc=5",
-   "time": "2026-12-24T11:28:57+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
