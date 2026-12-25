@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T09:50:04.005081+00:00",
+ "updated": "2026-12-25T10:47:26.437713+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
@@ -352,6 +352,17 @@
    "source": "Steelers Now",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQOW1IamRTTjQ5LVpsZmpkbVY3bWJzejZpUVR5LUhJVGdyZ1A3Tm5oa2ZBb2ktaS1HNnNUN3EtcU5GNGFKTHhZWHZZVEh5X0c3LVZpaUZ2VHRJX1VXYnJXT1R3OEFJcGh0LUZjakM5NmpMTERZZVlGSUlpWHNQdkhMWkhvaWxJMmdJRllEQ2JPLTJJY05wdkpsT2ZqMk1xUzA?oc=5",
    "time": "2026-12-24T21:28:36+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c5a2572e7000",
+   "title": "Darnell Washington Shares Feelings About Steelers Change of Heart on No. 0 - Yahoo Sports",
+   "summary": "Darnell Washington Shares Feelings About Steelers Change of Heart on No. 0 &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOeS1RQS1TLVFDbmdwNm1kMWVTR3VsZ0hGc3IxT2JpMGxVbjJFT0hreFdvbFdDT3hMM1V3eE51VXhMdVZxQ3U5Ny1ZM01nU2xwVDM3YnFuWUVuRDdkWm5rZjQ5OWt3Wk9tcUJJUlgzMVE2YTlQUFRIa0w1RHdQNlpHRWxSVkdTOEFQdmJkMjUxbm14dm9KbHlNdzBLRXY?oc=5",
+   "time": "2026-12-24T21:26:15+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2192,17 +2203,6 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "9119e43c1590",
-   "title": "Predicting how Steelers QB Will Howard will perform in first NFL start - Yahoo Sports",
-   "summary": "Predicting how Steelers QB Will Howard will perform in first NFL start &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNUTBLb1FmWlo1YmVnMlNRV0V4a25LVVZaR0NKTTJWR1RGT3VnRTJaVnVMQ01TMmJVcnlVb0toZURiX1B5di1YQ2wzY0tuNXROTENmaVpKR0tnY2JlS0VOMWhHdk1hNUMzRXNVUktldWlfY0NRWGgxRm9jX3pBWnhlTFV5VkhnTEpMc3YyMUJUbXZ0c1Bj?oc=5",
-   "time": "2026-12-24T09:31:25+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
