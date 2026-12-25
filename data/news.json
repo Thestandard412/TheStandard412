@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-25T07:07:20.837419+00:00",
- "errors": [],
+ "updated": "2026-12-25T08:17:09.128825+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "b8d09a6d1766",
+   "title": "Steelers\u2019 DK Metcalf makes hilarious revelation after Mike McCarthy\u2019s QB blunder - ClutchPoints",
+   "summary": "Steelers\u2019 DK Metcalf makes hilarious revelation after Mike McCarthy\u2019s QB blunder &nbsp;&nbsp; ClutchPoints",
+   "source": "ClutchPoints",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNREQ2bmprTHVxZDVsNFBoaGtrSTZtX1BSSjQwdnk3TTg0YnlsQUQyYnBRZzJCV1RETWlteGtqVlM4NmFtT2dycV93Y1pwcXA4WVBEdHRzM1VhQkRxY2x6ZFFQOGhHa0pfRDFkVU5JdVFHckx2OFBnT05wSmI2Y01hNF8yTkxkRTJUemtadjdGdG92dlMyOTU1VURJdXRBYWZaTHo4bEQ5UzRKVTBZ?oc=5",
+   "time": "2026-12-25T07:43:16+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "6c6b4a3b8772",
    "title": "Panthers prep for Steelers, CB Jaycee Horn eyeing return - Yahoo Sports",
@@ -476,6 +489,17 @@
    "importance": "med"
   },
   {
+   "id": "e5796b7cb9e8",
+   "title": "Aaron Rodgers resurfaces for first time since Steelers release - NewsBreak: Local News & Alerts",
+   "summary": "Aaron Rodgers resurfaces for first time since Steelers release &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPakF5YkVnSmw2bG9kMzJkZ2p0SkZjU3JTYk5QNGM2el9jQm5jYmJDc2xMQTc5Vnp5TjhNSkpaZmYtQWU1WE1EdlB2aGdiT2tQMjRhQ2duY0QyYnMwNF9zd2I4Y2lJZ3l1cDQ3azI1bGx1M1NPQVNXVWhMNnQzZEJOSEtva0o3dEtQVDFfM2dXSGxHR25rZE44VHVGamt0VHFUblJrNFBRaTViRVE0QVpKcU1ueFZfbW1yVThZSWhMTkJ6QWM?oc=5",
+   "time": "2026-12-24T20:51:08+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "83bd6f56b69e",
    "title": "Pat Freiermuth misses second straight Steelers practice - NBC Sports",
    "summary": "Pat Freiermuth misses second straight Steelers practice &nbsp;&nbsp; NBC Sports",
@@ -934,6 +958,17 @@
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSnV5a296VXdIS0c1Z0xqblBSTFhpejNQV1V0bTFnSU5zZmN6R2NzaGJfVFluYnFfNEZKaDVRc1M4bHFRSi1sYjRlODJrR3VKR0MtMDMtVUROVEZUNzV5WUhpemZXZmVaWHk3eDBTaE9ZSnkzcDVId29mTF9LZ2tTR1gxX0R4WFZFbnc?oc=5",
    "time": "2026-12-24T19:15:36+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "86f99aa82fda",
+   "title": "Steelers: Four big questions - 247Sports",
+   "summary": "Steelers: Four big questions &nbsp;&nbsp; 247Sports",
+   "source": "247Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVcyYTZqdVNKR3dDbi1BUDg4N0JJZUh4a2ZVYVo2V2h4U1F3TlIyNXJsNlJIRFZVUXVLOWs2Y2MwU2w3TERkYThmRFg3TzJqcTlCZTZ1MldFRFR3UnVEVUN2akxTUFNHcGtSUHdIOUNqT1hYdVdpN3Q1OXhtTjMtcGVZVENPaDdVLTgxYW9GZTZjMTVya3FN?oc=5",
+   "time": "2026-12-24T19:12:19+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2168,39 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "7f301efe2aa6",
-   "title": "Steelers place Keeanu Benton on injured reserve - NBC Sports",
-   "summary": "Steelers place Keeanu Benton on injured reserve &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPcmp2WEtDRkY5TjhWMk10dy1PdVVEYk1lOTFUQlFqQXNnTEdkd25XcDQxV29NcTB2bE5NWVZKZ1VjM2c4b08tbnpMVnFxOUlwOTZOSFlITVdiYllIWlNXNGd1dXJGU3ZGU0RiblJyMVg5XzM1QUNWX3RqNW9GS3NtQjFKNGVNUjYwT1diZ2ozWVNQMWlwbmhtRU1KWGRqdHg3bTRoMVhSY0lRTngtTHNJd2ZESQ?oc=5",
-   "time": "2026-12-24T05:44:32+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "8c4080c55314",
-   "title": "Latest On Steelers, Mike McCarthy - NFL Rumors - ProFootballRumors.com",
-   "summary": "Latest On Steelers, Mike McCarthy &nbsp;&nbsp; NFL Rumors - ProFootballRumors.com",
-   "source": "NFL Rumors - ProFootballRumors.com",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xNU0tVU9xb0czYUJWaUE0WXNoYXhmVGpzUHJQZ21NWjNKdlM3b2pIcExVcU1yUEtPQmZHWFZtRGZtVS1TamdGdm1NaU8tZFJXVExSNFpnSGZvSWxQWFA2ODdvdnh2SkVKVER0RFVlOVFtcl80VFR6cnduQ09lbU0?oc=5",
-   "time": "2026-12-24T05:35:00+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "03758e4f0dac",
-   "title": "Rush signed to Steelers practice squad - Altoona Mirror",
-   "summary": "Rush signed to Steelers practice squad &nbsp;&nbsp; Altoona Mirror",
-   "source": "Altoona Mirror",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPRHFtYU5UdXE0Um5WWkc0LVJYOF9ucFMybFhRYkotQ2g4VjBOSWNMMFJFcjdjckpTWHBjMl90MlRUdkNTbXpnT0VjQXpMa2RiQlh6enpXVmtKNjVjUE1aZUYzcDVvc3d4bFdaVnZkZ053WjBES01UTVNuQlVYUl9MY2JpU1JYU2pBZDJJRHhydnhVdGFmUFNfb1ZJam9IQQ?oc=5",
-   "time": "2026-12-24T05:29:20+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
   }
  ]
 }
