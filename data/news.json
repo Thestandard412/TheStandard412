@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-25T03:54:33.644012+00:00",
+ "updated": "2026-12-25T04:57:54.827713+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "6c6b4a3b8772",
+   "title": "Panthers prep for Steelers, CB Jaycee Horn eyeing return - Yahoo Sports",
+   "summary": "Panthers prep for Steelers, CB Jaycee Horn eyeing return &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMTNsRzJEQXZoOUZlYjUyUHBrYU4tbGZKS3NTclYxM25MUXJGeFJjSmlKS2lBaVlMR3lDc3VkMWJpRnR0Y2tiYVpBZzdUbnh3azkxbkh6Ymc5MEkyUE05azlOd1M5OHFGMGdpR0tTUUFJZlh3QnBaWkppQ1kzY1F2MEV6cHUtcVFqNXdBLVJ3?oc=5",
+   "time": "2026-12-25T03:29:00+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
   {
    "id": "3d917e74ae77",
    "title": "Steelers get encouraging injury update on star offensive weapon - Yahoo Sports",
@@ -36,6 +47,17 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "1953216028fb",
+   "title": "Steelers Thursday Week 16 Injury Report: Chris Boswell Back at Practice, Updated Report for Panthers Game - Yahoo Sports",
+   "summary": "Steelers Thursday Week 16 Injury Report: Chris Boswell Back at Practice, Updated Report for Panthers Game &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNMnd1bXpCZ25IdVA4SE9zWjdiQmhCd3JLTWFfa01tUm1kRnJzeGJvcWxvMXExLVoyZEVqR2VxZjJXVWlRTWJZRi11OUFJSzgxdF9VaWc3dFdrZXE1SkYyc1BtNWU0TnAxVmp5N01YS1owSmxXUTFvT3Y1UndjM0FHNVl3RjVmbndrUTgyYVRn?oc=5",
+   "time": "2026-12-25T00:49:17+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "3bbd05f4aeb2",
@@ -2181,28 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "e9d2ab8e87fe",
-   "title": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers - Centre Daily Times",
-   "summary": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFbnBCZWRfZWdydlN5ZUpaaWRTY2c3TUlPSWxwVmgtNHlMS3p3cnZXUUJ5TVZTbVN3ODdGSThybDI3bGNBbDBnOVU5X25ZamNjM1UxSkp1Q2U3cHBDR1VMS2c5cUxrMnM?oc=5",
-   "time": "2026-12-24T05:00:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "796df0f0ffa8",
-   "title": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers - Yahoo Sports",
-   "summary": "Steelers lose another starter to injured reserve before Week 16 vs. Panthers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGc4Y2xkakFDUlBQdVgxa2FFVms5Wjl0RnRTQ1BpUVVmcEtkaUhXeW05UjNtYnJ1bUprd1VOVmxDS0V3NW93d2FUM1JvNE1CSE53cmpRTVE3Nm1ILUZ4UnlMZWpuSDFhZGZ1V0FTRkJXUV8tX3hLYXh1T3luQm1pZ1FtM193WmpEdkVzdndOUUdDYUtf?oc=5",
-   "time": "2026-12-24T05:00:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
   }
  ]
 }
