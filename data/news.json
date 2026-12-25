@@ -1,7 +1,53 @@
 {
- "updated": "2026-12-25T16:46:16.894277+00:00",
- "errors": [],
+ "updated": "2026-12-25T17:41:16.514416+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "1dc5a999e745",
+   "title": "Carolina Panthers vs. Pittsburgh Steelers Week 16 preview - Queen City News",
+   "summary": "Carolina Panthers vs. Pittsburgh Steelers Week 16 preview &nbsp;&nbsp; Queen City News",
+   "source": "Queen City News",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMndTZnd3Nm91VmtfUWZqVmNmTG1yNlJRR1ZXNFlQakdyRUJyQ1lzRVo4dkpZOEM2T3N5ck5LLUZzYXdBekhSTmpJWVZDTFVLOTdHMV9la1NnZE9ycHVJNnl6WUppY2RnWXBBRjE2TkI3a3NvMlJ4c09SYW9uay1zLXNZLTFqdmNHYlRpMFk4Y3dtRlJvcnJVTm1YOWh1Z1BQbkNiNXV0blJWcmpGMGZn?oc=5",
+   "time": "2026-12-25T17:33:17+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "03e42e56435f",
+   "title": "Steelers Week 16 Rooting Guide: Who to root for in other games - Steel Curtain Network",
+   "summary": "Steelers Week 16 Rooting Guide: Who to root for in other games &nbsp;&nbsp; Steel Curtain Network",
+   "source": "Steel Curtain Network",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQaV9Xb2Z4cXRidC11cHJkNXNpUVBxT1dEa3hRdHJ6enkxdVREZzlrWHJnS1BDeWcwLTR2QUVDY2taeUJ3Qjg5X09mU19vZTlyb0pDMjkwOE1pb3lvd0syb2dVX2p2LXh6dnRTQ0hPMWtyRnVWOTB1eWY5dnhIQ2I1SlhUZFhac1pqcDlnM05BQno0a0ZMcGtieWF5ZDdmcUw5QWdLRlpNYVBnMUU?oc=5",
+   "time": "2026-12-25T17:31:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0a6a97c1f488",
+   "title": "Four Questions With The Depot Crew: Previewing Week 16 Steelers-Panthers Matchup - Steelers Depot",
+   "summary": "Four Questions With The Depot Crew: Previewing Week 16 Steelers-Panthers Matchup &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHBiYUtqbEsxcjNkZDRaVnRoMndVcmRyOTFXTk5xUVNsZUVNNmNfaHMtMlNsd3NiWnVCOXFmRmlzeVk0UDUzbk1jRDRvVm5ESGtELWtyTFNfWnVSc0gxR3Ytc01VWGNneHNSUHZDMTVkUFNYVVVUTWltbEdEZ09fSWZGdHo0SUstdlZ2eldzNmZJZlU4T005N1BrREpVTTZfMmEtUWwtWE16b0hOQzg3aXNOeTU?oc=5",
+   "time": "2026-12-25T17:04:01+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6c2df685c367",
+   "title": "Joey Porter Jr. (and 4 other superstar free agents) on Steelers' 2027 wishlist - Still Curtain",
+   "summary": "Joey Porter Jr. (and 4 other superstar free agents) on Steelers' 2027 wishlist &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNaFNoT2tzRnNJelB0bEdYOUNld3kwbXZuTEt3S1lYenZwMU41NUFCSGpXVUpTaVVLU1lsQmM3TlYxRmF6ZFY0ek5TZFVES2ZRYlJwTVd1MS05UmNoRl96N3d4enF0LWVYRVE5MW5uV3hXdUFNRlNHUThWSmJjMG10d1pwd0I1dVRjdjlsQ1o2RWROYWt4STV6SVFuYW4zTUtzV1RtVFZ4SHdUcWZJdlcxV2pR?oc=5",
+   "time": "2026-12-25T17:00:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "9de652dde75f",
    "title": "Steelers\u2019 Playoff Hopes Could Turn Ugly This Weekend - Steelers Depot",
@@ -56,6 +102,17 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "70c7a54ddbf8",
+   "title": "\u201cI\u2019ll Throw My Name In\u201d: Antonio Brown Offers to Join Ben Roethlisberger\u2019s Staff if He Lands Steelers HC Job - EssentiallySports",
+   "summary": "\u201cI\u2019ll Throw My Name In\u201d: Antonio Brown Offers to Join Ben Roethlisberger\u2019s Staff if He Lands Steelers HC Job &nbsp;&nbsp; EssentiallySports",
+   "source": "EssentiallySports",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOUV82VWJfZ0NFY1NsSDltb2RvS0pJcDhKZU05YjVTVXk4WFdldFlfWFo0Z0o4QmsyX2txcWVMMDRVVzlKZXBzZlNTRHJYVHNwVlZiakhiVDl5MFU5bU90Sl9veGVkTGpVTC1STVg2S2lKTVhpaTBNaldhdlBVYk93STBiM0dJMkVnU0tLYUVXcFNLekdaclZIeWd4MzdxbU1xbmYzcW5HLVhYQmF2bDNkelJUSHpvVHlZbUJNZi13TU93SkVLc2FLOC1hSHlJQ1pqVExNSVZ6Zlo3VTh0MjZjWVJLTEhPcEhXZEFJ?oc=5",
+   "time": "2026-12-25T15:51:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "e7bb57bd3238",
@@ -1576,6 +1633,17 @@
    "importance": "low"
   },
   {
+   "id": "7ae80d6a90f3",
+   "title": "Steelers called on to reunite with Aaron Rodgers - Yahoo Sports",
+   "summary": "Steelers called on to reunite with Aaron Rodgers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNeFhGNHozVTVNY2VOQnhIYW5aU3dEd3V4VG9DeU84N3VDQ0NlSUhKT0FveThlUGtxZEV0ak1nNDRPaXBBOUp5V1ctOWVTc2FBeWsyNnUwNndCQVh2MmhIYXp5WDZCN2dJcHZDaGItdE9TeDVHN001UV9kbnBiOXh6b0FzeDhBWnJQdGpKY3c2eDZkRGtx?oc=5",
+   "time": "2026-12-24T18:47:46+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "95bfabbd96ef",
    "title": "Steelers standout guard makes a stunning return to practice just 37 days after dislocating his ankle - PennLive.com",
    "summary": "Steelers standout guard makes a stunning return to practice just 37 days after dislocating his ankle &nbsp;&nbsp; PennLive.com",
@@ -2133,72 +2201,6 @@
    "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-on-will-howard-the-adjustment-has-been-seamless",
    "time": "2026-12-24T14:58:48-05:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fd59085c91fe",
-   "title": "Steelers\u2019 Will Howard faces major test as Drew Allar\u2019s NFL debut remains a possibility - NewsBreak: Local News & Alerts",
-   "summary": "Steelers\u2019 Will Howard faces major test as Drew Allar\u2019s NFL debut remains a possibility &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdmlYald5ZlVrcUFNRGl4a3p0NEdTNHZXa0pIQmlvR1BZdXFBb1JBMVRGWGd5ZWVURmlHem4yYUh0QzJaQ18zdm1OSkZKcVBDV2tEa2U4Y2JTYnRIazZLbTNEWnVWSDBPM3BBSkdLVTR0cVFMMU9ZZzNuWV91YVhUc3cxTUxoY29yeHp5V3AwZ1dKYm8xMjFqb01NcXlZcXkzVVNQVmNrcHNtSm95YWhUVVFjWFcyeEN5UWZxalU1N3RVdlBTekczV01qc3BFM01PdERpcF9vWTF4dmhESVFLSVB3?oc=5",
-   "time": "2026-12-24T14:57:56+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "52414dede730",
-   "title": "Steelers sign DL Dean Lowry off Giants' practice squad - Yahoo Sports",
-   "summary": "Steelers sign DL Dean Lowry off Giants' practice squad &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNW8wX21wT0o5RkpGWGdBRC1zVjBla19CVDg2Mzhwd2R3WHF1cUpNNUlLQkVEVUxKby1pd0RRMnAxaUFGLWpSM3ZXY3hVTVdtQ0ZvWG5vbDhSYmVCOE1za3RTd3pVLUcyZ1lmckhaUEJHN1N5azRaSkNXdm9MQnU5S2RVdkNERWM?oc=5",
-   "time": "2026-12-24T14:55:17+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "772aaa78d26a",
-   "title": "Mike McCarthy In Survival Mode With The Steelers: Is The Head Coach On The Brink? - FOX Sports",
-   "summary": "Mike McCarthy In Survival Mode With The Steelers: Is The Head Coach On The Brink? &nbsp;&nbsp; FOX Sports",
-   "source": "FOX Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVkF4WDJHcnBJOXV4OW42X0RMcWNEOE15MTdPY1FMb1RMUjFIbGNnc2xubWhHMnFqaTJfSTBiZWlRYTdrMkQ2UGhNVW9CT0NHT0tjSlBaOXRhQXByYVJyN1F6R3JJTWM5T3YzNWZmVGNnVTRMVjlXSk5EYVN5SVhkN09Rem5KZzl2RGFoLVVXMTfSAZABQVVfeXFMT012bzVlY3IwT3hFMk83bVQ2M0Jjd2x2VTd3bDVMZzJfMXVWeXRicnBIWXFIMnJCVEVTcEZadjBmREc0RVJySFJ1S0dUZFFSSllPMnJUVWNHSG14LTFoZjhfa21TUzQ1aU4zUlE5YnJxY0NFa1lRcFAtNVRlb0tQMHhhNE52R3MtcmVXa0VQanFr?oc=5",
-   "time": "2026-12-24T14:54:49+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "ad1f668adff2",
-   "title": "Previewing Steelers vs. Panthers, Week 16: Odds, picks, and more - Steel Curtain Network",
-   "summary": "Previewing Steelers vs. Panthers, Week 16: Odds, picks, and more &nbsp;&nbsp; Steel Curtain Network",
-   "source": "Steel Curtain Network",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQWjlyOG43UVgwY2JBRndzZmV2amxHN0NIeHJsa3lyZGJ3VnAzWkM3NFVGcEo2aVFCQ3RNTUFuV2hBN0pxaDluZlMyWm1HZW1JWXMySDBsWkRpazczX1hMMTZTSldwaFYxSVR3Nmk4aEhDVS1JSGs5Y3EwbDdoeHUtMk9NNVl6cTctWkVRMlhIcDY?oc=5",
-   "time": "2026-12-24T14:31:19+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "466e56140bc6",
-   "title": "Exclusive: Plaxico Burress' Mike McCarthy firing prediction comes with important Steelers caveat - ClutchPoints",
-   "summary": "Exclusive: Plaxico Burress' Mike McCarthy firing prediction comes with important Steelers caveat &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbXlKdk5KRHZDM0w1WmU1UVNzWEFfa20tTGpSOUFjTTRuUGNhY1VZR3hRd0I4RHZyMWFHdUxPbEJWLXQ1TlFHSXBNa2tWT1dkelFweExIamZNWlVRQUVRQlJsdDJ5bzZtLXJNOUQ0ZE5kMTFsTEdWLWV6V2dDRTJjS3Q0cE9SOVJPdFlqTDRBN0lwa2pQNk5DLUtab1o3eVFDd1U5ZUtPUnVmanQ5YzkxdC1fSVFucE5LWm1hRVhkNU1yWkNPa1FXZ25IZ3Q?oc=5",
-   "time": "2026-12-24T14:16:58+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5fad4174639d",
-   "title": "Drew Allar is One Move Away for Steelers - Sports Illustrated",
-   "summary": "Drew Allar is One Move Away for Steelers &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZkxKa2M4bE9KX0k1Z0JlM1VPWHh1RHBOS0VRV19xVGlPZ2toWjItSjN0Tk1kTjlmbWdjdEVNVlYtTmU1RzBpTGNGMFpEdzIzTGV4YzdkT0xLYm1CaTd3YWNNSHo0MXp4N2VHY09ZQUdEZkw4RXpXdm5TQUxVeVAzc0Y1LWdjclVv?oc=5",
-   "time": "2026-12-24T14:00:02+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
