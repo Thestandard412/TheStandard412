@@ -1,8 +1,6 @@
 {
- "updated": "2026-12-25T05:56:02.724648+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-25T07:07:20.837419+00:00",
+ "errors": [],
  "items": [
   {
    "id": "6c6b4a3b8772",
@@ -241,6 +239,17 @@
    "summary": "Steelers get good news on Chris Boswell &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUVNmRUpJTVo3TzY2Zjd4cDI0bHk3TEc2aGw2T2YtaXZHYS02MVd4Z1RkNmliWHJ5d08yd3dtMThaS3BNMjFNVUZKRl8wdm9FdVNwMkU4NTlGcHY1Rmt2YmFnanZwbXVMX2R6a1lsNnBqQ2FETEFuOGJfSjJnWHlseEptR0xCMDZFcmZsbW9n?oc=5",
+   "time": "2026-12-24T21:51:44+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2a0d8cbb3a2e",
+   "title": "Steelers get good news on Chris Boswell - WPXI",
+   "summary": "Steelers get good news on Chris Boswell &nbsp;&nbsp; WPXI",
+   "source": "WPXI",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNXzh5Zk0zejhOUDUwdGVyX1JSeGwyQ0VvNXdaUG9hZVpaaERtY1RteWZGRDhhQmx1S0tyUEtiNFZPT1VwT3VMNzJabzZGb1pWNzlXRW40NEl5Z0tybHJIcXZhMklRVGlrZFRMTDg1M0x5LWs2OTRQQUpkVmRuT2YyRVAtX2xJaXViOTg1ZllXdmpZTGJmcEl4SHZCYlTSAbABQVVfeXFMT0NidFBROWtHZDRwNWhtQnotTFFsb3BNUDJ0dmZvYzJwaU9qNkFPRElnODRTZkgtZlVkUFY5el9qZzk4a181aTJaNVBVOU5JanRyY2ZvUmgxcUNMSHpGTUUwdzhKVk10QlZGbEtxYlpUMVIwSmhDNmp0Vm4wejJxT0o0azZSMGxfVFZKbkRWRXBTem9SNzExRk5lTW5HNllqQWk4bWVhV3lfaFVUMmR4RG8?oc=5",
    "time": "2026-12-24T21:51:44+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -2192,17 +2201,6 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "12aca6be594b",
-   "title": "Steelers news: Will Mason Rudolph return for playoffs if Pittsburgh makes it? - ClutchPoints",
-   "summary": "Steelers news: Will Mason Rudolph return for playoffs if Pittsburgh makes it? &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPOW41R0lEd2dZWEFiejlSeHRid1BHM2VaQzZCQlo1Q0llMUNTNU8xLW4tRmpMSDF4ZTdkcVhJd1c0cjF5VUgzRnhxMlJaYllxRmNPR2xwOUxHazl4aVJweXNzaW1NOHlBYnNySEFBTUpnVldYckJZakt4ZXlqV05EVFB3S0V6eEJsUFlqT0lfV2N5N3hSSXE2MUhKNA?oc=5",
-   "time": "2026-12-24T05:18:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
