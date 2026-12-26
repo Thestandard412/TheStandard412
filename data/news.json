@@ -1,9 +1,108 @@
 {
- "updated": "2026-12-26T16:39:32.109759+00:00",
+ "updated": "2026-12-26T17:35:53.168187+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "21f78560b4cf",
+   "title": "Steelers Get All-Pro Back vs. Panthers - Steelers Now",
+   "summary": "Steelers Get All-Pro Back vs. Panthers &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93b0hrOU0yNDRmRm01RXo2NWFKMVNjbG5VcjI1ZkxEMWMwaU94MUVnazljU2hFclp4OFJOdHVVUEU3WXg2ZXhZM1diQ2lyZHR5TFhmbTEzOFBJamR3U1FNTmJ1RVRzWVg1VUhuSE4zcw?oc=5",
+   "time": "2026-12-26T17:33:40+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2e515208a409",
+   "title": "Steelers Get Good and Bad Injury News Before Panthers Game - Sports Illustrated",
+   "summary": "Steelers Get Good and Bad Injury News Before Panthers Game &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQLXdzcVEwQ3U3cjVTZVFYR3NkVXdjVGFOX2lZNXBqQnBpWDE2ejh6MDJPWkFXdENic2puWXI2MjZQX3kwMWNWWFh0N09saTY0d1ljZmpNd3NWYS1BVWR0el90dDBFUWRIZHpUUzZwcHZqcm9zRHJhSlZvNlkyLTV6SzZKMHBQa19POVB5akMtV0FMVHZwMlBSTHAtVk90dGM?oc=5",
+   "time": "2026-12-26T17:28:06+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "bd7370e59281",
+   "title": "Steelers Get Bad News on Pat Freiermuth Injury - Yahoo Sports",
+   "summary": "Steelers Get Bad News on Pat Freiermuth Injury &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQajU2SVItbWJHZl9FTG9pbjI3V2lLQXVEQ0VhZE9EODR3bV9PNi1rejhSS29wbF9OampGcTBOMnRleldUSDJJQWt1azVvM19VQjlYUGN4R1ZKekhUbDVkVzhQUm96U2NJYWEyQnNBeVlIN29waVRJLWIzS3RrMnNjWktzVTdKV3dJZHN4Y0pR?oc=5",
+   "time": "2026-12-26T17:25:35+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "d039de04e5cd",
+   "title": "Steelers Announce Several Injury Updates Ahead Of Panthers Game - Steelers Depot",
+   "summary": "Steelers Announce Several Injury Updates Ahead Of Panthers Game &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGtRXzRGVzExeVc1SUtiQ21IVHNmdmdSQmdXNDROaVZYQ0dfWHpTcE41MW40R3NQc1gxYzkxSEM3c1J3TlVvbmtVRmxqU3NUbHBYNlpJRi10OUtpR2hEVXM5WkxRRWNkb25uSy1wX2V4dE8ybTFGdEsyblhPWjIyRGV0UGxTN2tBTG1MVWQtcGkyQXFXa2FGUTM0amNQVGs?oc=5",
+   "time": "2026-12-26T17:24:19+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "28fbdcb3f7a0",
+   "title": "Pat Freiermuth Injury Update: Steelers Rule Out Tight End, Leaving Will Howard Short a Weapon - Athlon Sports",
+   "summary": "Pat Freiermuth Injury Update: Steelers Rule Out Tight End, Leaving Will Howard Short a Weapon &nbsp;&nbsp; Athlon Sports",
+   "source": "Athlon Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPa0FBNkxqRXhmQ1hPaVVOd1doWGpUUXdVdzZLSU5TZVhic0x4dzViY3dJdklHMjRoLUtaQVNiTWtKNHhSVEF0MjduMlNsSXdrLW42bGFJSWwzMWdEcVdEQW1lTnl3VFg0em52UnhrZVJJc2J0RVVEcFc4bkV6WnEyUg?oc=5",
+   "time": "2026-12-26T17:23:31+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "7c373a4f16af",
+   "title": "Attrition has decimated the defensive line, but the Steelers prepared well for it - TribLIVE.com",
+   "summary": "Attrition has decimated the defensive line, but the Steelers prepared well for it &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5JanlBQUd6MHBBU3dpZV9PQk05MDJ2bEJnQVd1T0RLaHkzNzBvRDRLRUljWHRtcjNoakhwUkE0YlM5b2FuMTN2VWljai1XODJCaDhaejJ3?oc=5",
+   "time": "2026-12-26T17:05:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4e1278cfc17e",
+   "title": "Steelers Spin: Carolina On My Mind - Steelers Depot",
+   "summary": "Steelers Spin: Carolina On My Mind &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9vZ0xPU0ZzTnhRSHd2TE5KeWtYaFNxV1JwdWRITUJaTkh4VEhJeHQ0eFI3a0s3a2RHTGQzZUJYeW5HVXVRbzVqTUlNeThqMmNlVnZJcExwSTVLTFpuZGNzMDR5NkdFVkNpdHBJMGNrUlMwbHFwcE5v?oc=5",
+   "time": "2026-12-26T17:04:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9707aad1991c",
+   "title": "NFL Week 16 Best Bets (Predictions for Panthers vs. Steelers, Titans vs. Raiders on Sunday) - Sports Illustrated",
+   "summary": "NFL Week 16 Best Bets (Predictions for Panthers vs. Steelers, Titans vs. Raiders on Sunday) &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNU1ZuZVRfMVp3dkh5aFcyRFQyOFlKT0lYY3RsSTlabmctX0xHeW5iQmk5YTdzYW5MZ0NMX2dJM1NRUmJackNKbjBzLU1Cc2hIY0dERkV2QWxGR1E5Nml1a0I2aDdhUFZjOHI2Zm44VmJibnNfby13ckJuak5JNEdldUs2SzZQck9BZjJpZ0RBX1huaUJkR3hVM2N0ZGFxWlcweXlMTzFRNmtZcEhKTVUxZzRGSjgxT01NeWc?oc=5",
+   "time": "2026-12-26T17:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ecc52e12b139",
+   "title": "How to watch, stream Pittsburgh Steelers game against the Carolina Panthers - Mahoning Matters",
+   "summary": "How to watch, stream Pittsburgh Steelers game against the Carolina Panthers &nbsp;&nbsp; Mahoning Matters",
+   "source": "Mahoning Matters",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE55Mk5RMGtLUzlBRm5kaXNiWnBHOGJmd0FLSGZ5a1dmdF9sWjJwZWxoa3p4dHVYQldtZ2FQYzlhbWJ3cmcyaDgtam9YNGdicERsVTVuQ2tKZkYtY1gxRG1yZlNWUzZIMnh6RWxVQw?oc=5",
+   "time": "2026-12-26T16:55:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "3e2b8ae92784",
    "title": "Home Cookin\u2019: Pittsburgh Has Chance To Finish 2026 With Rare Accomplishment - Steelers Depot",
@@ -21,6 +120,17 @@
    "summary": "Steelers may not be able to afford to fire Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLU1VYnd3VmExemtfRVFnWVpvX3dEbU9paWl4QmFKOGppRWtrYUdzbno0cVVmUC00VldLNjFQV3VTcElwRmZnZTBQeTVMakdyaTBuRXVYSjJ2Y1hoVFp6Y2ZSVF8yR01HXzVkSWdHVTA5T0tISlN5SlZlTHUzNEdCdXIyZExwemk3?oc=5",
+   "time": "2026-12-26T16:10:49+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "41b1a5634cda",
+   "title": "Steelers may not be able to afford to fire Mike McCarthy - Behind the Steel Curtain",
+   "summary": "Steelers may not be able to afford to fire Mike McCarthy &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPeFZySU5rVGRtMU8zUlppV1hvN2ZTQXZSTjdFckQ4OWZ5a3FtTmhzVDdmaXZXRFF0c052cjJWbG9NVERKdEZPY0Q3TmZUT0x5RW11OEppU0g1aGg4SnhwZF9iTXMwLUp2YjJrN1ZSTVVUS0VwNDRXazdKUV83X3UzcEVsVklMUnVLaHZ2LXJvMHlQcXBxV1Fyb2FVQ285ZmpjaEdkeTU5Z2RmTjhkRTZxWURwTDNJeXFzMjV5R3NFQXJLYmJ2?oc=5",
    "time": "2026-12-26T16:10:49+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -99,6 +209,17 @@
    "source": "Sports Illustrated",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdFJPYlVERHRkQURsaWhtYUJmMU1CNWtfMFhlLUlUdzB3TEluTC0tclJZRmc5RDlQUExaRTJJbEdCejQ4akRyczlqWmZoZjBGYjJNeWpLU3I1WlV0dW1mYWVWa1VBWTdZUmhSXy1wNDNZLVRtZFdQM2ltMFpwbVpyZlZFNXV4b0pmY29EbXBEVzlsODJkLTdyUzFiemFGd0U?oc=5",
    "time": "2026-12-26T15:33:03+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0dd946f1b7c7",
+   "title": "Mel Blount says Will Howard getting Steelers QB1 shot is well-deserved - Yahoo",
+   "summary": "Mel Blount says Will Howard getting Steelers QB1 shot is well-deserved &nbsp;&nbsp; Yahoo",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRFFfdGoxRGo5R0tWWmloVlJkZ3ROM3VQYk0tN3RiWXhVekFaZHozTkJaSUFOcjRyM28yaHh3YW9EdmQxYkYwMGhiSGExTFBPV3NucW1YX2lQMkk2cndnMXN1Ti1weklXYWdDSVZKQnNQWkpkeEtJWnE2c1RFNVlQVFh6c1o?oc=5",
+   "time": "2026-12-26T15:30:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -219,6 +340,17 @@
    "summary": "Steelers Players May Not Be All-In on Mike McCarthy, but They Could Make the Playoffs Anyway &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSlRPd0lkRkVKdmNnVENkUllTREFDM25JZDdKT2FFMFRxM3Vlcm9DRkEyTTMyRFZLWW5vSl81dWFPZTItc1NnR1BXdU5fb21zMXBiLWlGYjdSdDFGX3Fjb19oVWQ0VG9GeEdzbGx2ZERHeVdXYXAzTFczVExNZXduMlVLZ3BkMHZKVVVnMUxJZWYtVUFVYjd6cEVHWkh3ZjFJRkZSMndqNDhaY2c3b1BiQWdnRXNPMmMybkJkNg?oc=5",
+   "time": "2026-12-26T14:00:00+00:00",
+   "cat": "Players",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "94fcae2df445",
+   "title": "Steelers Players May Not Be All-In on Mike McCarthy, but They Could Make the Playoffs Anyway - Yahoo Sports",
+   "summary": "Steelers Players May Not Be All-In on Mike McCarthy, but They Could Make the Playoffs Anyway &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQX25WcTMtbTFWeFlUeEllaGdKempBTWdRQlpSdFF3UExTMHZYem1DZ3dHX1JJMFYyV0tIdzh4UWVBUjVCaW41emItNl9ReVRMVUpYR2thQlRNeERpMDlWX2VlRU9jaW5SNV94cER5YjFWNkdnc1pLY2NSSWZlLWFuWXh1MkhTbXpJY1E?oc=5",
    "time": "2026-12-26T14:00:00+00:00",
    "cat": "Players",
    "verification": "Rumor",
@@ -407,6 +539,28 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORWkxMHJpVkF2c3dfM0Vpbms3QzY5cUZJeVoxb2lmZ0lXNTJoLUpaTEFBWUZPTU5QTkN1SzdacGE0UF9FUmgwMzRKcTg0Mkd6Tjh6aHpRcWtzZjM1ejVZZ3JTSm02bnUycnRFX0s1WGZKbXlhUG5hTDVjSjZIMm45WTd2ejV6S09fMnNtRGFTSQ?oc=5",
    "time": "2026-12-26T12:20:17+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0ee4069567c3",
+   "title": "Key matchups for Panthers vs. Steelers in Week 16 - Myrtle Beach Sun News",
+   "summary": "Key matchups for Panthers vs. Steelers in Week 16 &nbsp;&nbsp; Myrtle Beach Sun News",
+   "source": "Myrtle Beach Sun News",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9BNjBRNll2UHo2aVBHMjNXVm9mTU94dmVKRnhfRDllWkN2WWJkN2tsNm82dDZkakZEQXFHNENzUkJuYmhlZzgwWEN4a0N4clFpX2VzaXQ1YUVLVU55cEhyS254Ni1UR21ueW92ZkFnQQ?oc=5",
+   "time": "2026-12-26T12:20:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a6369a5fe857",
+   "title": "Key matchups for Panthers vs. Steelers in Week 16 - Charlotte Observer",
+   "summary": "Key matchups for Panthers vs. Steelers in Week 16 &nbsp;&nbsp; Charlotte Observer",
+   "source": "Charlotte Observer",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1naW0yc1lEaF9yd2k5WXc0bXNmbWtucFJXTHQ4eGxFbXoweXdzM3cwcWRVOVNEN21DU19KbGxZMHBFbWRLNXV6d2RYZWlIcTZsTE5Nd0JhQmg5M19WZXdtYkMzeHltaDRyVnZTVXc2QQ?oc=5",
+   "time": "2026-12-26T12:20:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
@@ -2047,160 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbkRKSWxUZThZZVh3bzJtd3djQ3ctellUZ0JKajByTlZKdFFZV2dYWmtxOWx6S0dmX1p0dmpJT1lnT3ZjUkh1c3RJN2FiYkl6dkMzTGtvU09NdWdjam5feEFncVVsYjBEbjdkT3dsMURsOVdiSzkteUxSR1c1cFhCZXo0OXVlVzRqX2w1VlYybndYY2NhZjZv?oc=5",
    "time": "2026-12-25T12:02:06+00:00",
    "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "44bdbe3509a7",
-   "title": "Steelers share plenty of holiday happiness - Steelers.com",
-   "summary": "Steelers share plenty of holiday happiness &nbsp;&nbsp; Steelers.com",
-   "source": "Steelers.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE4yeHNrUHRjMmpjZTFRSDJoNlQtTUJzWjhOSE9NelZlNE5iY0U0SWFoQVF1aUZMZW1hdklwYVN5X1h0NnI2V1hyU3AwSVFqWkdQQUtQQmxmWDRxeGJpUzVWaTI3UWJCQWtTVFhVRmJJWDBQbXpFQ190ank5cVk?oc=5",
-   "time": "2026-12-25T12:01:26+00:00",
-   "cat": "NFL News",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "b2fd5f1ffa0e",
-   "title": "4 players (and one coach) on the Steelers' naughty list for the 2026 season - Yahoo Sports",
-   "summary": "4 players (and one coach) on the Steelers' naughty list for the 2026 season &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNMmZmVlVkNnNiN1llZ1JNTFpYVDdwSHV3VjlVUTRpM0tjQUNiY3lGTXdES2p3MVJteHVlWl9JX0dLcU9mTy0wbmdMZS1nVkJ3T3JZdmhiX25oVnhjMTZlQ2hBajhZZmcta245VlVRNVhGSGNjTkFYWjNrOXV1SnNjYUpnajJrem9Q?oc=5",
-   "time": "2026-12-25T12:00:07+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "0b58f2f21b0f",
-   "title": "4 players (and one coach) on the Steelers' naughty list for the 2026 season - Still Curtain",
-   "summary": "4 players (and one coach) on the Steelers' naughty list for the 2026 season &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVGJlVTNReTFlQ0VxcHh2Tkc1V09TMFJtWi1Dc1ZfdVZIOE9LNjg5NHp6SFhlMmFNMWd0dno1NFhwMkhkMmZzSWptR2xpRWhfYmJOVERlbmMzRkxVSWk4ckpaSUs1YWhUc0NvYmdzbFRmcGRVSEhyT3pTXzM3UXotMVlpczJwRlhYT0N3STJqRzhFYXJjZ01tNGxhenFBQ0Rkdnc?oc=5",
-   "time": "2026-12-25T12:00:03+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "2b6561efba6c",
-   "title": "Best Gift Steelers Can Receive This Christmas - Sports Illustrated",
-   "summary": "Best Gift Steelers Can Receive This Christmas &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZWttdktSQ01vMk9oZXRrcjFJN0NvY3k2ZU4ydnRsUGpDczUydjZ3WDdsdjJIaXdtZFQ2eVZVeFQyd3YyVXd6Nm5JWk13Y3RhZHp4dk0tT3FFc24zM3dWcUYyY1JzQWowNkhqRlB1Q3AybXAwT3ZyaEl4ZWtrekludTd0YVhROUxtUlZDdks3bXpmdw?oc=5",
-   "time": "2026-12-25T12:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c90fa34ae4f6",
-   "title": "Stephen A. Smith wants the Steelers out of the playoff picture, then picks the Browns and Patriots to take their spot: 'It is not good enough' - Yahoo Sports",
-   "summary": "Stephen A. Smith wants the Steelers out of the playoff picture, then picks the Browns and Patriots to take their spot: 'It is not good enough' &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQc2dTRGVfa3ZwN3l3T3oyUHpyX29UM1ZfSVpkOXpkXzFTOEtNc0Z6NlZ6eURqYk50TmFXY0wySk1LMDBYSFJERVNBYWRpM1g0cnR6alZ6Tl9kTmRUOU16TnlKOW9DbndxMDBmWjZ6V0wxM1o5TS1XeGZvTG9LblRuZkVoYjFWZWJ0U25sVUdoMkJjM3c?oc=5",
-   "time": "2026-12-25T12:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "44555707a752",
-   "title": "Stephen A. Smith wants the Steelers out of the playoff picture, then picks the Browns and Patriots to take their spot: 'It is not good enough' - Operation Sports",
-   "summary": "Stephen A. Smith wants the Steelers out of the playoff picture, then picks the Browns and Patriots to take their spot: 'It is not good enough' &nbsp;&nbsp; Operation Sports",
-   "source": "Operation Sports",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPU3ZyNDdRVE1rM2E3RVNQcGQ2OVdORThtLUJIS3NCVmV4dmNuOGk2TzRjZFU4S01qZGRDeW9Kby05MWMxZUVjQTJGVVJQV0FiN3VaSHdzbWQtaUpnVU5rcHBvV0hrMl9DQ0xRYmU0SmhPWUpYeGdfaFhTZlFZSFBnZGVha1VnNUxfZ21zdHg1Ujhtc2VXZ3Q3bE5rNERiREI3TFEzcnQ0N1JuSmpfTkdhdEtMVnBHZzVwMHF6R253X3lRTGZJVUFBeVJ2YXJ4ZGV1ZmJUSEdYNVpVRC1BLUNvaVphSWtkc2RUUm02VENlc2x5dUNuMTNVUnVyUERQRDg?oc=5",
-   "time": "2026-12-25T12:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d934c15da6da",
-   "title": "Joe Banner Ties Steelers HC Mike McCarthy's Trouble to Dallas and Faults Jerry Jones' View of Coaching - Pro Football Network",
-   "summary": "Joe Banner Ties Steelers HC Mike McCarthy's Trouble to Dallas and Faults Jerry Jones' View of Coaching &nbsp;&nbsp; Pro Football Network",
-   "source": "Pro Football Network",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMWxPSXRUZ0g2Uy15dFgwZFRLc0RfTUN4T1JKbGF2UW5JUzZkZmtoVUJoX2xuOVdodnhFYUhfNE1KUmtJeUVxTHhFc2xqMy0wY3BWSW0zUF81X2lrQk44dkxpcGl2enZFbXVmbkhNcEV3d3hKY1pKeDBBb0lPTHpocktnRWVMdmdrbnVZWTFzbmIxNHJ3QTg1VW41VFdNd2xnZFlLaw?oc=5",
-   "time": "2026-12-25T11:39:36+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "f4e7656c59a1",
-   "title": "Scouting the Panthers: In 1-sided series, Steelers haven\u2019t lost to Carolina in 3 decades - TribLIVE.com",
-   "summary": "Scouting the Panthers: In 1-sided series, Steelers haven\u2019t lost to Carolina in 3 decades &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9hNzFoVnZHUTQ0MFdWNTlGQ09JVHduZXpiQkNUdUY5SlEzZ2JVcFFmalMzTTlPcVNJanJyVmx0OF8xRElENEczWG9kM1ZwT1lQNGo1c0hR?oc=5",
-   "time": "2026-12-25T11:39:08+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cc724e16f328",
-   "title": "Steelers 4 Downs: Rare undefeated home season on the line vs. Panthers - TribLIVE.com",
-   "summary": "Steelers 4 Downs: Rare undefeated home season on the line vs. Panthers &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQMGpFVGZQZGNJMmw1V09wckpPS2hpaU5keEZRaGNtNTkzeC1rMEl4UTlOTmFZY2VVcVZJejZZYUpzd1J6THV6eUtxQXhsRzJYTXNMVnB4QUtLc3I5b21BVXdWaS1Ma2RYZzVJcWxsaTU1V19FeUxsamRrcGg5ekpqZGtCR1E5VzdEZF82V1d1WVBUX0NSM1AyWHlEblNCQQ?oc=5",
-   "time": "2026-12-25T11:34:14+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d6db040e029e",
-   "title": "'Readiness Is A Loaded Word': Will Howard Knows What He Doesn't Know Heading Into Debut - Steelers Depot",
-   "summary": "'Readiness Is A Loaded Word': Will Howard Knows What He Doesn't Know Heading Into Debut &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNR3Q1bkdDc2F6LXJEVGZIekQ0QW43T01CMFoxdzlPdzdLZkwtbmFaRm5nYm93ZE1wVG5GX3hfa1RqcVpfTkVQYWR5N3YtZWxQVklZX1pqTm1hLTEzWGwwNlpadGtVZm14TjRBakktMlpadTVqS2ZpMzl3RUphandsZzBONnlRSFk3WmprdHdPMzc4RHVPbHh4ZTdoM0tTaEVBMXJWbTdJSDdiT0Z0QWdDUWp6cDllTHNCbkE?oc=5",
-   "time": "2026-12-25T11:24:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9562130a24e3",
-   "title": "Scouting the Panthers: In 1-sided series, Steelers haven\u2019t lost to Carolina in 3 decades - TribLIVE.com",
-   "summary": "Scouting the Panthers: In 1-sided series, Steelers haven\u2019t lost to Carolina in 3 decades &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQeHZCbG14Slc3T0JuYlprakZEMWxOYXc4UlFpUUhPZ3AybXkzbGtlZ3BHczV1ZWs5MGNUX2EtVnhkQnpPVFZXMWUxbk1hSmE2U1NUaEc0SUxhYmk3MEoyOGM0bWE3ZHpDbmdCZEViR21idHlLeWZKbXlUN3RRNkdXWmdIUTJER0pxWW5yZDVQeTZmSWtkZkowMi1KLUF4Q0p2eEVrM3ZFSGdTTjJZRGtTVWNmWnk?oc=5",
-   "time": "2026-12-25T11:20:05+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2f8203f08888",
-   "title": "Pat McAfee weighs in on whether Steelers would fire Mike McCarthy - Yahoo Sports",
-   "summary": "Pat McAfee weighs in on whether Steelers would fire Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDEySFhwMm9EMG43SU83b1hxTmJYR2lINEl6a3l2ZC1XNEpCRjNfWEtlS1FhSjAwUXNlamY2ME96WkNKYWFLZU5NQnNtY2s1YjI4UHJQUVVIa0RHeE9HQm1QR3FoZEpkRV9pc0hkOUJ0SEE3WnY1ZnQtdjZxWmtiMGd2V0ZWM2x1TVJBSWpHM3o?oc=5",
-   "time": "2026-12-25T11:04:15+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0b14203c82ff",
-   "title": "Buyout complicates potential coaching change in Pittsburgh",
-   "summary": "For the first time in the modern era of the NFL, the Steelers face the prospect of owing a coach millions.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/buyout-complicates-potential-coaching-change-in-pittsburgh",
-   "time": "2026-12-25T10:56:08-05:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "446e9d832a21",
-   "title": "Rapport Will Howard Has With DK Metcalf And Top Targets \u2018A Fair Question\u2019, Steelers Admit - Steelers Depot",
-   "summary": "Rapport Will Howard Has With DK Metcalf And Top Targets \u2018A Fair Question\u2019, Steelers Admit &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUR2X25tOHlCYXZUcWZnY0tSRGZFdUtGR0NWZEIwa1lCcFZaS1FlbnRScUhISmFrNkxGcEpwS3ZCUnlHVlUyRWc1d1hCa2lLSDI5SE40Y2xPOFg1NkRsTVNFRUVQdjZqT3h3WHZ4U2pJajd0M2g3VjdTcEtpZHdfTHVZUUhUZDhERlkxOVRVNVhWVVBKMXFTc01OQ2VySmJrM2ZjZHQzRXVZeE1DeUg4MUtHLUwxcnVaUWpOWjd3?oc=5",
-   "time": "2026-12-25T10:44:01+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
