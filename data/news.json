@@ -1,7 +1,75 @@
 {
- "updated": "2026-12-26T22:37:35.031361+00:00",
- "errors": [],
+ "updated": "2026-12-26T23:35:46.920184+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "02502b53b925",
+   "title": "Pittsburgh Steelers rule out five players, get good news on two stars - PennLive.com",
+   "summary": "Pittsburgh Steelers rule out five players, get good news on two stars &nbsp;&nbsp; PennLive.com",
+   "source": "PennLive.com",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNR1ZBamJXVjlmSXZpaFJfQkpCNlFuS2dwZTZBcGtmM2RxUDc0RGxlX0tDaEVIUWhaVk5CUGw4czF5X3drcG1wby1tQUluSTY2YnFiWlphU2VEcmtnM0JxOXRxWUlqdVd6Tk1CRXRwSVVWaTI4WExoUktxVGRiR3ozdnVaYzNRY25MbHRyZGdYbW1hNzljU1ZzQ3kwRmp4Mk5QT2tUTHh5SF95QjVMd3JxWGpocGxxdw?oc=5",
+   "time": "2026-12-26T23:22:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9d3be67f70f3",
+   "title": "Live Shot of Steelers: Pregame vs. Panthers - BVM Sports",
+   "summary": "Live Shot of Steelers: Pregame vs. Panthers &nbsp;&nbsp; BVM Sports",
+   "source": "BVM Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUkwzVWdfd2dQNFR4bUxlRmdyQ2EwRmtUN0J4ZGI1bXItRnFzSGF6d2g5OGVMRjZ5N055aWZ3RmhKdTVvQ2ZEaFJ2cWx2T25aRXdjUGQyMndnMUxYaXZDVUVWOU5Ud1RXOTExc1Z6aFU0T184Unk5ZDU0OWpsdExjXw?oc=5",
+   "time": "2026-12-26T23:13:25+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e57720614894",
+   "title": "Former Bucs QB Lands With Steelers, Elevated to Active Roster - roundtable.io",
+   "summary": "Former Bucs QB Lands With Steelers, Elevated to Active Roster &nbsp;&nbsp; roundtable.io",
+   "source": "roundtable.io",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnZET2h6NWNESmhUYkJXNGRkQkZ4bXhwTkFiTW1nWDF6MzFMc1FybzNBM1g4R0NmWi1IM1ktWVhwSUstQ2RsV2JDVWVaZWtSWEZwTE04cFdEcDJmdmNHbFprVjBZSnJvT2x1VlZpZ0Jwc2lWeWw3T3B1V1gzZDh6RUtteDN2SE0wbHZoWld2bnI2Nl84R3dVRnJSTzlOTXB4LTJFVWVwejRRQQ?oc=5",
+   "time": "2026-12-26T22:55:48+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8db8483c2e89",
+   "title": "Steelers Week 16 injury report: Pat Freiermuth out, Nick Herbig in vs. Panthers - Still Curtain",
+   "summary": "Steelers Week 16 injury report: Pat Freiermuth out, Nick Herbig in vs. Panthers &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdDA0UkJKaW81QV8tWWxmQVJCeGVxbnd3ZFhIT19EdVFyMFl6cHByenN3UjdiRk41OWtUeF9aVDUzOUtkdG1pZVdNRUxjZ1d4ejhGMllJRWVGbWZGRko0elhZdUdZSlZpYWlKUVl0NFlHald1VW5TclN2QWFsejJPTzBSY0czdTBmT2psUGVzT2ZBeUNxS0dXQUlKWDZ4amlQYzVENDZhZw?oc=5",
+   "time": "2026-12-26T22:49:55+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "86a8a4274215",
+   "title": "Pittsburgh Steelers get bad news on injured star tight end - PennLive.com",
+   "summary": "Pittsburgh Steelers get bad news on injured star tight end &nbsp;&nbsp; PennLive.com",
+   "source": "PennLive.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOcWJCczhmRGVENDRISVlDT1drelFnNEEwUUJxb0Y0XzhRdUhPMHJUWW8xMmE1ZV9WX1lpSWp3LTFremxJaHZxakFURlBBR3BXZ00xX3MwUEE3V0ZHRWpKTGM1SmtoZ2ZjN25RSHN6R2xmeF8wT3Q3dEY2VXBnNXR5MTZ3QmxmZU9Oa0FUZ0JlWkpDYlREZHJOVnBGQVNRaEk4ZGNUVmxOUDg?oc=5",
+   "time": "2026-12-26T22:42:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "381d797fddda",
+   "title": "\u201cThat\u2019s Putting a Lot of Pressure on Your Defense\u201d: Eagles Legend Raises Concerns on Steelers\u2019 Playoff Hopes as Will Howard Prepares for First NFL Start - Yahoo Sports",
+   "summary": "\u201cThat\u2019s Putting a Lot of Pressure on Your Defense\u201d: Eagles Legend Raises Concerns on Steelers\u2019 Playoff Hopes as Will Howard Prepares for First NFL Start &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNN2xPTEZXVVE2TTluOTJwUUpFcFYwUi00TlRUM0hxTzNtckNqSFFRVENDRkNUdUtuekpMcHVqOVZCUlFObWJHSGNTZk5zdjRyUkdLci0tZDluN19Da1RkYlJvN2JhNTJaT2JGMGItSnNZVk1kbEE4M3dJN2hKRmkzenBQdVo5azVWVTdtN1hfWnRWZw?oc=5",
+   "time": "2026-12-26T22:32:30+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "f0f317d4d12d",
    "title": "Steelers add QB insurance to roster ahead of Will Howard's first career start - The Big Lead",
@@ -9,6 +77,17 @@
    "source": "The Big Lead",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9NZ2hUdFVHYUMtTkdvNU1WbFhSY01NLWxjU21yN09KNmZwQmMzM214cmhQcl9SOFFZcTFSRWZZeV95LWxkeEp5cW4tdHlJWTljSnBzVDg1TlhxVjJZUGl4S2hndnJwckJiUlE2R0JDMGVoZw?oc=5",
    "time": "2026-12-26T22:26:23+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "960157e69c99",
+   "title": "Steelers add QB insurance ahead of Will Howard\u2019s first career start - Yahoo Sports",
+   "summary": "Steelers add QB insurance ahead of Will Howard\u2019s first career start &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNakdqeDU4X051ajJzME1ydkt0N25teWFMbVNya0dDVzF3aDUyci13VUJkUFBTTmxvUGhLaEFuRm9DUmFzS01QNE5RdnkxbFhJMFVnbFR1NHhwMmViSVV4bzgzRjVPRlg4QkhyZVpvVW5RZW1iejBEQ2I2NVZTcjZjZG1Ccm02VTEtUmpXcA?oc=5",
+   "time": "2026-12-26T22:25:31+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -32,6 +111,17 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRXJxRjlBdXpFekhUM0RlbWNoYXAyZmVlbEdjdFFkQ2VaZFp4eEl0MV82eW9LSUV4eF94b1lfLTR3T3FOODdJZ2U0TkpxUEVEdTFEWUhmQ3dDTXVZX3Z0RnFzM0d1SUlwNXB4bGp5WFh0ckxfODk4MnViRjhmbTVhbUd3dWYtTm4weDgyQ2toWko0UU1SNzVIaExUdkxfbnpXeFN6M01QTEdKeWJNLVE?oc=5",
    "time": "2026-12-26T22:20:35+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "90456383b9e0",
+   "title": "Steelers Elevate Cooper Rush Amid Multiple Week 16 Roster Moves - roundtable.io",
+   "summary": "Steelers Elevate Cooper Rush Amid Multiple Week 16 Roster Moves &nbsp;&nbsp; roundtable.io",
+   "source": "roundtable.io",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPT0lQX3BLOVhsVUZSYkVzbXZuM1h4Vm1NZVREdkNHcjMzakNYSS1nMzdjMnpWZEQyalpjZUkyV0l2aGJ2RENxR0RIcjdweWVMUXB4ek1ncjQ2eVhNUWg1ZUFvQU5OT0FZY3otd0NlNTlRblluc2k5bl93akVpckhjNEx1b0xuM3JzSzFJRFd5RXJoMjlnOGVKQ3NJRlRMRkk0QU9VS3hRZ3JPSVhsSWgw?oc=5",
+   "time": "2026-12-26T22:05:04+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -164,6 +254,17 @@
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQU1RjVnpLZ05lVFotTVpydUtYekliYWlGaEp6OUZ1WXhGQTJ6X2QyYmFVY0RBYS1hR2xrN0RWZWJ0N0g3aWVnaXZuS19Wd25XRTZ4Tmg0Z01NVExLV056aVBTeG9GMnpIeXBPMlJwd2pFU2VLTllOalA4bXk4X0o0SnoyYw?oc=5",
    "time": "2026-12-26T21:02:17+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0735f5cfbc92",
+   "title": "Watch Panthers vs Steelers Live: Streaming, TV, Start Time (Dec 27, 2026) - NFL Week 16 - FOX One",
+   "summary": "Watch Panthers vs Steelers Live: Streaming, TV, Start Time (Dec 27, 2026) - NFL Week 16 &nbsp;&nbsp; FOX One",
+   "source": "FOX One",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaF9JaGlYMTlabDdtRDg1UE40SUNYc0tPSWYwbXZJb19FNE1YRVVMMU00RkR3eTBidG1WS1dlNXh1ZUx3SkxkMlQ1alpQREM0MEJydG9ZOThmWDZBeVg1Z1R4N2RkZW9XN0Jpa2h0MXYyY2JRLWdiXzQ3ZjZGMWtUQzdLV00?oc=5",
+   "time": "2026-12-26T20:59:45+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -487,6 +588,17 @@
    "importance": "med"
   },
   {
+   "id": "8bda49499e21",
+   "title": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries - The Killeen Daily Herald",
+   "summary": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries &nbsp;&nbsp; The Killeen Daily Herald",
+   "source": "The Killeen Daily Herald",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRGxGTkVPMDUyMERZVmdvQ0NLUUNfNXlkZEdBc05RZklPUkVNc2NfRkZkWGpFbjJ4Z3ROVm5pbjA5Sm5jVTBYZy16LWpJRHpqeHJldTI4bmtXcjctT1FVUUJwNnpCMThxZnRRT0dRUU5vZXVNRzBsREtWb0VGd3VSWGQwbmgwaS1kaFB6SkR5aHY5MVNEelEwYnBOMnp2bXJkVGt6Q3RsOXNhcWdxMGxSWVpTZ3lyLXVhN05kU0NYWGN5ZFFicXdQTG83a2xrRXVIXzRtczF5OVdNd2dvTGc4UHJXZGhfeWRuMy1YWUZGU1ZnZzVuaWxIUzV4Y3lxWnJldHZ4bEpWTQ?oc=5",
+   "time": "2026-12-26T18:55:05+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "4ebd0f6f03d0",
    "title": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries - Audacy",
    "summary": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries &nbsp;&nbsp; Audacy",
@@ -635,6 +747,17 @@
    "summary": "Steelers Thoughts Week 16: Pittsburgh Will Play Final Scheduled Home Game, Leaving Playoff Hopes to Road Finish &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObjIxSzlsSzB2NTNyWHRBTzB4NUdhd0phMWZjZ2FieEhydVVMbnNGekUtdVI2MldZb3dMal95TWlBcDVZQmNIOEVsdTV1Uk1tMGVKakc0am1NYzFsZ29CZVJfeWc2UG5SMjl4ZmFsQzNDWEU1UHBTRkpxc0taWXB4V09QM0FZeTlscjA5TzM0VWdzdUxJdEoyVTJhcWpiei1PUTFLajYyRWpEQ2ZmQ1VUY3YzNE5jNjlfa1FDcjlYWnBLdnpuSG45U0ZUSE16WVcxcnBBVw?oc=5",
+   "time": "2026-12-26T18:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "131414c10ff2",
+   "title": "Steelers Thoughts Week 16: Pittsburgh Will Play Final Scheduled Home Game, Leaving Playoff Hopes to Road Finish - Yahoo Sports",
+   "summary": "Steelers Thoughts Week 16: Pittsburgh Will Play Final Scheduled Home Game, Leaving Playoff Hopes to Road Finish &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOOTNzeXZtWGZsUmFDbnVRcjlWTTd2am9uMkI1SklzNkRobXA4dlRwazd2ZXNVbVV5Yk9PZmtfdEotRDlBY3JOLXlVdS04MlZlYVhzRWpLZDJPVDQzUXV5RjRiMTViXzlrakFNTXZZS0FNN3lnX2VhQ2VCWUJOTTZ6Y1pkRGZMdjdZT2VCRldXbjRKS3c?oc=5",
    "time": "2026-12-26T18:00:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
@@ -2080,127 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "98a3a1b29fcb",
-   "title": "Steelers won\u2019t place Rudolph on injured reserve - NBC Sports",
-   "summary": "Steelers won\u2019t place Rudolph on injured reserve &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd2hHb1gwMGl4Z0tyTGdDZlJtT0ZMSUx4UTFLVVA2OEpKek9TRzRwTkFicTVBeWRlV1pFU29Fai1wUW5NM09LMTJWbHdKOGJZY2NjSG1HQXpfVTJSN2xXVFZPazQtNEI5UEJDd2RFT1J6ZHkwVUxGbHFKa0FDX1Zpbl93YU4zcW9DdmM1bm1MeWFYeFpsSHBaaEtxOUtaSzViWi1wUUE3NHRxSlYtSkQzdTZR?oc=5",
-   "time": "2026-12-25T23:14:47+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "63b52d314caa",
-   "title": "How The National Media Is Picking Steelers Vs Panthers - Steelers Depot",
-   "summary": "How The National Media Is Picking Steelers Vs Panthers &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2I5eUROYUNvREx5RVRwZFF6RmRhZkd1UTFiZUw2OUVTUWE1X0dtb0hKT1RkOF85OVVMSW9lUVYyQVVnNm9OQ2FrRXVpelhfbXVUUUhteEpISzFOajc2LWgxWVZkcjM1Z2VQU1N2dUN3UTd5UmMxcUZPakdKcjR3TV9Vc0habEp2d2xDZG05V2RlNEU?oc=5",
-   "time": "2026-12-25T23:04:14+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ed8830eefb5e",
-   "title": "What's the best Pittsburgh Steelers gift you've ever received? - Steel Curtain Network",
-   "summary": "What's the best Pittsburgh Steelers gift you've ever received? &nbsp;&nbsp; Steel Curtain Network",
-   "source": "Steel Curtain Network",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOc0s0c1hoTVctbGZYdWE1TldtS1BmSFdkM0ZrUmFRY3RwVGNURGdUMUItRGZ0S0V3OUNtbTg1Y0xYQnRCaU9NTzlsRGpDVTM1Q1VXbG93ZEo3OWZwQm5nbndmMHlkRVN6a1F4UWdlajRQZzVBVDVBSW5EQ3R0QWtYVlZ2VHFqZTNBTFRVcVlLZ05VRk42cjBpbkNMODBCV3JidHVDQw?oc=5",
-   "time": "2026-12-25T23:01:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "65413bd17a07",
-   "title": "Steelers QB Will Howard makes bold claim about improved arm strength - Yahoo Sports",
-   "summary": "Steelers QB Will Howard makes bold claim about improved arm strength &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWRiTnZBVGxuQ3ZLVDRUT1ZSUjVDOU9Zb1hxMHpiUjR1S0ctQ25kak1HRnR5bHh5OFlhaDhYaXFsRGlaV0thNmo5eWpwbW5ad3k3bklvUGlsck84aWJLWWx4QW4zN3F2UnN5VEJ1a3JQWEE4Wlk4Vy1NWHFUNjQwT01LZ1ItSEJFa2c?oc=5",
-   "time": "2026-12-25T23:00:44+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "80fa2d6b944b",
-   "title": "Top Matchups for Steelers in Week 16 vs. Panthers - Athlon Sports",
-   "summary": "Top Matchups for Steelers in Week 16 vs. Panthers &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORHFtaGdsbXdPbTNYeEdodnpfaHNva3NTS29EWkI2QlFOa19LMTFBdEVoYkFBRjRSZUg4bER3SnRnR3JOTmVoRkZabjU3S181MUpaNEZJM1ZmR2dacDd2aGNGZVByZmZTTUlNLXEzbWdPRnliNzV3WWVDYUR2eGxKTjhZUQ?oc=5",
-   "time": "2026-12-25T23:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "50cd904661a3",
-   "title": "Steelers-Panthers preview: What to expect from Carolina\u2019s offense, defense in Week 16 - Behind the Steel Curtain",
-   "summary": "Steelers-Panthers preview: What to expect from Carolina\u2019s offense, defense in Week 16 &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOR3J4YmVPT0tTRFdXd18xcU9oU1dWeHg5NjZ1VTNPbU1aWFJuYVRHRldOTUJndzJ3bUFEc0k5YjVJZ1I0b3lJSGtNXzZPUWxWZ2NsSlZDYllWMldUSDc4bXQ2NnotaUNQYzFwQ2Zha1lyZUZnelY1QlFCQlBETWVibGpxOG9WMDlybExEWl90XzdJcGhqZVpsajdBMGF1VDN0YVFHSDlkbElmejN1cEFWR28tRVlxR2Q3VXhXUWZZX2lzWXJ2U3YtajdyTzJVdkZIcGhPM1MyUVRKVnhObmg5Y0tDQnRmWXMyRTJWSlBybV9mRzdJS0RPNzZPVW5vekJxTWZfZm5EeFltOVd4SzZIbHJOT2xQdUJQdDZuNEExSXJ4UEMzYkx3?oc=5",
-   "time": "2026-12-25T22:57:16+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fef529cf552e",
-   "title": "Panthers Week 16 injury report: Statuses of top receivers in question vs. Steelers - Panthers Wire",
-   "summary": "Panthers Week 16 injury report: Statuses of top receivers in question vs. Steelers &nbsp;&nbsp; Panthers Wire",
-   "source": "Panthers Wire",
-   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVFNsLXZjekFtQTdPckl5blRUaFdOR3NZVzNBLUhRMVc3a0VZdUktcGxoNHlRZTl5NXBpZWxhUVlhTTRlVDRkX1pfem1FNW1zTUR2QTFOUFlMV3c4N3dhWktzQW0zbFZ4VVlQVkk2QXNManRqLXJoelhiNnJvSFZMMzJQQjJQNGN1a0c2dEplY1JjSTdsM0lvS1pxVzhWSWp2MXlQcThLeEpQT2RTQzZVdzFHQnZPMFh4QXRqM0IzVkg?oc=5",
-   "time": "2026-12-25T22:57:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "e3e9345e3346",
-   "title": "Week 16 Weekend: Steelers Friday Night Five Questions - Steelers Depot",
-   "summary": "Week 16 Weekend: Steelers Friday Night Five Questions &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTTU1RV9tamY1bTdxamlmbDFKdjVGLTM4ZW1fRkdyUHlfS293Y0RzVDZ6VXkyMnpBOXlNUjdWdDdaSzR1SUtVR0p6Ym5XT19XNm9QSktGMHpiWHdqd1lMdDQ2aEtPYkRTbmhhWmNUelZ3RDFnT1ZLakI2Wmw5UFduTjdfYk1pdEw4ZGJuRG00azFud0E?oc=5",
-   "time": "2026-12-25T22:49:12+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "eeeaec4c86a7",
-   "title": "Pittsburgh Steelers vs Carolina Panthers GameDay Preview - NGSC Sports -",
-   "summary": "Pittsburgh Steelers vs Carolina Panthers GameDay Preview &nbsp;&nbsp; NGSC Sports -",
-   "source": "NGSC Sports -",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNTDlVZXFWakp3c2s1ZlFxdERlamNVaVJCNlRNQnViY2pKSDJiR3lTcmdxQVNra29Ta2xRczFwNHloZVdkVm1IUmNlbE5qdUJPZkxYRkNCcTFUU0dKbDZSczB0VFFVOWlBMjFPekNKZEt1d1N5TUJ1OGVkREtIUFFVY1M5a1JRWUE?oc=5",
-   "time": "2026-12-25T22:40:48+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c58ad393e09e",
-   "title": "Panthers vs. Steelers Week 16 Predictions, Odds and Stats - NewsBreak: Local News & Alerts",
-   "summary": "Panthers vs. Steelers Week 16 Predictions, Odds and Stats &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVjVGdGdyam5YbjAwNmRqMzhzN2hSRlVRN2tGT2JsVFI0TEpwZktnTkVYWW15NTV2UWNKZHhQZmUxT1NCM1ZiMndJcHNVaTRoT0l6ZERPLVhzbDVUbnpweVJnWTV3ZDJNT1Zja3IzVlNJUkp4LUkxZFlQM2szdWZ3WEhEcGhxMXNfOGxvVEFxYjJrOXlMZlkyYVhOTkR3a3d3LUFOQ0hzM2U3VmhMYnV4LXFpNzVwUHRIMUE?oc=5",
-   "time": "2026-12-25T22:40:43+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "32c3c4fb6d4e",
-   "title": "Steelers list Chris Boswell, Pat Freiermuth as questionable - NBC Sports",
-   "summary": "Steelers list Chris Boswell, Pat Freiermuth as questionable &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOTGljS0tfbVNOX01sSy1lY001T0xVSmNaYkFQcTVqS2V4VTFyTFh6RXdCazc5Rllfc1JTb21QZjg5MWtnY1J5eEVoMEVSMGs0Sm9JaWJ0SUl3aUFqc18ySmZnNjFuTFYwWnZVVVlCZlpyQ0VzNmxBT2d2Uk53cVZZTWFlMnRDQ0VWYUUxSHpwSk1oRHdfSVBId2JEV1AzNFBXX1QwWkVXNEV1bV9vRWxBLWNfVjZVUXl6S2RSWg?oc=5",
-   "time": "2026-12-25T22:20:58+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
   }
  ]
 }
