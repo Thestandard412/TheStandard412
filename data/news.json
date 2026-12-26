@@ -1,7 +1,64 @@
 {
- "updated": "2026-12-26T10:38:53.777152+00:00",
- "errors": [],
+ "updated": "2026-12-26T11:36:56.203682+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "1a6d27ae23d0",
+   "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh - Butler Eagle",
+   "summary": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh &nbsp;&nbsp; Butler Eagle",
+   "source": "Butler Eagle",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnl4dDZ6MzFVUkNsRE13VXRYMU5IQWFQN2xNQ05ienJOU1pZRnN1ZDZKVG80TzRKeklJcDJfb0I2QzFqRzNuSmFyOEtKUnZVRHhkdUtWaVdCVkxIblFRZ2gzbTNUVGlLeUxjWnV0NThfcWN0a0tqZjJmYUNjQ2ZJX09IcVJRT1RoTk1XSE5UOGFSUUNmVzI3U2c0UURZdmNEYmxCcVQwMXRTQ0p2WGVhWGYzVzhqVUNO?oc=5",
+   "time": "2026-12-26T11:30:39+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a5723cdcd53d",
+   "title": "Biggest storylines for Panthers vs. Steelers in Week 16 - Panthers Wire",
+   "summary": "Biggest storylines for Panthers vs. Steelers in Week 16 &nbsp;&nbsp; Panthers Wire",
+   "source": "Panthers Wire",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREpHZnNLWXFHcHBrbjE2bjM2Q0Jzc2tnVkJpVjA2bVB1Q2xMeXBXS29kaE83ZUF4S1QxZW5WRUFrWFlzUFdFNWxSaXF0OEJYblUtOUQ1d2dXNll0WEstbU82eGZ1bXY1WUlzbDF2ai16ZGM5VzV6dC00dnhQcTdwYzZneXQzVXBMdDNiRDZrWXBmTWRxTFpkb3BZR2lXNFcxd3ZBQnpFMEY4N0lYOEFOM01NUG00VzNGRmgwb1B2dEFHaXR1QndjQ1h5UVo4dw?oc=5",
+   "time": "2026-12-26T11:03:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f11c8262a3f6",
+   "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh - New Castle News",
+   "summary": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh &nbsp;&nbsp; New Castle News",
+   "source": "New Castle News",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbG9FNFMzT1NzVnZURUY2aDduX3VNX2pvRzZjTHNNY0t0RUdWTjNRbmRuWmpwNXJoVlMwR1JWblBvYk1EVkt5UUg2N2JWTVl0R0duLVNZUThjNTlUd3FqTjFNYWJfVExURVJtbFY3U2Q2THh2WE5tSnJMNEpuMDJXT2FSR25ndXYyNWQtN3Yxd3RYY01FOFhoVmpVRVh6YmthelY2cUZPTm5CNFlIcENJdFBrTjRQOEZlakZ1eUdnRFhLVWdLNDN4MG9CQ1dQMzJUb0t3V2tXczZEVkFJWWNRaDdFTmdLUzFOTTVvUU1CWVBFRWlBMUx4c2dFMl91VjNFckw4eV9pSERyXy14VkE?oc=5",
+   "time": "2026-12-26T11:00:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2ae4dcc11039",
+   "title": "Steelers receive good injury news on All-Pro kicker Chris Boswell - Carlisle Sentinel",
+   "summary": "Steelers receive good injury news on All-Pro kicker Chris Boswell &nbsp;&nbsp; Carlisle Sentinel",
+   "source": "Carlisle Sentinel",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2V3MHpFTHktbGlhbThUWENJWlhKbFZNQTRWV1h0RmFxZVFZQlRhTmVVZFF2a2tVNGJCMlBUSDl4VWJwNEs1LUFmNHhTQXNCUXEzLUFKTDNiT29adXRkRV9FQjRxMGNkNlcxLVhsNHRHOVRnbGlXVmRZMjVlT3NMOTVoempCWUl0MDFvNGpUVGRuWjdfMUR4NTRJN0c?oc=5",
+   "time": "2026-12-26T10:30:51+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "dfb4180f433e",
+   "title": "Trib sports writers recap 2026\u2019s top moments in Pittsburgh pro, college sports - TribLIVE.com",
+   "summary": "Trib sports writers recap 2026\u2019s top moments in Pittsburgh pro, college sports &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnNfNFdwN2NuZG5kVl9mUDRCWko5dUJuSUZjWXQ4SmluZjdGVk5uQlBKQVZ4LTdBeENYNTlPUzFRd2k1a0RuUWh0cFJaWUVicGx4Sng0QlZoZWhPQWhKaF83d0owNU05Y0MyWEZwTzhwLU9ob21fdFRnWDdsNlMyU3k1YzMzdFE1NGpUdEVtUTZrU005aUxuTW1zRGFlLUliZmp5X3ZUbHQ?oc=5",
+   "time": "2026-12-26T10:03:56+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "d757867077dc",
    "title": "Will Howard will make his first NFL start Sunday for the Steelers. It\u2019s his latest opportunity to \u2018prove everybody wrong\u2019 - Inquirer.com",
@@ -1378,6 +1435,17 @@
    "importance": "low"
   },
   {
+   "id": "d3764d71225c",
+   "title": "Week 16 Injury Report (Panthers) - Steelers.com",
+   "summary": "Week 16 Injury Report (Panthers) &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8ySlBVYlRFM2NGNlNGSlp6NFQyNHRvX2lGX0FBemxLN3NDbF9Kc1BSSUE4VEpPYTFnck5ENFJuc3RkakNRb0ExbE02eVlLUFlBSGFHLXJ3ZU5wenZPUWRFRTItVFJCWUszbVpXeQ?oc=5",
+   "time": "2026-12-25T12:53:34+00:00",
+   "cat": "Injuries",
+   "verification": "Official",
+   "importance": "med"
+  },
+  {
    "id": "419edf6e32f3",
    "title": "Steelers 4 Downs: Rare undefeated home season on the line vs. Panthers - TribLIVE.com",
    "summary": "Steelers 4 Downs: Rare undefeated home season on the line vs. Panthers &nbsp;&nbsp; TribLIVE.com",
@@ -2132,72 +2200,6 @@
    "source": "NewsBreak: Local News & Alerts",
    "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPeUlJU2x4Z0JrZWpGSF9tU1I2X1Y1V3hSb0xuR1hrekxnbnR1dWlETW1LNzNjeTVlVEpjOFVYS2l1bDdJemFrelloUTEwLXN2SlE0eWJkY1VIMUVpMEptNEU2VWM4TXZjMGp1Qnk2UElZMWg5VXE5XzhxbUFtakpGYnJiRTI2a1B4QkFyZXNtaUphMm9Pdm5ZX2t5bVlUZi1BQWg3QWF3bHRiYnp1R2JKaE1FU211YnhWNmZjZFE0NVpsOE91SS0wSVpqb09tcDNDSFE?oc=5",
    "time": "2026-12-24T21:09:36+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "826553f473b1",
-   "title": "Aaron Rodgers resurfaces for holiday celebrations with family after messy Steelers exit - Page Six",
-   "summary": "Aaron Rodgers resurfaces for holiday celebrations with family after messy Steelers exit &nbsp;&nbsp; Page Six",
-   "source": "Page Six",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQQWlqeGRINUtxYWxjejBTNmgyTkYwOHBHZXVfTlB3dEp0TGhKRG1KOVBZYm93NW9PRnpZNld6ZE1laC03VWEzek5DTFJDV096VEdMOHctcTctSEdzNVNQTzRBSVlNVnpRNFhpVVgzNEdFZ2xpcUhzYzNjYjlmRWM0VkVZaUx5YlZ5b1lvX2NGOWhmLV9oOEtLVE5BSTlqdjhJZ0FfbEpUcHJ4YzVHTVVkQmJMM3VCX0dNdGRsTFBVX3k2MUUxeWtR?oc=5",
-   "time": "2026-12-24T21:08:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d34e0d505d89",
-   "title": "Steelers QB Will Howard Ready to Finally Unlock DK Metcalf: \u2018Easy Guy to Throw To\u2019 - Steelers Now",
-   "summary": "Steelers QB Will Howard Ready to Finally Unlock DK Metcalf: \u2018Easy Guy to Throw To\u2019 &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQSy02YjZjODdYS2ZWcE1rZm9QamNkTnVVT2VBbUo2eFhDVF9tb2Rmd0JUeHlPYVM2aEN0Qkc2WjZfTl9WSkNnZFZNVkdsc2xLLVNlT2FTVC05V0tObUkwd0dHSk42cEpqUU9JQURvcmN3ckRpa25rQXRhNXBBZmR1V3J4Ul85UHZ5LUh1RjdoTzE0QnI1T3FFOFN3NXF4Smo2Y2pGZzU4MA?oc=5",
-   "time": "2026-12-24T21:07:17+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f648878fe2ce",
-   "title": "Steelers QB Will Howard Ready to Finally Unlock DK Metcalf: \u2018Easy Guy to Throw To\u2019 - Yahoo Sports",
-   "summary": "Steelers QB Will Howard Ready to Finally Unlock DK Metcalf: \u2018Easy Guy to Throw To\u2019 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWnJMeEJZOUd6OWdKOEFFcEJzTUFad0J5RU9JQVJIZU5xUXZndjVLWEctRmtXVjlMNFp2SU1ENTlHVUppMXBOdDFBSFZGZ2pWaDlJTVREaEtOc1dnQ1hPNHh0akFpRV9hcThIZE54Vm1wMDJGREtoV2pabjdHV3E4OVEzc3VFWlNMdkhCc1pR?oc=5",
-   "time": "2026-12-24T21:03:23+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "abbc2bc6c33f",
-   "title": "Jaguars' Travis Hunter Reveals What Set Up Steelers Interception - NewsBreak: Local News & Alerts",
-   "summary": "Jaguars' Travis Hunter Reveals What Set Up Steelers Interception &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQdXNERUNFVHlRQm03Zkw0ZHJkcVY0bGV5UFA0N2RHOFlyLTN4c0dWeDZNZ0tGZDJGeEo2REF1LXNpYzhGVEF2NjJuTEgtaTQxWWF5ell4WXdGU255T0FreWk0OG9yV3pDWjBjUnhlWUNESllKY0s1TFBfamIzOUxvaHZtRDZRMkZqR2JPV0FKZm5EMXFpQXdma1JQNjNWd28ySWZpVDI4TkhyOVNPY0w4Z3RsNWxwb0FxR21vR2kxWEFHb1JFZU0tTjJHM0l1TUUw?oc=5",
-   "time": "2026-12-24T21:02:58+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4bc47f5cc0f9",
-   "title": "Pat McAfee Show Says Pittsburgh Is Turning on Steelers Before Panthers Game - Athlon Sports",
-   "summary": "Pat McAfee Show Says Pittsburgh Is Turning on Steelers Before Panthers Game &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNMnVWT0FPOWtNWnAwcTN4cWlqN0RfN0gybFdsR3hHR09oQ0dzRlN0UFRvYUhycWdRWlIya2diNTg0RjJPTVJFRGRRNzBSTldOTURWNFc3LWFLV3c1a0EtSWVTaVBRcnowdEFab3NMTWRjb3N6dzZiU3ROZnVGTDJYaTlwREp0UG5RQ0E?oc=5",
-   "time": "2026-12-24T21:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c2ce2b5abc71",
-   "title": "Will Howard gets nickname from Steelers teammates thanks to Mike McCarthy - The Big Lead",
-   "summary": "Will Howard gets nickname from Steelers teammates thanks to Mike McCarthy &nbsp;&nbsp; The Big Lead",
-   "source": "The Big Lead",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVHJwRF9VSFFtdkdIR3ZzWXViVmVMRFRSWUdNZWdxaWMxLUNIY0dyUXBVZTUzMGVMS3hZalNyTG1SdG5RU0V3NHQzakQtcGtULTlkU0txbmVRNUI0YThjbzN2VC1kcFYyS2NXX3RkTWNjWHZVellOTDdIT25ha3RZQ3BFNFZEb3gtU0RlS1JWNDhMdw?oc=5",
-   "time": "2026-12-24T20:55:44+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
