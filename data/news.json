@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-26T03:47:32.377382+00:00",
+ "updated": "2026-12-26T04:49:05.486628+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "42148fd8b841",
+   "title": "4 Steelers ruled out for Week 16 vs. Panthers - Yahoo Sports",
+   "summary": "4 Steelers ruled out for Week 16 vs. Panthers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPczlsNE5nN29XWm5rbDU0UVMyVUFDenJCZmEyUXFPUnpoQXFlQWpoUUNudEt0WWlwejJSY3g0aHg0MWNTU2g2SG02bjNCM2xMbzd6NDcyaC0xbHFlN0FseUYteXpyakhNZWE3RFl6ako4RDJCUnBLOGdyUFZNV1lkNXNCWQ?oc=5",
+   "time": "2026-12-26T04:36:38+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "36c7430ed68c",
+   "title": "Panthers designate 1 player as doubtful for Week 16 vs. Steelers - Yahoo Sports",
+   "summary": "Panthers designate 1 player as doubtful for Week 16 vs. Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZTFuZnBFOGFtWjV2Sk10ak9VNUZ1V2h4aGNVLUF0RkNnTHMyZjRzU2tGM3BRY3dxdnlzYXl4YWR5M3cyd0p0ZzJ4RUhDQ2J4dFpCcEtQNlIxYTY4LVdqNHBKdTRrTzdYQkRLVG1HTDdzejQ0cXQwQUE1Y3N2M1RacXJEVy05QW9pZDh5eXdqd3pEQ1U?oc=5",
+   "time": "2026-12-26T04:00:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "5b08f39dc6f5",
+   "title": "\u201cDoing It Since Ben Roethlisberger\u2019s Rookie Year\u201d: Steelers Legend Left Confused by Mike McCarthy\u2019s Timing in Offering Will Howard the Starting QB Job - Yahoo Sports",
+   "summary": "\u201cDoing It Since Ben Roethlisberger\u2019s Rookie Year\u201d: Steelers Legend Left Confused by Mike McCarthy\u2019s Timing in Offering Will Howard the Starting QB Job &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPbWp6WDhmeTNkZW1Ibm1oRFI2a2ltTFhJMVJ5Skx4VUowV25lVUFvRGtlVkRydEdaUmlTbXNqQUZxVkUxVTVTNHhiN19RZlpTcVFGV3Q3djZ6a0NTYjRWQ0d6U3JxUktfRkQydEtheWstbVVJYzhqMjdpQktzTk1EZG1vV3Z0SmNPUkJ3T3ZwZ01VYi03?oc=5",
+   "time": "2026-12-26T03:50:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "8d505b3b8d19",
    "title": "Antonio Brown teases return to Pittsburgh with Ben Roethlisberger as Steelers coaches | See link below \u2b07\ufe0f \ud83d\udcf8 Charles LeClaire, IMAGN IMAGES via Reuters Connect - Facebook",
@@ -146,6 +179,17 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "376108e8f0f5",
+   "title": "\u2018Can Add A Spark\u2019: Bryant McFadden Explains Why He\u2019s \u2018Hyped\u2019 With Will Howard Starting - Steelers Depot",
+   "summary": "\u2018Can Add A Spark\u2019: Bryant McFadden Explains Why He\u2019s \u2018Hyped\u2019 With Will Howard Starting &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1dGc1QybTV2R1NYejJWR2pCWmlNUVdfSVRKZnFlY0lGY3kxaFRLVnVjdDVvWm1EY01xYU1sdHJVb1JxcTVvS1pNeXI5WVF1WmNlWnBKNnBVekRPVmQ1WWtmUXFXbjJrd0RMWUFhZzJLN3ctdWlLNmhBUGN2eENTbGg1M3NxREVLbDdUUUgxT2R3X3FNOHRiSkE0MlRad255R1hmQkY1SXMtZjVQMlN6Q0txSVdfUQ?oc=5",
+   "time": "2026-12-26T00:34:16+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "80e21b5d34ec",
@@ -2156,50 +2200,6 @@
    "source": "Behind the Steel Curtain",
    "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQX2M4YUNzM3JxSWRISG1aQjViN281TjNnbzJJRnNiYUZEVlJOMHo2S00wbUlhdV9lU205MzhHZWNIUzNUaW10eE1GZk02Y0RyZDJoVUtZY1VEdnpkTGxkVGhkRVZjR3NDU3VGdlJNQ2NlN1JNS04tUmw4TGN4aDh5bmxnTlJycW91LU4wMWd5emp1VW5Fa0ZWZzV6SU9JazRFM2hyTDM3blE2bWxrS0VzS0FxbmZzWTltNnRqRVZxdEo1azV6VTJSaWVlQzdtVGV3RVFMZ24zWl9zeE1RSHR1Sk05aHpWMDlxWWhtcG5DWVBjUDJZaF9wVnlPWFVmZHJUM2NwZWlEdHJWa1dNRS15OXZ5NURtZFU?oc=5",
    "time": "2026-12-24T20:29:35+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a99c911538bc",
-   "title": "\u201cAaron Rodgers Told Us This About 3 Weeks Ago\u201d: Analyst Claims Steelers\u2019 Struggles Under Mike McCarthy Not a Surprise Amid Bad Form - Yahoo Sports",
-   "summary": "\u201cAaron Rodgers Told Us This About 3 Weeks Ago\u201d: Analyst Claims Steelers\u2019 Struggles Under Mike McCarthy Not a Surprise Amid Bad Form &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTnpkbm5lbzgxbkRXMHBBb19sRmRQSkg0VGs3ZnJicWh3S2lNTVI1VzFrM1VxREJmZzBnYWhyUVVVWjVwd0otZnZFWXktVzhZeGdpajRfcVR2VG11dlVjMkxOakotVmVNN04wQlI0ZzJJUS1zeS1rM25PY3RNWDIwYmx3?oc=5",
-   "time": "2026-12-24T20:29:09+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5df40d272eb7",
-   "title": "New Steelers QB Will Howard: 'I'm Prepared' For Pittsburgh Playoff Push - FOX Sports",
-   "summary": "New Steelers QB Will Howard: 'I'm Prepared' For Pittsburgh Playoff Push &nbsp;&nbsp; FOX Sports",
-   "source": "FOX Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVDVqc3p5Uk1xdWIxQXd6akdmaENBaXJ1TEJyX0c0a0dKakZFeE9IQmx1SXllbmVqNWhDVXk2MGVuN0Fxb05uekdFOGlNd0pTTzc3YWpvRDdFME12OVBwMHVfaHFRX1NmcWRIYjBiZENuMjlIUzRvSnhkM3BneGdpU3J2cVFqOGZLUU51NDJsSmF0MFJ60gGUAUFVX3lxTE5DeFlBNXprWjZiZVdlOW9NSVUyTlBxZG5WcmFoalFVNmxRZzdlNjdvdXk3TElYYnZtaFFpWWZ0NnM3Nm42M2tKeHNnN29ubm04ZTA4XzFSWElUS1Zqc3Y0TV9Ua1ROTHF3U3hlMlBfTG1TYl9qaXdjaTg2MXowbkF0Tk9FQUtfNnZLWWMyYTlJaFRPYUo?oc=5",
-   "time": "2026-12-24T20:26:23+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fe27b2cac22b",
-   "title": "Week 16 Blog: On a mission - Steelers.com",
-   "summary": "Week 16 Blog: On a mission &nbsp;&nbsp; Steelers.com",
-   "source": "Steelers.com",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1JM05LVlpVSkdvcjFZMHVpdGw1X1U1LXA5TU13Yks4VVk2Y1pEN3F3cUFYVXB0bExLd0R6SW9pYkRRZlB2NkE1RE1MNW1tQWVVbWFaR2plUElzUWNnUTNzbmZkMVhWSHdmaEFDMzJCMEJKRnBPd1E?oc=5",
-   "time": "2026-12-24T20:26:23+00:00",
-   "cat": "Game Day",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "5a83ee96e03e",
-   "title": "Aaron Rodgers resurfaces for first time since Steelers release - Yahoo Sports",
-   "summary": "Aaron Rodgers resurfaces for first time since Steelers release &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNSm5nZUNCVWlmUjdCeG1iSzFoOGRLazRlNHJ0NmtOZTBycTNILXlrUU84R1U1U3JzbDlEUDA2UHpoNnlRQTJ2bzA4Sy1ETWNBNk11V2laczBYdUVrZm9zSUFUb1l4Qi0zaHNMeHQ3d1A5ZFgxaWNmQVlTOUxfY2xWakdVZUVjaFVqcS1Dcy1uMkhBZw?oc=5",
-   "time": "2026-12-24T20:20:28+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
