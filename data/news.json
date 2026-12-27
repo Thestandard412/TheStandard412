@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-27T16:39:52.496163+00:00",
+ "updated": "2026-12-27T17:35:59.810439+00:00",
  "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
+  "Google News \u2014 Steelers: HTTP Error 503: Service Unavailable"
  ],
  "items": [
   {
@@ -860,6 +860,17 @@
    "time": "2026-12-27T11:11:12+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d4403ce8fd3d",
+   "title": "Our guide to NFL Week 16 games: Matchup previews, predictions, picks and nuggets",
+   "summary": "Get ready for 49ers-Chiefs, Giants-Lions, Panthers-Steelers and more. We have picks, predictions and more for 10 remaining games this week.",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50849746/week-16-picks-predictions-schedule-fantasy-odds-2026",
+   "time": "2026-12-27T11:09:54-05:00",
+   "cat": "Game Day",
+   "verification": "Official",
    "importance": "low"
   },
   {
@@ -2192,17 +2203,6 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "ecc9e38067a6",
-   "title": "Steelers starter ruled out for Sunday\u2019s game - Yahoo Sports",
-   "summary": "Steelers starter ruled out for Sunday\u2019s game &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbnRzdFhiakdWVjBJbFd2YVV0VHYySS1Rd0dVSzlRcklZSHNXTkFuUURFZG96R1ZHWTNmRm1OdXpyMUlrM0JRT2o4U3ZMZWFmMzQzbE82NFBiZzVVdFFRVU5MZkFqVWtrcW9IMWRtX1BhUGhqQlBDYWxENksxYlZ1bENPNVI5d2ttQXFFV3FGSnM?oc=5",
-   "time": "2026-12-26T18:29:44+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
   }
  ]
 }
