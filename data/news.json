@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T03:52:15.226232+00:00",
+ "updated": "2026-12-27T04:52:45.108807+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
@@ -88,6 +88,17 @@
    "source": "roundtable.io",
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVmRCbTlvbkhPblcxVUNkaHZxbUhmeTgtQ2J6V1RvOE0xTEFnVGZnZ2t5c2tLT3VOOW5BLWFnMWpnQjlZNGdJTms0SzRwMW1RZm03VHBFeHlDYWxrX2hlYmRWQ1BreXA4Z0RQbV9ZRFJGVWRtOFdra01JbHhZVFpWZ3NJRUlXMWRaTU9YNldKRG5JRnhTZ0otTnF4SmFBNzFJSGZnLVNyYzFxZUR4RUpsdlQxMWRVWG5N?oc=5",
    "time": "2026-12-27T00:59:43+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5cfdbce9aaff",
+   "title": "Steelers Path to the Playoffs Just Got More Complicated in Bengals Win - Yahoo Sports",
+   "summary": "Steelers Path to the Playoffs Just Got More Complicated in Bengals Win &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOTNFLVA2M3BtYkRINWhCWUp4SUlsdkZzYllRUGF4c3BuZjlEWExtQURFM1lXRVpEUHN5aXBMTi1CbnhrOVpGRjdpcjJ6WldfSkVzUl9mM2ZrRnBKcE4xUEZJZHdib1J3U1dFU2pkNEhwME9sMVFLQ0JiWmNXQWZQNXZwNWFVdFFvY1E3eQ?oc=5",
+   "time": "2026-12-27T00:59:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2191,17 +2202,6 @@
    "time": "2026-12-26T06:30:00+00:00",
    "cat": "Players",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9de652dde75f",
-   "title": "Steelers\u2019 Playoff Hopes Could Turn Ugly This Weekend - Steelers Depot",
-   "summary": "Steelers\u2019 Playoff Hopes Could Turn Ugly This Weekend &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQbUhPNEcwUWI5QXNmZWpDWkp5Y3UtbWJfZmh5TjExdVQ3MHBkTzgtRUR0OGZQT0h4Wm1rZ3VRVm8xa2xKaWJJQlBxTERoVGlLQVVwLTRPU1Fma193QU5ZUFhYdGtzQ09UM2o1TjAzWGZlNWFGWnUyd01iQkNZSERiSW4zWFV4OWFxSkJRcXBOTQ?oc=5",
-   "time": "2026-12-26T05:24:18+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
    "importance": "low"
   }
  ]
