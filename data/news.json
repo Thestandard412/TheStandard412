@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-27T09:41:26.049680+00:00",
+ "updated": "2026-12-27T10:39:19.292982+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "81d09f1f8aca",
+   "title": "Who is Will Howard? New Steelers starting QB starred at Ohio State - USA Today",
+   "summary": "Who is Will Howard? New Steelers starting QB starred at Ohio State &nbsp;&nbsp; USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOaWx3eU9seWMwNTV6OTdTZldnT0tmUUU4OFN6aDQ4eUZkeEh2YlNIQVljSWFfU2tkQzM3VHRteE1CVFNxLVpLWHdjbHAwbVU1cXE5NjNSbVNrUDNGWW1kemxwbjh2Ty14enllTm1NN2JYWVhOWkNyU2p5V3BBR2ZvTl84ckp1djBZcW5RSjVxSFhXU0hiYUhIWnpDQXN6U0JBM2t5T3VoSDBFQ09FT1VFWnp6OUxNVXpLV1JmWTVVNUJIQnc2dTBnYl9rWXBFTUdPdFZGVWhzNXdPTXZNU0lTMXY5OXZEZkRzaTVUSkZ1Um5fWjkw?oc=5",
+   "time": "2026-12-27T10:15:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "07d86198df00",
+   "title": "NFL Punishes Steelers\u2019 Yahya Black for Penalty Against the Ravens - EssentiallySports",
+   "summary": "NFL Punishes Steelers\u2019 Yahya Black for Penalty Against the Ravens &nbsp;&nbsp; EssentiallySports",
+   "source": "EssentiallySports",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxObHpjdEZJUVpyMWJ2VWtzUGs2SGotZnBRSE9JbWtRWjNmNUVHQzF3YmhxbzItTDUtTXJZTzZGZFo4NzdlSm03WTh3bFg2dHdhNGE0ZXQ5QmZDS19EUU0xcXpzdmlJamlBZldmTTA5SXlSUlZrQnpUVktVb0s0SHFUaGgwX0syb01ma2tsMFFJdXZsN1c2bUQtNDRLaUdfa1VETC12QW5GeU5zWm9yWm9hbkVaRExUQQ?oc=5",
+   "time": "2026-12-27T10:15:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "99cc079b0ae9",
+   "title": "\u2018A disaster\u2019 - ESPN analyst wants Steelers to send a \u2018thank-you\u2019 letter to Mike Tomlin - Yahoo",
+   "summary": "\u2018A disaster\u2019 - ESPN analyst wants Steelers to send a \u2018thank-you\u2019 letter to Mike Tomlin &nbsp;&nbsp; Yahoo",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOOXhEWEZxanljdF9pSGtkOHQ5aE9YbThHWFQzME9YeVRNa0FwdmV5QnpKbVVWdUtnaF9wc2pNc1JKOHhEdlEwVEdQUzFxdUFLZUFsRVV4SXFfaThPNW5XOWhQSHphcXg0clQtMXlRLXpQQXB1V3dIRzV2OGZ5OEhkaHEzMzhPZ3FpdHNXeQ?oc=5",
+   "time": "2026-12-27T10:06:38+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "fcd743d40881",
+   "title": "Carolina Panthers vs. Steelers: Our predictions as Will Howard gets his first start - Charlotte Observer",
+   "summary": "Carolina Panthers vs. Steelers: Our predictions as Will Howard gets his first start &nbsp;&nbsp; Charlotte Observer",
+   "source": "Charlotte Observer",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPa20wOWJXYlN4TnRjVks0RVNmVjFCOF9YTllSY001ZmNxQWt0M2tFSHNWa2NoNG1BQlp1SWhLLVdNazBpbU5oSUFCTjRFYmtvTzM5V2tvZTdZV3FOaU5BdUQwRnk4SGwzS1J0Q0Z3Y2hDZFhQei1SU0hSWHlMZkpTVGxtOGpNVlk1ejZIUdIBjAFBVV95cUxOWkdQSmh2YlpDbVl6QnIyLU5jcElvSXg0ZFJXQkZ3eEZndGtiWHZRYS1PMHZiZnd3LVJaSjU3STktRDB0eTQ1Wl81aC1pSFVoa2Q2eDRJc216VkJ4VnUtdWNGTzdGa0FmMVUzSjRpd1JWRElMMWQ5c0xGUzJDaGYtdWEtR0U5dm5qVmxUNA?oc=5",
+   "time": "2026-12-27T10:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "0fe867a71764",
    "title": "Steelers-Panthers scouting report: Carolina\u2019s red-hot offense will test Patrick Graham - Pittsburgh Post-Gazette",
@@ -177,6 +221,17 @@
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWWtsdE0yZFRhd01zN0tkTjQyd1hMNkxUQm5oUkVlcTVOdWM2TGxvR016ZVhWSEZTTElyWllEVWZQOWEySFVHcWZleTBrcEJkTktmanRKVTlDQzc2SU9zM3Z4cGhhYkM4Mm9BNWpoT2txTGJCNnlVSzlhb1ZrNXhLTnpZWHhacE5NcUFVRUc0eG1hSXBiMjlmMnE5XzNES284WFE?oc=5",
    "time": "2026-12-27T01:04:19+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4e143c05a4aa",
+   "title": "Mike McCarthy Reveals Biggest Key to Beat Panthers - Steelers Now",
+   "summary": "Mike McCarthy Reveals Biggest Key to Beat Panthers &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVV80YmhBaUk2d3pmY2FGM083Yi1vUThRVVhpaDB5cnZXYnZNY3JSWENPakdnR1BUemNKYmdZSGZ0dS1odFRQQ19BeGZDZlBKdTJMNE1kd0l2aGRzblMwQWQ1RHl2Zm82LTVuVko3QVIxandtbDFXa0tib2VKaXE3WQ?oc=5",
+   "time": "2026-12-27T01:02:28+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2146,61 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBrZmdEYVBBSmU3eUVWWHAzcU1EbXRSbGVEeEpDWGdzYTZqazhxRUZhWldHT1cwMEkzV0E0d3hHWnlqTkU0WjNmY2ZNdF9NdEZKZHhhT2dsNUxvaER3QVczMw?oc=5",
    "time": "2026-12-26T12:02:00+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "941c23398e95",
-   "title": "Steelers vs. Panthers Bold Predictions: Will Howard Ends Drought - Sports Illustrated",
-   "summary": "Steelers vs. Panthers Bold Predictions: Will Howard Ends Drought &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcjcxOEpXVGs3V0FwMk1XZWxTcE5CSERUaTd6dHY5Zk1VX21xYWNTT3hZemFjMUd2QVB6WXJLQ3hrSlJDYjhwLVdSV0FtR2djZmhtcFVFQnoxMlF5eTVwS0tmcW1qb2diaWFRYTIwcGRfQlE0bXZGRVFHQU5kUEU0X3l6SmdDNDE3OU0zcFpXaEhsZmJDc1c2TmIwRnprUWdDczEyYkxWdlNGaUE?oc=5",
-   "time": "2026-12-26T12:00:01+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "95d5cf167b55",
-   "title": "Steelers vs. Panthers picks: Still Curtain panel predicts a brutal reality check - Still Curtain",
-   "summary": "Steelers vs. Panthers picks: Still Curtain panel predicts a brutal reality check &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVmtuc0I1aFBTaVBpejBBOHVLNXdUV3NnRG56MFNEMFltVFFWVUd1Rklsd1hFUnctM2NNRWUwVXdZQnBjYTNmZW4waG5Qb3V5MjhDUFE1RXZ5QjYxOG51eVlGN2ZwZUFvSFdjQ090Sy1hY2E2SG41eUxKUlpIUVhsS0xobjNSVmJzV1RSanNIRGZWR1ZvQjV3blpNR1RNejdsR1dxMEgybWdhZw?oc=5",
-   "time": "2026-12-26T12:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d1b775e40869",
-   "title": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present - sharonherald.com",
-   "summary": "Steelers QB Will Howard isn't auditioning for the future, but eyeing the playoffs in the present &nbsp;&nbsp; sharonherald.com",
-   "source": "sharonherald.com",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOeW13THllZFpwRnpjM1lNZktLR2x6dDJXNDVxd1hOSDNRcm1hWkYwOEZJRzhWMlNRcWxBQnBGT1hGNWhXZW40RmR5eEI0MjFMR2lhV2M5b2ZzVlVTallhSXRvMmhtWnhKSmF1bDc0Xy02TWdFSUpmV0hWdHhVeHUwSEVYTXMyZXFBM1JlNVlnSEwycTJtUEFDUUtIRkZiUGNKWnRqeURQR0hvRXBJNDNZTkJVaHpTR1NlMWhBQXEzWno3UFZaektnakc5NkdydnNEZXpxREYwVUpRV1B5UXhvT1J1bi1Ic3g1VE8yY09wLWhmWFZUOHBuYUx6OElwaUpxSWVGWnUxbzZ1YVZpM2hWS0VEbw?oc=5",
-   "time": "2026-12-26T12:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "1a6d27ae23d0",
-   "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh - Butler Eagle",
-   "summary": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh &nbsp;&nbsp; Butler Eagle",
-   "source": "Butler Eagle",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUnl4dDZ6MzFVUkNsRE13VXRYMU5IQWFQN2xNQ05ienJOU1pZRnN1ZDZKVG80TzRKeklJcDJfb0I2QzFqRzNuSmFyOEtKUnZVRHhkdUtWaVdCVkxIblFRZ2gzbTNUVGlLeUxjWnV0NThfcWN0a0tqZjJmYUNjQ2ZJX09IcVJRT1RoTk1XSE5UOGFSUUNmVzI3U2c0UURZdmNEYmxCcVQwMXRTQ0p2WGVhWGYzVzhqVUNO?oc=5",
-   "time": "2026-12-26T11:30:39+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a5723cdcd53d",
-   "title": "Biggest storylines for Panthers vs. Steelers in Week 16 - Panthers Wire",
-   "summary": "Biggest storylines for Panthers vs. Steelers in Week 16 &nbsp;&nbsp; Panthers Wire",
-   "source": "Panthers Wire",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOREpHZnNLWXFHcHBrbjE2bjM2Q0Jzc2tnVkJpVjA2bVB1Q2xMeXBXS29kaE83ZUF4S1QxZW5WRUFrWFlzUFdFNWxSaXF0OEJYblUtOUQ1d2dXNll0WEstbU82eGZ1bXY1WUlzbDF2ai16ZGM5VzV6dC00dnhQcTdwYzZneXQzVXBMdDNiRDZrWXBmTWRxTFpkb3BZR2lXNFcxd3ZBQnpFMEY4N0lYOEFOM01NUG00VzNGRmgwb1B2dEFHaXR1QndjQ1h5UVo4dw?oc=5",
-   "time": "2026-12-26T11:03:00+00:00",
-   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   }
