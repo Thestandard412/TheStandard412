@@ -1,7 +1,20 @@
 {
- "updated": "2026-12-27T06:56:23.572150+00:00",
- "errors": [],
+ "updated": "2026-12-27T07:55:32.147494+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "c34096cdec5f",
+   "title": "How to Watch Steelers vs. Panthers Today: Channel, Live Stream & Start Time for Week 16 Game - Yahoo Sports",
+   "summary": "How to Watch Steelers vs. Panthers Today: Channel, Live Stream & Start Time for Week 16 Game &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNSmNuM0lmcDZTaW9pQ1BYNVhGZnB1emJ0bG1xOVRpdzBsQVFpQzhjblVtWlZ2UThkYS0wSDNDbElXeklRRU45SEY3aVp1VlJGOEM3ZmpCU0xTOTE3SU15TTNwbmVuTE1VRHFseWNmT244MDMwQ3hQdTdBek11NXVRd0ZkMy11bXF0NDYxWE1B?oc=5",
+   "time": "2026-12-27T07:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "b73055c43678",
    "title": "KJ Henry elevated by Steelers for Week 16 - FantasyPros",
@@ -34,6 +47,17 @@
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "4109db8e8662",
+   "title": "Bill Simmons thinks Mike Tomlin's TV persona is a hint that he isn\u2019t coming back to coach the Steelers - Yahoo News Singapore",
+   "summary": "Bill Simmons thinks Mike Tomlin's TV persona is a hint that he isn\u2019t coming back to coach the Steelers &nbsp;&nbsp; Yahoo News Singapore",
+   "source": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4xMERCRVFkLUwwM2xJYS1zcDFqcmRHUUdqdUdqakNvaTJHc2x2c2RiRUlFQm1qbm5RUUZmWVdYSVhoc1c3SDl5SGFJUUZDU3RuUFVoWXJWYzkxeUJQOElzQXQtXzBidVRFQU96amJkVmNIVm54OWF5cHZQWnpodw?oc=5",
+   "time": "2026-12-27T05:20:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "ccb861e71ca0",
@@ -1301,6 +1325,17 @@
    "importance": "high"
   },
   {
+   "id": "5a78d7169bf3",
+   "title": "Steelers get bad news on Pat Freiermuth injury - WPXI",
+   "summary": "Steelers get bad news on Pat Freiermuth injury &nbsp;&nbsp; WPXI",
+   "source": "WPXI",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdWQ2dUdmYWlDdDVBQk1ybWNNQVZMb0o5bWpJcW1IMHB3a0xBV1hEd2ZSVkp4TDNYY2NBTVl2Tm9pVVVaYS11QXYxVnkyZUtZeXhkeHMzc1Q0d2lfdmcySFEySl9ZWkd5NzJQTURlaTRLam01TG5fN19zcDIyOVV1SExTVl91ZkRXXzBhYVhQdldIM2oxanRvNzZIT3V5ay1ubjVRU0tB0gG6AUFVX3lxTFA4T05aSEx6ZDFybmhaQmt5M0szUkRVSGh2RERMeDB5Tmc2eTlOVEZwRm9TbGttanl2OVJZczVYRUNQTkJ1SzhEdHhneUg2ak1ZMXlISXhFUWhXQmJFYkJrUGtNdmZUcHpkX1pjTGtQeGtacHVaS21NOEgwN0IwYkZmb3BmTUk0R3NJb2hYSS1GTWhZejVqc2lDV2JrLUVQbmhFZlphbW5VeG1OWi0wS1Q2ZFRQOHNqYWJfdw?oc=5",
+   "time": "2026-12-26T17:40:08+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "1cbb6a19ba10",
    "title": "Chris Boswell, Nick Herbig will play for Steelers vs. Panthers, but Pat Freiermuth out - TribLIVE.com",
    "summary": "Chris Boswell, Nick Herbig will play for Steelers vs. Panthers, but Pat Freiermuth out &nbsp;&nbsp; TribLIVE.com",
@@ -2165,39 +2200,6 @@
    "source": "The State",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5paWQzSWhSZThpR09IeFdCeEd6WG5NOW5TWjhGeVFpV3FLcm5xd090MDI3c3ZUQmZqV2pHcG5xalBhWDFzNzgxQTZFaGVhMHpKRHZLZ25nOFN4UnB4cm90OHZvOA?oc=5",
    "time": "2026-12-26T11:03:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f11c8262a3f6",
-   "title": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh - New Castle News",
-   "summary": "Steelers turn to rookie QB Will Howard as the surging Panthers visit Pittsburgh &nbsp;&nbsp; New Castle News",
-   "source": "New Castle News",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQbG9FNFMzT1NzVnZURUY2aDduX3VNX2pvRzZjTHNNY0t0RUdWTjNRbmRuWmpwNXJoVlMwR1JWblBvYk1EVkt5UUg2N2JWTVl0R0duLVNZUThjNTlUd3FqTjFNYWJfVExURVJtbFY3U2Q2THh2WE5tSnJMNEpuMDJXT2FSR25ndXYyNWQtN3Yxd3RYY01FOFhoVmpVRVh6YmthelY2cUZPTm5CNFlIcENJdFBrTjRQOEZlakZ1eUdnRFhLVWdLNDN4MG9CQ1dQMzJUb0t3V2tXczZEVkFJWWNRaDdFTmdLUzFOTTVvUU1CWVBFRWlBMUx4c2dFMl91VjNFckw4eV9pSERyXy14VkE?oc=5",
-   "time": "2026-12-26T11:00:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2ae4dcc11039",
-   "title": "Steelers receive good injury news on All-Pro kicker Chris Boswell - Carlisle Sentinel",
-   "summary": "Steelers receive good injury news on All-Pro kicker Chris Boswell &nbsp;&nbsp; Carlisle Sentinel",
-   "source": "Carlisle Sentinel",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQU2V3MHpFTHktbGlhbThUWENJWlhKbFZNQTRWV1h0RmFxZVFZQlRhTmVVZFF2a2tVNGJCMlBUSDl4VWJwNEs1LUFmNHhTQXNCUXEzLUFKTDNiT29adXRkRV9FQjRxMGNkNlcxLVhsNHRHOVRnbGlXVmRZMjVlT3NMOTVoempCWUl0MDFvNGpUVGRuWjdfMUR4NTRJN0c?oc=5",
-   "time": "2026-12-26T10:30:51+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "dfb4180f433e",
-   "title": "Trib sports writers recap 2026\u2019s top moments in Pittsburgh pro, college sports - TribLIVE.com",
-   "summary": "Trib sports writers recap 2026\u2019s top moments in Pittsburgh pro, college sports &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZnNfNFdwN2NuZG5kVl9mUDRCWko5dUJuSUZjWXQ4SmluZjdGVk5uQlBKQVZ4LTdBeENYNTlPUzFRd2k1a0RuUWh0cFJaWUVicGx4Sng0QlZoZWhPQWhKaF83d0owNU05Y0MyWEZwTzhwLU9ob21fdFRnWDdsNlMyU3k1YzMzdFE1NGpUdEVtUTZrU005aUxuTW1zRGFlLUliZmp5X3ZUbHQ?oc=5",
-   "time": "2026-12-26T10:03:56+00:00",
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
