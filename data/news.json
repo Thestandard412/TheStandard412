@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-26T23:35:46.920184+00:00",
+ "updated": "2026-12-27T00:59:30.439895+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "ee83aa2ee5ee",
+   "title": "Steelers Defensive Lineman Fined for Controversial Play - Steelers Now",
+   "summary": "Steelers Defensive Lineman Fined for Controversial Play &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMllNNkIySno2cUpuNlM3T0Y5d3gtSzloQzRZU2s2QjBPRm9PTXZtUmVHOTQxZWc3NFpORzlZRExkdC1EQ1F5c3VIWDlHbS1PeDZnenprbkZZRDVRV0syVXh4b2JjeG9JVGJya1FtenZiR190SGhOcEJweWVDQmpJMHZXMUJOYVk?oc=5",
+   "time": "2026-12-27T00:45:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "eefe0b46a2fb",
+   "title": "Steelers make another QB move ahead of Panthers game - Yahoo Sports",
+   "summary": "Steelers make another QB move ahead of Panthers game &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNcFp6akRRbWkzV1JGVU1DbFFLYWx1d2tvUnZhXzNKdU01WjdUblpwMWhRLXQ2WlA0MkxMMWZtXzlmQmRRUlYwRVE2eVBHYk1lVTU4RUdrajNYN2hzYjQ5QVdKWXZ2RU5SYVhDbHB1OHhCX2ZfYXdtX1NfdTVfVy1SYjdXOUtvcFVGVHQ4?oc=5",
+   "time": "2026-12-27T00:40:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "545b9bbbe508",
+   "title": "NFL Punishes Steelers DL for What He Did vs Ravens - Heavy.com",
+   "summary": "NFL Punishes Steelers DL for What He Did vs Ravens &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRHUzZ3NrSXBBakxKODJaRVoxVV9ySzhlZnYzc1l6Y0haa05MR0x4Z2R5THRpd0RJNkIzdHNnZlViUWJyUGE5MHpLM2ZCWVh1N3NlREpSeGFnOG1TWUN4ZDVWbjVyekZDNXBiaFQzSHIwemhMOVIxWmxHaWprQkdKRmhPQ2E3b3p1aDZBUw?oc=5",
+   "time": "2026-12-27T00:11:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1dbaf780afe2",
+   "title": "Darnell Washington reacts to Steelers allowing veteran to wear his college number - Behind the Steel Curtain",
+   "summary": "Darnell Washington reacts to Steelers allowing veteran to wear his college number &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOOWJaQURwQU5QdEJBMXJ4cFgwYUVjSjhGYlhfZzRsZmhkWC1fYkRSRXIxVktyaXZ0dDFyOGdZbWdyN2ZqNDNqWkZkM0ZiYWpGSTcxWFhUdUxoQk9UaE1WNVJVaW1uSXNyUDVXTlVOck5STG9SZ2o5VTBQTDFCb3U2djBwUTRpNFMyTUg4ZzdWcTRUQ0lSak5JR3REa3d0blB3akRRSVNBQjRfMUdmb1VVTjRMRmlTdHdkbTFlXzlEVGZ5SXBuYlZ6aVkzX01hbTZJQ0ZzOVN1bWhtWXl0bjcxdFdSRE9Odw?oc=5",
+   "time": "2026-12-26T23:44:29+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "519b1b1dee5c",
+   "title": "NFL Week 13 best bets, last-minute picks: Cam Ward stays hot; Titans, Steelers pull off upsets",
+   "summary": "Need some last-minute advice on how to bet the Week 13 slate? Allow us to be of assistance",
+   "source": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/nfl/news/nfl-week-13-best-bets-last-minute-picks-cam-ward-titans-steelers/",
+   "time": "2026-12-26T23:30:13+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "02502b53b925",
    "title": "Pittsburgh Steelers rule out five players, get good news on two stars - PennLive.com",
@@ -33,6 +88,17 @@
    "source": "roundtable.io",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUnZET2h6NWNESmhUYkJXNGRkQkZ4bXhwTkFiTW1nWDF6MzFMc1FybzNBM1g4R0NmWi1IM1ktWVhwSUstQ2RsV2JDVWVaZWtSWEZwTE04cFdEcDJmdmNHbFprVjBZSnJvT2x1VlZpZ0Jwc2lWeWw3T3B1V1gzZDh6RUtteDN2SE0wbHZoWld2bnI2Nl84R3dVRnJSTzlOTXB4LTJFVWVwejRRQQ?oc=5",
    "time": "2026-12-26T22:55:48+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ee659d4544f9",
+   "title": "Former Bucs QB Lands With Steelers, Elevated to Active Roster - Yahoo Sports",
+   "summary": "Former Bucs QB Lands With Steelers, Elevated to Active Roster &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPQk0zSGhIZ05xTi12ZERIeXVBLXBjbzRieG9uNjNXdk8xcm5DTWtEMDNJdjd1OEV4Y2F5ZXBTZzgyX0tsbHJiNzg0YWlPSUd4Z0tULUNQMmd6NjJ1eGdXcU13SElIQmpjU1NuNlB6YVlSSUtGWEo3RVNUX3IyZU11RXA5U2J6OVhQY0E?oc=5",
+   "time": "2026-12-26T22:55:40+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -137,6 +203,17 @@
    "importance": "low"
   },
   {
+   "id": "4a5e7802827f",
+   "title": "\u2018Just Disrespectful to the QB Position\u2019 \u2014 Ex-Steelers DT Calls Out Broncos QB Bo Nix\u2019s \u2018Pray to God\u2019 Passing Approach - Yahoo Sports",
+   "summary": "\u2018Just Disrespectful to the QB Position\u2019 \u2014 Ex-Steelers DT Calls Out Broncos QB Bo Nix\u2019s \u2018Pray to God\u2019 Passing Approach &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ0lkc2JQTFJXT1V0OFp2VVUwRmZNeC1iLTZQSjVSTlh2QzhRNmFQQlpOaVRqTUFHMFBpLUZqMnpmME1TX3hJT0I3d0tkdU5oLW1Mak9FaWhnTnZHM3QxbVFFc3ZtMkZUbXZwSUhIbkI3d09NbHpHZ2lYT0t0a0c0bExXZW9oVzlidEFUV3BQOA?oc=5",
+   "time": "2026-12-26T22:03:26+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "3f47989f9dee",
    "title": "Steelers' Will Howard Sends Message About Playoff Aspirations - roundtable.io",
    "summary": "Steelers' Will Howard Sends Message About Playoff Aspirations &nbsp;&nbsp; roundtable.io",
@@ -146,6 +223,28 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "e91f0156efe8",
+   "title": "Steelers Versus Panthers: Week Sixteen Projected Inactive List - Steelers Depot",
+   "summary": "Steelers Versus Panthers: Week Sixteen Projected Inactive List &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWHk0OXQ2U0x5ZkZaaFFYMkVRTEV5S25NTU5EWkxKTWNpNTRLa0lxR3V3ZDVHLTVaSVhrU3VUR0VkM3ZFLXl6UFYwQ2pGNVhJQWpQZDBrbWZ1S1ZKWDZGa0owR1VNS0lYcUdyTlVnTF9NWjZCY0p4TTRxQm14ZlVHeFpJY01YcGJ3MGNEZy1ISmM0eHdBd0Npak05YzI?oc=5",
+   "time": "2026-12-26T21:59:15+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "eba0f919c5ff",
+   "title": "Steelers Announce QB Move Ahead of Panthers Game - Yahoo Sports",
+   "summary": "Steelers Announce QB Move Ahead of Panthers Game &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM1FvTkJsbHVXejFqRlNsdVlsQlNpS2EyWVd4Y1gwWng3U0stOWxJX2pJQzEyX3h0ckJLVnBBZjFjRXN6eWExWmFRd00xcFF6YmVQa1hMNkhpUGRBQnVLQWkyWWdBNGxpUGJmRkk1Y0JBR2RFdmE3eHM0WW1QZHJ2anMzd05QQVFSU0NVUw?oc=5",
+   "time": "2026-12-26T21:41:12+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "high"
   },
   {
    "id": "a4e3127b1d18",
@@ -176,6 +275,17 @@
    "source": "Newsweek",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPMm4wRGNZTVpaNldZdkgxTm9Ud0lEYy05SjRDUzU5cmZiVTVRZXdzTmFiOXpZaE03dGJYd29wdnRmWWh6a0JXRzhFUGpmRXpfMkdGVUZQdGIwNi15RmhUWE15YXVpRkhMaEViLTRZeHR4bFRhX2VpLUlkcDVkdzRUZVJWbS1oTEJpRFZWRV9IYXp6SHI5LWV2cnhZWEpnSVo5X0otYVc4ZUhGSXA3N3ZVTnVn?oc=5",
    "time": "2026-12-26T21:28:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "9f8b583b3a21",
+   "title": "Steelers tie Ravens, 13-13, as Mason Rudolph suffers hamstring injury, Dec. 20, 2026 (Brian Cook Sr. photos) - New Pittsburgh Courier",
+   "summary": "Steelers tie Ravens, 13-13, as Mason Rudolph suffers hamstring injury, Dec. 20, 2026 (Brian Cook Sr. photos) &nbsp;&nbsp; New Pittsburgh Courier",
+   "source": "New Pittsburgh Courier",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNSW9iTmhtcVVtX083bU9RNTRLYzhpcFZiWVp1ekNsYTZEZ2ZEY0w3MFI0QzJ1cmU1TVRSeVNKVHRQdlhFdmxNVHA2d1J4cWxXSThSdENlazhVbmVtb2xWRzZ5NlZPd2VqSjFkcFhVbHRPb1VFem40ZldEdTVLRmlTdVZ4aUlWZUxTSFhZQmlLaGJ6QVJ0S0VJVFdsYjRDX2NkaEc4bHdwc0JWM1JPX0g3d05xRnI3bTZQbUE4UEJOM3BReEhldXNnVmFEWjVVdWJ2WHdUMEhjSjlGZVExUmc?oc=5",
+   "time": "2026-12-26T21:25:51+00:00",
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
@@ -533,6 +643,17 @@
    "importance": "low"
   },
   {
+   "id": "793a63530ef9",
+   "title": "Steelers Get All-Pro Back vs. Panthers - WPXI",
+   "summary": "Steelers Get All-Pro Back vs. Panthers &nbsp;&nbsp; WPXI",
+   "source": "WPXI",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQVFwMjljOHZQNjM1TGtrVGtsMHZQOU9fVGkzN05jb1lZWEl4R1pQZk43amxjVVRyNC1OaTR6dWYzbDVqZFkyN3JRZlRyYjBNdVZVa1h4eHdkUDREX1lkdU9xR09MV2ZXOWRqUmllaE9iVUt1N3ppUnVvR3B5X0dpQUhaRzhKNExCYjFMWWd5WC1WaTVzMWowUWVGdEhfQdIBsgFBVV95cUxQQ09vOXdxQlAtMkV1MUNhZHlJR2NrUER6d3ZTNzFiaDI3S3ZEZUNneUc5VEdIOEpLU1hhWjVmX09wOFcwRnJpMzFmNUlfUlExOHh2T2JGN0R5eFMzYS1KME5iaFRMcFBTcmJwMWNSNDNZbmh5SjJNckRKY01UUWdGOHVJRFA4WDJ1b1A1eTNsbl9xcjlPcEczMnNiUmlhajNGb3kzVzBtNFVNa29MUGVsOVNn?oc=5",
+   "time": "2026-12-26T18:59:07+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "cc960d801cf2",
    "title": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries - WV News",
    "summary": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries &nbsp;&nbsp; WV News",
@@ -594,6 +715,28 @@
    "source": "The Killeen Daily Herald",
    "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPRGxGTkVPMDUyMERZVmdvQ0NLUUNfNXlkZEdBc05RZklPUkVNc2NfRkZkWGpFbjJ4Z3ROVm5pbjA5Sm5jVTBYZy16LWpJRHpqeHJldTI4bmtXcjctT1FVUUJwNnpCMThxZnRRT0dRUU5vZXVNRzBsREtWb0VGd3VSWGQwbmgwaS1kaFB6SkR5aHY5MVNEelEwYnBOMnp2bXJkVGt6Q3RsOXNhcWdxMGxSWVpTZ3lyLXVhN05kU0NYWGN5ZFFicXdQTG83a2xrRXVIXzRtczF5OVdNd2dvTGc4UHJXZGhfeWRuMy1YWUZGU1ZnZzVuaWxIUzV4Y3lxWnJldHZ4bEpWTQ?oc=5",
    "time": "2026-12-26T18:55:05+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "6575e90810a1",
+   "title": "Steelers TE Pat Freiermuth will miss Sunday\u2019s game against Carolina with knee/hamstring injuries - WTRF",
+   "summary": "Steelers TE Pat Freiermuth will miss Sunday\u2019s game against Carolina with knee/hamstring injuries &nbsp;&nbsp; WTRF",
+   "source": "WTRF",
+   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQXE2aEVRQTBMM2ZqUWVtU3NKaVpNc3dqTDNlM2k2VmR3bmkxV1NtWGFjRUtCQ3JhTjJYT0lwRUptMkpwTVEtTDlWc1NjaHg3SVkySUxKNUxQTWhoeDQxTkJkTDdKMkFNYmNlOHFvcnhGQ0t6UllOcEtIdlhyOG5jV0RUN2hjdFR3a3J2TXI0LWFRQWZBbjN3MnJYWmhHX0Noc01XZVh2Q1RXeFBjUU9wdklPS0oyYVRjbjg5VHZ4aGJnQ3lwRjVvMnp4RXFJdkZDSFFR0gHYAUFVX3lxTE9aUE9xVDRrYWd1b3JncEpqbVZ5YkptWmR5Z0I5OERPNTViNllRSjNRYTJRSE5UQVRYdV9ZTlhiWk42UUd2V0dRUWZvclE1d3ZwalROOGFzMVZuaUNFVXIwLXhMa0t2bXh1ZmN6UGdQcVRFNVJsWGVPck53TWZBNGZVZmJpNk5PVGtTZzFsZTNSNHpiYU51NHJ2eHEza0tUSmF1bEFCMy1lX3ZXSHQ5ZmU3LS1nQjRzSElvY2VLUk5EZUwzVmRFbm5sNHhCZGZ2cVpZelFETjNLSw?oc=5",
+   "time": "2026-12-26T18:55:05+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "fc30bd268e8c",
+   "title": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries - Yahoo Sports",
+   "summary": "Steelers TE Pat Freiermuth will miss Sunday's game against Carolina with knee/hamstring injuries &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORFpSV3UyWm9VbjBDeXZlYWdFRnI1cU1ZQWo2QkRtenBaSERPMzljVXdGaFZyOG9td2tjY3QtSXlxejg5ODEwbWUxZnhOeVNLVldBaE42T2t2V0Q2X0NWNmhwZDhZMjAyUVBrMVU0Qk1ybXFOQ0lUb0xCMEtFaHgtOEY4MVhNMGtwbkNHVw?oc=5",
+   "time": "2026-12-26T18:55:03+00:00",
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
@@ -1897,6 +2040,17 @@
    "importance": "low"
   },
   {
+   "id": "63b52d314caa",
+   "title": "How The National Media Is Picking Steelers Vs Panthers - Steelers Depot",
+   "summary": "How The National Media Is Picking Steelers Vs Panthers &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ2I5eUROYUNvREx5RVRwZFF6RmRhZkd1UTFiZUw2OUVTUWE1X0dtb0hKT1RkOF85OVVMSW9lUVYyQVVnNm9OQ2FrRXVpelhfbXVUUUhteEpISzFOajc2LWgxWVZkcjM1Z2VQU1N2dUN3UTd5UmMxcUZPakdKcjR3TV9Vc0habEp2d2xDZG05V2RlNEU?oc=5",
+   "time": "2026-12-26T05:04:18+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "42148fd8b841",
    "title": "4 Steelers ruled out for Week 16 vs. Panthers - Yahoo Sports",
    "summary": "4 Steelers ruled out for Week 16 vs. Panthers &nbsp;&nbsp; Yahoo Sports",
@@ -2047,160 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNmFEdEl2UnZZVUNCdWtzUDJSaGU0Vzh1UjE3dzhlYVcwS3ZTNHQtOW9fX0Q0eEprV2dTbmx3RFh2LXhpOHJRaWxRWlNZVU1wXzFlSC0xZ2YyMXJHdXNXS1MzbzltdHZRdThoT3BGdXRVQUNVcl9oVkZMdVRGVlFkOE90R1h4ODV0dmxfejU1ZXlmX18wTlY1cWNoTllOZkF0TVVLMVAtczVTWVE?oc=5",
    "time": "2026-12-26T01:39:57+00:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "997b95095711",
-   "title": "Steelers\u2019 Pat Freiermuth misses 3rd practice; Nick Herbig, Chris Boswell also questionable vs. Panthers - TribLIVE.com",
-   "summary": "Steelers\u2019 Pat Freiermuth misses 3rd practice; Nick Herbig, Chris Boswell also questionable vs. Panthers &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOTNJMmJfZzU2NmRVQ2JkYnJVQTNUTVJHOUlfMFYtamVRVlVudTVXeE1yeWNQX3Y2MGxfNXMxdHA4ZEFzUDg5bTlQZ0NPQkd4SVFfNl9WVjlzQVVnRFB0QWpKUWZPd0V3S1ozYkMyRHd5VWQybkFxbzVXd25Yc1R6R3M4djRWNWpUOGQ0aktYS1BGeGptcFBZQ2I5Zll0a0hPOS0yWThMeEsyNTNKMk1lUGtOTmdxUEh6U1BKSExSRGNRZUxrYWtZ?oc=5",
-   "time": "2026-12-26T01:39:57+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "e4264ba89606",
-   "title": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired - Fox News",
-   "summary": "Even an inflatable Rudolph the Red-Nosed Reindeer wants Steelers coach Mike McCarthy fired &nbsp;&nbsp; Fox News",
-   "source": "Fox News",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY0pSV21qd19ieE9BUGNKOTF6TDFkT3BfR09pVzF4UHRFWVB5WTBobnE5clNSU2hHTENpZHF4a1NhTkNxa0hqdUdsc0FMVTFQNEdPRTUxNTkzUnA1VVdSRUh2V09GWnNsbzVGUUh1UHJabWtjVlBkdWhJb040dm1tWkhfc0I3YnlOQk56eGRqdHpaZzZDaXBQd2doMGZhaFhSMUtiWUNYTVVUZmRQUzdoYUJZN3Y5bmhQ?oc=5",
-   "time": "2026-12-26T01:19:26+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "3e01568ac50a",
-   "title": "AFC playoff picture: Where the Steelers are in the standings after Christmas - Behind the Steel Curtain",
-   "summary": "AFC playoff picture: Where the Steelers are in the standings after Christmas &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQdzVkSVlpYWJQUzdZdUhvS1FvRzVmUk9SejduVURqNWJwX0xZcTB6anowMFVfNGJYbGtGdEFpX3ZOZExQeVFTNG1mZkU1ME8yN1Axb1pXbmZoakY0SzE2cnQtdFJ2Qi0wZUtnd1V2Snh3bjBrUUcwZ1ZVbjJFU3Z4RjRja0plam9jUFpjSUtJdkhkbjdhcHlfcnZFZUlnN2s0YmpJbmYybXpBUnBuOHpDWjRadTB3V19EMUtyV3Q0XzdTWkhhUjV0ODJYcDlFejlEaTFveTNlb0QyZmw1?oc=5",
-   "time": "2026-12-26T00:51:23+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8b9df6e26619",
-   "title": "Where are the Steelers in the AFC playoff picture after Christmas? - Yahoo Sports",
-   "summary": "Where are the Steelers in the AFC playoff picture after Christmas? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQMHg3SkkxQXF6eHBuZmJra0NCX0gyLXVEM2U0ZlFNX095b3QzbmRtaUJybmJLMXNfRDZlcTk3Vm1EeTZBLWVFd1hxOEpPVE9fdE05WmpuS09OUjNyWlFYaGVjeWhQeTd6emdBTEl0MzB1MDRvbG1sNE1YRGl5eDhRN0htamo5Q2ROU0xadUxiRno?oc=5",
-   "time": "2026-12-26T00:50:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e159c9d88ceb",
-   "title": "Antonio Brown teases return to Pittsburgh with Ben Roethlisberger as Steelers coaches - Yahoo Sports",
-   "summary": "Antonio Brown teases return to Pittsburgh with Ben Roethlisberger as Steelers coaches &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQT01WM25PN21uUW5iVFBqNlNnQzctMml5ZVVpUXNrZGlWNnNZaDN4RVp4VmhGMjZJS3VpdGtEZUZnZXRlYUJYQl9LbkFEU3lSN3FmUlJLRm85NlctUHNQUUd4YklhNWhSRXN1QjVPRlE4UlZzSGwtaHdzQjl6a0JfNlhyQ1BpYnlmMll4T2FJNjd0XzZ4REE?oc=5",
-   "time": "2026-12-26T00:45:00+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "6b6d1cf902c1",
-   "title": "Antonio Brown teases return to Pittsburgh with Ben Roethlisberger as Steelers coaches - AOL.com",
-   "summary": "Antonio Brown teases return to Pittsburgh with Ben Roethlisberger as Steelers coaches &nbsp;&nbsp; AOL.com",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOanJQa2lQZzRvYnVqRWp2eUFyRE53TW4yQ1N6anR6bmNlUWZaWEU1Nm5LWkFyODVIRmtlb25WNEZFQ0ZzeFN3TWd2T2ZzWGJ1dng2MEJwQUNsUS1UV2d3NFUzZE5HRmRLTFZiZUxPT21FU3FnRFV1aUUwWGxGVDlKa3VCd1lzSzJNcnc?oc=5",
-   "time": "2026-12-26T00:45:00+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "9b722320b928",
-   "title": "Chris Boswell questionable for Steelers despite a full week of practice - NewsBreak: Local News & Alerts",
-   "summary": "Chris Boswell questionable for Steelers despite a full week of practice &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQVExQ1lLT0k4UV9SMHcyci1IazdSaEJvWDdZaFN3Z1lVQXdDYkRyNnB3X0R5Xzk2MURKYlVSTVlnUWxUb29UaEJtdUd4QzFLMG8yYVA1SXFlY3EyWGx0WGtDUkxZWXpVMFotazcxM0NlMFNYaWE4WWNTNTBLME5zQWdBT0FYa3hSZ3BOckJpOUZOR3h3TTV0eGUtaFZqZ01QNEEwRHMyYmhjNUJaYmJ6NEZNN3ZhZDNONWVrcTJIUno1SjMtY2l0Tl8xX1p3c1dYM0NR?oc=5",
-   "time": "2026-12-26T00:40:54+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "376108e8f0f5",
-   "title": "\u2018Can Add A Spark\u2019: Bryant McFadden Explains Why He\u2019s \u2018Hyped\u2019 With Will Howard Starting - Steelers Depot",
-   "summary": "\u2018Can Add A Spark\u2019: Bryant McFadden Explains Why He\u2019s \u2018Hyped\u2019 With Will Howard Starting &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS1dGc1QybTV2R1NYejJWR2pCWmlNUVdfSVRKZnFlY0lGY3kxaFRLVnVjdDVvWm1EY01xYU1sdHJVb1JxcTVvS1pNeXI5WVF1WmNlWnBKNnBVekRPVmQ1WWtmUXFXbjJrd0RMWUFhZzJLN3ctdWlLNmhBUGN2eENTbGg1M3NxREVLbDdUUUgxT2R3X3FNOHRiSkE0MlRad255R1hmQkY1SXMtZjVQMlN6Q0txSVdfUQ?oc=5",
-   "time": "2026-12-26T00:34:16+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "80e21b5d34ec",
-   "title": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers - KREM",
-   "summary": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers &nbsp;&nbsp; KREM",
-   "source": "KREM",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNeUExTjRqNDNqVy0yUWhHODN0VUFrd0s1U3lHaXh1RThPcm51YjV0RlF6ZTNNMUJYUXhPSlUyY0QtRFZJbFJ3SmZtS3R1dTFhaW1aMm9sek5GZW05XzdNZUpWbHpDaXZ2SFF1Z0dSUHNyV1U1VFhrSV9WVzMzQzdSSlNSN0ktaFZnQUZWN1FzTWNOMHRsc1BDVHFETVVubUlSZk83VG5ETTlxdWE2bWZ3a1RFYmUwWXRGMDhtTkozMEoxdW9GWmlyQXppQTE5TDdidm5HUkxEa0p4WjlIQWhVd25iN3FXNzA3dEFHWE42aDA2a0ZabGRDR0NodlJ6V09OejhDOFVjTDNQb2I1?oc=5",
-   "time": "2026-12-26T00:25:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9395ae2945c5",
-   "title": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers - WHAS11",
-   "summary": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers &nbsp;&nbsp; WHAS11",
-   "source": "WHAS11",
-   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYlRDcmxSQTh2bU1ob0NKNVNCNGJaVDByYlB5SndFcHU2WW1tVUE2Z1hNLW9nb19XOXZxeURvLXRBTzM5bE1IS2lFdUxadlN3VWgzTkFUNmYtTFpmQ1hqSEw2LWxFQ3lNQmlTa19ScThQeUhNNUg4OVRNNUx1bXNmZFJyd0xQSDluYTB3YXhEdW84LUoyQVVsV1lvaXFPRVJmMWRPSHJydDctYnVta1pKTWw2cWFKOF9nam9uRnpJcm95NURZM29RcW1JclpLcV9KX3NBZXJTNlY4V3ZNbXRFZGFoRnEwX3BNQWtydUk2ZGdXYUR2X3IyYkhQdTU0V1cwNE0tRWVjaEFwLWJFOEQw?oc=5",
-   "time": "2026-12-26T00:25:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "68061620e398",
-   "title": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers - wtsp.com",
-   "summary": "Carolina Panthers 3 KEYS to Beating the Pittsburgh Steelers &nbsp;&nbsp; wtsp.com",
-   "source": "wtsp.com",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOVU1ScXZ3emhud2RRNUtpenpsbl9kSW9uNnBpWGc1SUdXWXJVTE5qUzlnYlpuelFFelpnMHRkbWl6cVdDb01GUmRJdkxMX0xNWGRwcHhobm9tRUxDejJMSGZueXJtTGRoR0FsYk5ubzlkR0FZUnZQX0hxN2x2WkM2UkU1RkNRZEhNWGVKa1BtSEYxUkJNYUI1djlxRnhxMVhsanozX3ZLUTZCNjlsZkFaY2xla0NJLU80cWhJY0I4aVZSZ21ud0psTkphTnZtaHV2QnhMR1pvNWt0TXI5bHBSZlh4YUV6QW9oaHhIaFZTUHcwT28ybDAwajRMbzdQQWc3QUlyakpOQjFJNU5j?oc=5",
-   "time": "2026-12-26T00:25:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "be7a14df8d67",
-   "title": "Alex Highsmith Says Steelers 'Have To Stop' Chuba Hubbard, Warns of Bryce Young - \u61c2\u7403\u5e1d",
-   "summary": "Alex Highsmith Says Steelers 'Have To Stop' Chuba Hubbard, Warns of Bryce Young &nbsp;&nbsp; \u61c2\u7403\u5e1d",
-   "source": "\u61c2\u7403\u5e1d",
-   "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBoN1BDWkFYTjdubjlaNmFpVGt0LWwxUXRMcXV6ZEpBa2FfQzVxZjBXc000MnRmWmtlSG9lOWRXTWhsdWx6cTRNaHVQVzJMYkE?oc=5",
-   "time": "2026-12-26T00:18:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f6eabed38451",
-   "title": "Top Matchups for Steelers in Week 16 vs. Panthers - Yardbarker",
-   "summary": "Top Matchups for Steelers in Week 16 vs. Panthers &nbsp;&nbsp; Yardbarker",
-   "source": "Yardbarker",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb3RYa0ZjQi1xNVpLRDd4ODRiWkNJYzVFdGVOWFJVSzVOd3dMbEFORXk4aHZaYU1fcnlOZUJybUVnalItdWZMdEhNeGEtU0FTbXZveWVWekxtWmo1VGlLWWFpZkduLUhkMllhdGxHdnVreG1tVWhOS01NTXNtUVZSNmltb0dzc2huRHFHcFFQY19XSzBia2NpTXlQRl84VUJ2UEJ2cVdSYmg4QQ?oc=5",
-   "time": "2026-12-26T00:07:59+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6d9959129b8a",
-   "title": "ESPN Analyst Has One Major Concern About Will Howard Ahead of Steelers vs. Panthers - SportsNet Pittsburgh",
-   "summary": "ESPN Analyst Has One Major Concern About Will Howard Ahead of Steelers vs. Panthers &nbsp;&nbsp; SportsNet Pittsburgh",
-   "source": "SportsNet Pittsburgh",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPX1VJenYtbFV0VmxrMWRCTHBBSzI5dTUySmdOaHFVZ2E3VVdDZXV6Z3ZGcmdWWHlVa0RzX3FzajlIY0IyWkVqVlJoYTVhS2JRWENERmltX1ZxbE5UZ2FqTm5iM2pnN0otS0FGbXM2MnkwaEg2dzloV1JSbk0xaVBxenYzSU1EMHpVb3VaZVk5ek5rRi05UDVBOU80WG1GOUo3Q3pJQVpYUHVBakFYS3Mydktlcm1OTEt2U05XV2pFcndDRGt3OXlGYnFxeFZmeURw?oc=5",
-   "time": "2026-12-25T23:52:08+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
