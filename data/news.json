@@ -1,9 +1,64 @@
 {
- "updated": "2026-12-28T05:11:06.051790+00:00",
+ "updated": "2026-12-28T07:28:29.298642+00:00",
  "errors": [
-  "Google News \u2014 Steelers: HTTP Error 503: Service Unavailable"
+  "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "b4dac566e0b6",
+   "title": "Labriola on the loss to Carolina - Steelers.com",
+   "summary": "Labriola on the loss to Carolina &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5KQjlKN2ozRTkwVUJ1LWhHb0xMOThzRmdLb3lyVGRFNEZxRE4zbWF0R2NpS3lLcXdsd0xiS25Vb09mbWl2MVNkYU42a1lLX3BIb1pDY0JlejRiMjYwNHZiNnhJVzN2Sm5nNUNEMU4wZw?oc=5",
+   "time": "2026-12-28T06:09:02+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "143f4c58c4f6",
+   "title": "\u2018The Steelers Are a Joke,\u2019 \u2018Their Options Are Thin\u2019 \u2014 NFL Analysts Debate Whether Pittsburgh Should Draft a QB This Offseason or Roll With Drew Allar - Yahoo Sports",
+   "summary": "\u2018The Steelers Are a Joke,\u2019 \u2018Their Options Are Thin\u2019 \u2014 NFL Analysts Debate Whether Pittsburgh Should Draft a QB This Offseason or Roll With Drew Allar &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPX082N0U2TUZQdFlTMHBVVjdxLXpEclBWYXktWUxxVlV5ZE5CSWJTYlZRVXZZYlZlcWQ0QktqUF92QlZkbEV4TlQ4Q3g1MUhQZVM2blhLSzFBUUdGSTZNZmtlSThzVlp2bDhFRjJmU3lYZjdIUVRsTXlvdmU4ZGl5bFlBSUdhNUtXNnVF?oc=5",
+   "time": "2026-12-28T05:18:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "14e8625c470b",
+   "title": "Ex-Steelers Coach Mike Tomlin Gets Cowboys Job Pitch on Sunday Night Football - Heavy.com",
+   "summary": "Ex-Steelers Coach Mike Tomlin Gets Cowboys Job Pitch on Sunday Night Football &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWjhxWnhVRlNCb3MzbHZkeW9qWUxSVnMwazNpcUxRa1VGNW0xemlVa3pjQ1BCd1ZxUVdzQ0VtZEV6SU9jT1JIUk9HNy1oMGFfX3U5ZHpDZXd6UEl6aWs0ZnQ5czZQTm1JWjllMnNCN1JBRkNPckVzNXNYUUg0ckVxR1FRVXV6ekx6REx4dXlvbVIzai11T09WN3MzaEY5MTFFQkhsQ3FB?oc=5",
+   "time": "2026-12-28T04:37:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "f873a8c9bb1f",
+   "title": "Steelers Fans Send Clear Message To Ex-Cowboys Coach Mike McCarthy - NewsBreak: Local News & Alerts",
+   "summary": "Steelers Fans Send Clear Message To Ex-Cowboys Coach Mike McCarthy &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQSGZjLV9RRjhHcVRfOUwxR3daXzVNS2tEaUVRQ0lvbVhKT3NhcjNydWpkem41Y0wtWGVVS2R4Y3FfWmFKbVFJZ2Jvamg0U3VCZTFZbmJxYzJhQkVNcTRkOUJBWXZ4aU1oQzB2ZUFOZDZvMm1GU2lWbGYtQXpTaDhGRC1rR2ZJOVNETHNKMVdfMU43WWFfVER1WDFfdDNXYXdkOVpRREJINmZUbXN6eUxPUC01RDBFemRyaVZ4OEtneFNqYlFoaVlYUVVHX3FxTVhXcXhiZQ?oc=5",
+   "time": "2026-12-28T04:34:44+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "ef597aed681e",
+   "title": "Pittsburgh Steelers D/ST force three fumbles in loss - FantasyPros",
+   "summary": "Pittsburgh Steelers D/ST force three fumbles in loss &nbsp;&nbsp; FantasyPros",
+   "source": "FantasyPros",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNaFBLSEdtMmJJNXNOVHRKd05rcDhuZXktRHNiZllPWm5aTGhBRHRuR3Q2QUpEcExoTmNMcWVocFEzczdPTDBLOUdjbHVYZGtYWjFXYXJQVGc0WWt0eWhXZ0tQdFpmcDFwbVZvOG42QUtaaW5Nek5RLW9HanhTVEY4VmxlbmZDdUZOTjZneHVfcl9IZWZ3TXNEQ1JDMnLSAaIBQVVfeXFMUGFTNkhiVF9rVkg1OW94VW9hdzB1S2M0V0NoREFGUkNzeENPajRhZFV4cXZWNllmbkhlQUltcUliakJOSWtwSV9MZXRZVTBBRXRIeFZEWkFXOXpSZEZFSGZ3aEJBT1k4dm44SnFCZkZXWDJFXzlXVkFtekpzYm9rTXNJN01ZTXM4a3UybnFZTndneHVjdHVXeW1fd3JHbHJyZkdR?oc=5",
+   "time": "2026-12-28T04:14:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "f2fb08c17845",
    "title": "Mike McCarthy has brutally honest answer about losing the Steelers\u2019 locker room - Larry Brown Sports",
@@ -38,6 +93,17 @@
    "importance": "med"
   },
   {
+   "id": "804a96dfa82e",
+   "title": "Steelers\u2019 Mike McCarthy issues defiant response amid possible locker room turmoil - Yahoo Sports",
+   "summary": "Steelers\u2019 Mike McCarthy issues defiant response amid possible locker room turmoil &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHBDUHVyeDdrTHFLazlIV2U2bWFmZkFzZ0xvZ0h5blFteG9MWEM2Q1FCWC1MclpFbEtPR0JveWloeE8xdFYzbHlhbFBsN1pEamgwellLdTlfR3ZMQ055VHJtZktZQ2kzWHlmYVJKZWc1c0U0RDZqTGpySmtDSzRqV1dVS3F0VkNzWGlBRWtlWmlPcnR1?oc=5",
+   "time": "2026-12-28T02:48:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "4d2d2d6a9b46",
    "title": "Injury Update Revealed on Steelers Cornerback Jamel Dean - Steelers Now",
    "summary": "Injury Update Revealed on Steelers Cornerback Jamel Dean &nbsp;&nbsp; Steelers Now",
@@ -47,6 +113,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "5631a974313b",
+   "title": "As Steelers fans send \u2018fire Mike\u2019 chants through stadium, how much leash does Mike McCarthy have? - Yahoo Sports",
+   "summary": "As Steelers fans send \u2018fire Mike\u2019 chants through stadium, how much leash does Mike McCarthy have? &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZLa2pfcDNOcjh6UmtjOWNsZ3A0cDZrVnRlZ0FyMDFvSXg1ZXZjVmRJR1NLbF9TWF9yano4b3Nnd0kyT3ZMQ2NpVVl5ME9CTldpTFl1V2JYLVF6X3YyaEFlLU5Kd3haeEtOczJ4VXdmOEVJQ0gyM2NKQkM0alAwcjFsS1FRYWNNY1R2RlRha2hoQkpybkNJZDNvczVuT1hIUkhoUzBPUV9MTWZNX0F6WlZPckNBempjT2k0RTVTMnU4dDdtZDg3YlB1SzB6RkFQaTdKREI3VzUyc1hNM1E?oc=5",
+   "time": "2026-12-28T02:38:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "da2b5eb35512",
@@ -79,6 +156,28 @@
    "time": "2026-12-28T01:48:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "aa5dca7b1c88",
+   "title": "NFL Power Rankings: Carolina Panthers Rise After Statement Win Over Pittsburgh Steelers - NDTV Sports",
+   "summary": "NFL Power Rankings: Carolina Panthers Rise After Statement Win Over Pittsburgh Steelers &nbsp;&nbsp; NDTV Sports",
+   "source": "NDTV Sports",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlRWSEFnUGdfdlN0aEJUN1FOR216VWRmdjkxRXFTbFZMSlotVnE5dTdINEtJRWpscGlEUzlFUDMzN1dkR0tMa0JLU1FGalh4ZmtBTG1BMFhmR1RESlVfSXNFVUEzRUFYTjZ4VzVBeFhlYTkweXRJdmdZSFJCcW5DZk80V2tjbTJfS2dfeXQweWxFUGF2SnhfWjZKZVJvS09RNzV4bTBEZy05RlUyX1NFcmt2NWJRbWpiaGFTY21MOWJ2QWl6?oc=5",
+   "time": "2026-12-28T01:43:10+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e427674bf8b3",
+   "title": "Batko's Quick 6: Steelers vs. Panthers - Steelers.com",
+   "summary": "Batko's Quick 6: Steelers vs. Panthers &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ycFkxRzNMc1hPZlpmZ2hZY3Jzbm4wRjlNMlBCUU1NVTlFRjI4a0VyTV9DWDI2RFJlRXNLaWJIVmtrM1lwZmVWcDhETGFHZElYakRtSmlWNUVHT0s5eEtsNmF0dkZUNG12bVZncXhNZjZKRy1y?oc=5",
+   "time": "2026-12-28T01:42:32+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
    "importance": "low"
   },
   {
@@ -302,6 +401,17 @@
    "importance": "low"
   },
   {
+   "id": "0735f5cfbc92",
+   "title": "Watch Panthers vs Steelers Live: Streaming, TV, Start Time (Dec 27, 2026) - NFL Week 16 - FOX One",
+   "summary": "Watch Panthers vs Steelers Live: Streaming, TV, Start Time (Dec 27, 2026) - NFL Week 16 &nbsp;&nbsp; FOX One",
+   "source": "FOX One",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaF9JaGlYMTlabDdtRDg1UE40SUNYc0tPSWYwbXZJb19FNE1YRVVMMU00RkR3eTBidG1WS1dlNXh1ZUx3SkxkMlQ1alpQREM0MEJydG9ZOThmWDZBeVg1Z1R4N2RkZW9XN0Jpa2h0MXYyY2JRLWdiXzQ3ZjZGMWtUQzdLV00?oc=5",
+   "time": "2026-12-28T00:08:52+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "8d3661498af8",
    "title": "Mike McCarthy: Steelers will start rookie QB Drew Allar vs. Titans - Reuters",
    "summary": "Mike McCarthy: Steelers will start rookie QB Drew Allar vs. Titans &nbsp;&nbsp; Reuters",
@@ -423,6 +533,17 @@
    "importance": "high"
   },
   {
+   "id": "3cbd4a101915",
+   "title": "From the Press Room: Steelers vs. Panthers - Steelers.com",
+   "summary": "From the Press Room: Steelers vs. Panthers &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1sVFkxem5CZUpmaGs3aW9SQk1ObFZyTzBYZnhYeG1XNmV1WFp0S1RycjB2M1c0NmZXNHBKN2t4RjdCYmJVRGNuYjk4b0dnRGxQdXBmZHE2U0RCMzNuUWJjVzF2WEtlRFRydmx5RTZ4ckF2bUt6VG1Jalpn?oc=5",
+   "time": "2026-12-27T23:38:59+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
    "id": "4a1f2fcf3ecb",
    "title": "Ex-Steelers OL Blasts Mike McCarthy, Pittsburgh's Offense: 'There Is No Hope' - Yahoo Sports",
    "summary": "Ex-Steelers OL Blasts Mike McCarthy, Pittsburgh's Offense: 'There Is No Hope' &nbsp;&nbsp; Yahoo Sports",
@@ -494,6 +615,17 @@
    "summary": "NFL Week 16 Recap: Carolina Panthers 16, Pittsburgh Steelers 6 &nbsp;&nbsp; PFF",
    "source": "PFF",
    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNQmtLN1hJdTBCOGhnRl92ZG5xblpVTHZHd3Y4RWhmTUFzOERNQmprM3gzZldjZlYxRW14dF96WGQ3cHlsOW8yazZJazd1UDFpQU5JNUdiOUpqdnVxcDJzN00zRTNKSWxadHRZUGd1S25RZXdyN1dmTWpERlhEUURtYjh4U0puaW01dkhfN3l1QQ?oc=5",
+   "time": "2026-12-27T23:09:08+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e2b49cc1979b",
+   "title": "NFL Week 16 Recap: Carolina Panthers 16, Pittsburgh Steelers 6 - PFF",
+   "summary": "NFL Week 16 Recap: Carolina Panthers 16, Pittsburgh Steelers 6 &nbsp;&nbsp; PFF",
+   "source": "PFF",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRUNuTWhsUU5ONU8yS0lDVG55V2ZSVEw3OVFMdFR2Q2N0bWpBcDZUVnFwc3JHclVCRFFkZi00QVpvSEhpQ1Z6cFg3SWo0QTEwZklJaGlEQ0tJUFY4VVFpNkwzeVlqdGtfVTRTaW5ZLU1CTjR2QmQ4TGlYRUQyMkd0bXhqelZPT2xWYWxEVVRR?oc=5",
    "time": "2026-12-27T23:09:08+00:00",
    "cat": "Game Day",
    "verification": "Reported",
@@ -715,6 +847,17 @@
    "source": "NFL.com",
    "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnpFMkgyNHV2Ulk3aTA1cmN3S0RpQlhUZjRDZ0JCVzdOVkt5SW51cUpLcWFDNzRHbmZNQnVsSzRfYjlYV2dqYkJZZUpoNVJLOGRJeGNsSVdzMXk5RHMwVXQ4MzBqN1lvbS1aR3BJdWdXOFhaOE1sejEwMUE5R2ZHWTlfNA?oc=5",
    "time": "2026-12-27T22:12:59+00:00",
+   "cat": "Game Day",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "aa17f66d5740",
+   "title": "Carolina Panthers' top plays vs. Pittsburgh Steelers | Week 16 - NFL.com",
+   "summary": "Carolina Panthers' top plays vs. Pittsburgh Steelers | Week 16 &nbsp;&nbsp; NFL.com",
+   "source": "NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BeG9mVG5iRlQ3d3Z2cDlPSG9rZVVzeHhhX2d5VUhIOWM2LU9ZcHI4WTBZOFdQVmFqSDdIdUJucU9zdWFzVTNoclJDeWdyX3h0WmE1Z1RHQ0J2cTZsWkppWHFJdGpYY1lYd2t5V1NfXzU0SDA?oc=5",
+   "time": "2026-12-27T22:09:25+00:00",
    "cat": "Game Day",
    "verification": "Official",
    "importance": "low"
@@ -2057,149 +2200,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTJWTnBiazBHb1N3OTZTdXRuOTdWblJ3aGs2YXlxUHN4bjFwdElfNXhJYXhxQVlVdUVMdEU0dm5ud2VwQUU1RGVnR3p1clZoVm1ONUlVVXQ3RkU2T085N3RwNHQ4TW9NNm1hUlUxSE4ydVVrYW1YUVpEclRCN1hHaHRNOFNpVDNaTkRDR3lBUm9zZw?oc=5",
    "time": "2026-12-27T18:07:37+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "021788a78bcd",
-   "title": "Drew Allar officially Steelers\u2019 No. 2 quarterback, Dean Lowry a healthy scratch - TribLIVE.com",
-   "summary": "Drew Allar officially Steelers\u2019 No. 2 quarterback, Dean Lowry a healthy scratch &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mXzlQZ3hnTm5uc2pXbFRmMWNoY1pZNmJBWWctNG5OZWlxdlJmRnROTDdqX2NOTExPa3BsamZoQm1tak85SkRqWnRqeFQzVFlLbk5QZXFn?oc=5",
-   "time": "2026-12-27T17:57:32+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "12f9293c4b82",
-   "title": "Ex-Steelers QB Kenny Pickett Returns to Acrisure Stadium - Yahoo Sports",
-   "summary": "Ex-Steelers QB Kenny Pickett Returns to Acrisure Stadium &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZS1aNEZnYVRJcnJzeW1EWmt0UjNzemtybE5HZUF1cTdaSzN3WVBCcnY1T3Q2ZmloSUVDWFlpZ1d4SmdLYXhwMmlGa2tiZE1BUldZbEF1ZmNOeHBoaVlFWTA0T0VRR0FFZGhnMFMtbjJPT2wwZGdVZ0NkNHAyZ2txTzkxd0hnZXhQ?oc=5",
-   "time": "2026-12-27T17:55:16+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e45dbf368b1f",
-   "title": "Week 16 NFL odds, lines, totals, spreads for every game, including Panthers-Steelers, 49ers-Chiefs, and more",
-   "summary": "Check out the latest Week 16 NFL odds, spreads, moneylines and totals for every game",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/betting/news/week-16-nfl-betting-odds-lines-spreads-totals/",
-   "time": "2026-12-27T17:40:31+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f08aa5d5a0f4",
-   "title": "LIVE: NFL Football Live : Pittsburgh Steelers vs. Carolina Panthers Live updates - SooLeader.com",
-   "summary": "LIVE: NFL Football Live : Pittsburgh Steelers vs. Carolina Panthers Live updates &nbsp;&nbsp; SooLeader.com",
-   "source": "SooLeader.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9hTG9MWnc4cms1VFJNbk9CRVZkNVBkTkxXaUtIUWpTVWMzczUwbzFjWjM0eU5tMWNweG5hQlhHRWg3WUU2dkNnM08yeDN2bnhnOXNDa3FUWjh6R3Q4TE5QOXhYdGpxVk1INDlUdkZaQS14SWdlLUNaWA?oc=5",
-   "time": "2026-12-27T17:39:27+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "178cbc62d743",
-   "title": "LIVE: NFL Football Live : Pittsburgh Steelers vs. Carolina Panthers Live updates - NWONewsWatch.com",
-   "summary": "LIVE: NFL Football Live : Pittsburgh Steelers vs. Carolina Panthers Live updates &nbsp;&nbsp; NWONewsWatch.com",
-   "source": "NWONewsWatch.com",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5DNE1Eb2JfeEh3cTVtOGZJSlVwQkxUME14U3VTWlZBd2VJZDhPeWhCdXR3QlVOZ1Y0SmR3NkwweUFPRm1CaE8zc2ZTOWFnMUtONlg3X2RJLUQtM1BhUUdvd2xYOW43OGJZTGhKT2haeHA5cC1zQmxMTXk5Ml8?oc=5",
-   "time": "2026-12-27T17:39:27+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f10fd552a5bb",
-   "title": "T.J. Watt on behind-the-scenes efforts to fix the Steelers: \"Clearly, nothing works\"",
-   "summary": "After last week's tie against the Ravens, Steelers linebacker T.J.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/t-j-watt-on-behind-the-scenes-efforts-to-fix-the-steelers-clearly-nothing-works",
-   "time": "2026-12-27T17:33:24-05:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d560c8e327b7",
-   "title": "Carolina Panthers vs Pittsburgh Steelers live online: score, stats, touchdowns & updates | NFL 2026 - Diario AS",
-   "summary": "Carolina Panthers vs Pittsburgh Steelers live online: score, stats, touchdowns & updates | NFL 2026 &nbsp;&nbsp; Diario AS",
-   "source": "Diario AS",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNcGs5VmdMc3V0V1BMb3RvWXZsTmtJelBoNE9MWU5nalJPSWNJaXVoaW1YSTgyM3M1TFowMWhadFRBcFc5TDMzUFFkeUxVU0F4cjlJczN0S2FNR1VYSjd2WWEtZEJ0b2JXMTlYa093YzFZanB1MTVWWGZQR1pBeWtwU25hZEl6ejNSQzNDT3BDZ2FjOWhEcU5NajRUSVB4WHd4ZVU2akZwWXVUb3BHYkFiaGlTT0o2ZDVzQUhaZWVwajVhZDjSAdcBQVVfeXFMUHNhRUdfaWR5Nld0dW5CdzQ2QU94X2FrZ2hEcDBFQXllbTJlUndZOVdCNTJnWXBBSnd4eGY4Sm0yOVRRaHgzTXJReDhfOEVVRzZDV2VrZVlVYVhSTjlPOURWWFgyMUJsUnVCTGpVM3pkTEM5MnhZS080TnFKWVhsTW1mdTlRME9DRVNCMk1wckpzYTQycjI3ZUlKY20xb2JYYVFpMUoyamVlZjRtTFdvZElIYWFQNnViN0xtdFZqbXNleGdhVFZPMUNYamxXWmh5Si1mMHhXV0U?oc=5",
-   "time": "2026-12-27T17:30:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cdcbc0a4c3c5",
-   "title": "Steelers vs. Panthers: Week 16 game chat - Behind the Steel Curtain",
-   "summary": "Steelers vs. Panthers: Week 16 game chat &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelowQ0ZJVlpRQ1I1eW1INGthT1A4aXJabjRIVkZENS16TlpwVnZVaHZacUc3V3V0bUF4NzUwMGtwV0pTTldxYTFucUVOVl9fZk1JNmhRRHZtQ1ExemFwUHFiNURCdG9TdUlNazd0RWdIZVN5QkdQRzNiaHh3MW8tVm9LVHRTLW9RU3ZaeVRZTGpheWNIdmE2bWtiaUkwT2NVb00xaWhsMkdWb01mTXhKZ19xc2Y?oc=5",
-   "time": "2026-12-27T17:30:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "febacb292021",
-   "title": "Carolina Panthers: TE Darren Waller is inactive vs. Pittsburgh Steelers - roundtable.io",
-   "summary": "Carolina Panthers: TE Darren Waller is inactive vs. Pittsburgh Steelers &nbsp;&nbsp; roundtable.io",
-   "source": "roundtable.io",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTkhRSURVZ0dhQjR0NEtlNVdtVE1Td00teGFzbTFOYnRCd1JmV3NhMFY0eHotZEJfdkVaOW9RZnFhUUI0THI5YTVQR1AyS3hOanNqeTRvMTYzWVBTNWh2MlMzckpaQ1VJVThkMlJHZHNQRUc0NV9PUFRGY1Q0S21tNDBvTDE0azVESHkyb2t4NjFJSGhQUDBPeVRYWWlhUmZCN28zN3k0SzBQUDN3cFd2Q0hrTndsaXZHbUV2LTFB?oc=5",
-   "time": "2026-12-27T17:27:59+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "46c34f11f58f",
-   "title": "Steelers Week 16 inactives vs. Panthers: Dean Lowry sits, Rush QB3 - Yahoo Sports",
-   "summary": "Steelers Week 16 inactives vs. Panthers: Dean Lowry sits, Rush QB3 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPSHlZOHBPZUdLdFV0d0pieXJkQUNvUUNKWnhVQWdYaFRLZXhCN2FxY3BnakNoOUhyOFdYUTNVcnpwd1JBcXhfeWpjLXZqdE5RODFxOHBUUktKbUlrbGdmN1hYZXNtdjY0M0dyVTQwNGRXaC1IM2d4TG5ka05zLXE4YmRQdnI1QXlqQ2c?oc=5",
-   "time": "2026-12-27T17:21:18+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "7c15c26ab115",
-   "title": "Steelers Inactives Week 16: Cooper Rush Named QB3 - Yahoo Sports",
-   "summary": "Steelers Inactives Week 16: Cooper Rush Named QB3 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOSXNwWDd2ejJlaGR2Ykc5dGh2Uk10cFZTb1ViVHV6RlFRNTNPY0xKTDlZdk5ieHlDaTJ2QWM4aDdIN3lpM3FZdkp6cUhzTDRVTk02YmxFdWRFMHlLbF9RTE5SRTdPUjJzRms3Z3Q5WS1DZlVKV0dSMkJyVlRwaWczdHpMUm5LTDhGcDZkay1CYw?oc=5",
-   "time": "2026-12-27T17:18:08+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "0d8fadd09dc4",
-   "title": "Steelers vs. Panthers Score, Live Updates, Highlights From Week 16 Game - Yahoo Sports",
-   "summary": "Steelers vs. Panthers Score, Live Updates, Highlights From Week 16 Game &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPeE5tQkl1a3JBcTRISVo4Y2VvQlhIanhZbnRXZ3pyaWFVb1hraG1MRFk1VHA0QVdXMk9OWTRELWNrY0djRzliYkkyMzhOSDZ0SmlnYWlFcHNFblVzNnZzWFM4MUhiQzlWN1c5Yl91YnVjVVFjTDNwQ25wMU5GM3VfbG15UnQxMS14bGsySw?oc=5",
-   "time": "2026-12-27T17:15:05+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ae0879587dca",
-   "title": "^[STREAMs/fREE]*** Carolina Panthers vs Pittsburgh Steelers \ud835\udc0b\ud835\udc08\uff36\uff25\u2026 - Steady",
-   "summary": "^[STREAMs/fREE]*** Carolina Panthers vs Pittsburgh Steelers \ud835\udc0b\ud835\udc08\uff36\uff25\u2026 &nbsp;&nbsp; Steady",
-   "source": "Steady",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPQzduTlNhWFF5emxZb2ZHdS0zNkhkcHNWenBwem15RHoyajFOTUNqbjJockM4d0pSaEdFdmE1QXZTbWFvbmQyOTQwczlTYTF3MUkwSWxrNDd3ODdtcF9OcDFxQ3I0ZlEtR3YxVzJwUzEwRi02OGhtUGNGOFBLc2VScnFySFJaZ3Jm?oc=5",
-   "time": "2026-12-27T17:14:18+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
