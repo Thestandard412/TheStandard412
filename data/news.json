@@ -1,7 +1,108 @@
 {
- "updated": "2026-12-28T13:04:43.135778+00:00",
- "errors": [],
+ "updated": "2026-12-28T14:09:55.032461+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "d9e4bf7f107e",
+   "title": "Back to QB Drawing Board for Steelers - Sports Illustrated",
+   "summary": "Back to QB Drawing Board for Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGozWXM4Z3psYUZPR050MVhfNU5NU2hPaEE2a1VWWGE1QjBqQ3RxWlEyRFFSdmE2NmpkNTVXcVJDVFZsY2V4ZktkU0U0WHo5UDU0Nkc5TWxpVFhiQ0ZxdzQ2a3N0b0ltSlJFQnFuYlZjOUFEcVNUNnNCc0M4dUFwRGZLbHhseXU3MmNWajlTRXc?oc=5",
+   "time": "2026-12-28T14:00:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0f09d7a2bd35",
+   "title": "Panthers Hold in NFL Power Rankings After Mistake-Filled Win Over Steelers - Sports Illustrated",
+   "summary": "Panthers Hold in NFL Power Rankings After Mistake-Filled Win Over Steelers &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOUHpYQjBnMldiOWhPTFRoWDdieHUtVDRBSm1PNmJMa2pGLUF3bWdhTlY0cEFGM1pKUDNqelk1VVFTQldTQUJoR1hPdmtYUjBxb3AtYUVhWno2Tjh0UXlXczhvSEhWVUNmM3Z6bXE3TF9xUldycjl3VS1JNkI4QTMxbXlqZkpiTVVZMTdsaXdVaTUzOTFNT3o0d3pxVDllUQ?oc=5",
+   "time": "2026-12-28T14:00:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ae5731ce415e",
+   "title": "Steelers\u2019 terrible offense makes history in 16-6 loss vs Panthers - Yahoo Sports",
+   "summary": "Steelers\u2019 terrible offense makes history in 16-6 loss vs Panthers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPMVlWRGNEd3dQdnlrZjA3aUIwRzV2TlIyZUVwQjdoXy1leXpMVlhrVnRIcjBETjg4TDN3a3hyTmtlLU8xZHJBVnNObzZBSkxpYm4tMkJXQVk4LTRJRmtVUmN4YUc3b2cxS1BjSUxhaVA3S2JIWVpabDJwTDczTmpmYjA0YzZWelpCQVBoellscmVhZTFaaWN3?oc=5",
+   "time": "2026-12-28T13:51:18+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "05f62693e41c",
+   "title": "Steelers season has turned into messy disaster with Drew Allar their last hope - New York Post",
+   "summary": "Steelers season has turned into messy disaster with Drew Allar their last hope &nbsp;&nbsp; New York Post",
+   "source": "New York Post",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZ1hkQjFhMFNkYS01WElIOTl2VTl1OXJpLXo1dG44Uk5idTlRekpNQzdFeXcxNWVPc2NmU3ozcXRXcUd5a3BqR2YxaTVob3NDRnhOcGNFOFUwNVYzUWFtZldZV3R5QXNlSzZkNFdYdGI5czFydHdVOEVtUkszaExvSV9QZ0ppTFI0TDNPbkFzYTJ2eU10M0VRWFdUZ1ZWaWJVaFNibTlocnFvdFVkMl9ySjJwZlAwb3M?oc=5",
+   "time": "2026-12-28T13:49:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "93e27b9a9ca2",
+   "title": "Stats Of The Weird: Steelers Vs Panthers - Steelers Depot",
+   "summary": "Stats Of The Weird: Steelers Vs Panthers &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNTFBiWm9oc29ULWp5NTdzOGctS2RGdWR5LTVjV054Z01CejhNZEpndmdyaTdoamYxNWxkRUlTOW55VXVGSmgyRW9CZGxNNmJMQ0psaldDN3MyRkFQS0Z2bmZEMWFKNjZ5M09nSGJ0WnNiR3lOQVpJZjBmNnpnN0FFTmx3?oc=5",
+   "time": "2026-12-28T13:34:53+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6e43ab48bba3",
+   "title": "Steelers' frustrations boil over; NFL Week 16 grades, winners and losers",
+   "summary": "Plus LeBron, Bronny James make history on Christmas",
+   "source": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/nfl/news/steelers-frustrations-boil-over-nfl-week-16-grades-winners-and-losers/",
+   "time": "2026-12-28T13:29:45+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c1deb3ffd985",
+   "title": "Mike McCarthy\u2019s job with Steelers appears safe because of one thing - The Big Lead",
+   "summary": "Mike McCarthy\u2019s job with Steelers appears safe because of one thing &nbsp;&nbsp; The Big Lead",
+   "source": "The Big Lead",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwRml0cnQwb25TNnVHYklkQ3RTNVc3Y3FSSzJScm5xS1VBbjdaa3dxYmdzbmViQnNIeVdEdm1icFhzZmlpeWcycFBtcVY5enFHSGx5d2JjWVlZbHQyOGJ3c0V3TjFBX0kwWmg2QWdhWDdJN09xM0E?oc=5",
+   "time": "2026-12-28T13:14:26+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "229b80e06bdc",
+   "title": "Best and worst PFF grades from Panthers' Week 16 win over Steelers - Panthers Wire",
+   "summary": "Best and worst PFF grades from Panthers' Week 16 win over Steelers &nbsp;&nbsp; Panthers Wire",
+   "source": "Panthers Wire",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQcVN5akx1LTdITHBzLWxDdFhkUldSUnh4N25MTmZ5NXNWeWtFeHU1Wnp5QWdoMDVTdy1KQi1BMVh6aldEZHBIMDZJSVVmbWxTcFQ4SVZ3c2xjV2xYeFQ4cklKQkFiZjBtS2lnc1JHSXF5ME5YT1NMaWlXZnVZV0UzaUtYdXVCbGJESVhhYjBBNTMxX1lHblAyTEp3YURHYkpVMU5DS2U0R1NSSXFzQ1czbWVUOE53TmhWM191Nw?oc=5",
+   "time": "2026-12-28T13:05:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1a8e287e4141",
+   "title": "T.J. Watt\u2019s frustration exposes a Steelers reality Mike McCarthy can\u2019t ignore - Still Curtain",
+   "summary": "T.J. Watt\u2019s frustration exposes a Steelers reality Mike McCarthy can\u2019t ignore &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQT2lfcGg1VGJadVk5MEE1aHVGQzRsektoWDVoY0h6bktXWUFJMEMzcS1DeW1fOEwxNUdwQUQ3YVFaTllrTW1IZW4ydWtqdHVRY09VUi1lbXgzZE1BNkE3S0NKQ2ZmQVFJbnlIeGpyRk9UUVlrQVNOMVR6RWVEYWEtNEVxWUUtOHQwZV9xcTYxX3lHSFVRVnM1Zm9mUDRXaEdkOGhkeG1sVQ?oc=5",
+   "time": "2026-12-28T13:00:01+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "1200e475d3e2",
    "title": "5 things we learned after the offensively challenged Steelers lost to Panthers - TribLIVE.com",
@@ -9,6 +110,28 @@
    "source": "TribLIVE.com",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNaS1UUlo1UGF6b2VnT2c5c2d1VTAtSjF2eWhTSHcxZEUxRmQxLVB0Y3dLUzQ5UkFOSVl3QWRHYWV2aWZ6WTNlbjJSd0RxX2JQSkdaZk5hbmtDLUZlZGRHVHpfTkRJaEJWc0UzWUl3b2tkTFlHRzdCTkk0RldZdTFtQkpFNy1Ja0tMU0ZLWldDRDluTFEtZUhWUFU2S2VRR1JoYlF1SXBqZk9yWEE?oc=5",
    "time": "2026-12-28T12:32:57+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0413c3ffab35",
+   "title": "5 things we learned after the offensively challenged Steelers lost to Panthers - TribLIVE.com",
+   "summary": "5 things we learned after the offensively challenged Steelers lost to Panthers &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jMVRSeEJveURsbUowNU04V0QxaDZrUEJ2aE5DaXJqcHRVc2twdWp1VFIyOGJvQWY3Yy1BdG05bHF0UG0zUTNCZVZ5YklpX0pIcjBlOHVn?oc=5",
+   "time": "2026-12-28T12:21:10+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "86f99aa82fda",
+   "title": "Steelers: Four big questions - 247Sports",
+   "summary": "Steelers: Four big questions &nbsp;&nbsp; 247Sports",
+   "source": "247Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPZVcyYTZqdVNKR3dDbi1BUDg4N0JJZUh4a2ZVYVo2V2h4U1F3TlIyNXJsNlJIRFZVUXVLOWs2Y2MwU2w3TERkYThmRFg3TzJqcTlCZTZ1MldFRFR3UnVEVUN2akxTUFNHcGtSUHdIOUNqT1hYdVdpN3Q1OXhtTjMtcGVZVENPaDdVLTgxYW9GZTZjMTVya3FN?oc=5",
+   "time": "2026-12-28T12:03:38+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -75,6 +198,28 @@
    "source": "NFL Mocks",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQnZ2QWl0ZlRhS3VpVjJnLTRTMTJCaEJ6cVVMOE03QTN4dEhwY2tGd2JUYUJHVW9BaUxwVlB3MmJ6Tko3d3V5ZTZtSzgyUE5sVTlJM2FXTmN6QXkxb290R3JpdkY3OW5fVDNRbGJPVWpxMjNyOV82OWdCVWZqRlZMLTlRQkFlTHNRcFkxSkFhaHRnYnMwdTExemVLMTg0V1cyRXJ2ZDlR?oc=5",
    "time": "2026-12-28T11:45:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d5d3efd877c6",
+   "title": "Carolina Panthers vs Pittsburgh Steelers Live Free NFL Week 16 Game On Dce 27,2026 - Steady",
+   "summary": "Carolina Panthers vs Pittsburgh Steelers Live Free NFL Week 16 Game On Dce 27,2026 &nbsp;&nbsp; Steady",
+   "source": "Steady",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNNWVvLVBVbXNJelNQc21LN1BpUy1KVkY4bDBaX3huNnVLSE9ucWE0ejBGand1dTBBVlg1SHl1OGFUQi1FcThHUXh2bndtUEs4NnZuWDkyWFJLUjN2RmZHNTRLbUlNcU5VdVpZdFFfaE5yVXYzdTFUbzI4SlpkQW5vRm92RjdnbUJrdUxrMWREMFpqdGliZFRhVTlLWXpjWXR4a3lIag?oc=5",
+   "time": "2026-12-28T11:41:43+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "043171adc72c",
+   "title": "WATCH*Pittsburgh Steelers vs Carolina Panthers Live Free NFL Football Game On Dce 27,2026 - Steady",
+   "summary": "WATCH*Pittsburgh Steelers vs Carolina Panthers Live Free NFL Football Game On Dce 27,2026 &nbsp;&nbsp; Steady",
+   "source": "Steady",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPazliVFYwelVYTzBBTk5KVHdNYVB3djNpVTQ3MkR3QzltQjR3QnZ6RkdnRUZ3clk4bDVXYmM1MXNpS3dTU2lWdXk4M0c1Z0lheGNMTFcwNGVyZFJFVF9DZjgwdnAtRW53eEpTQm9zTWlfV2RzQzMxS0FyZFJDcnZiM1o0OA?oc=5",
+   "time": "2026-12-28T11:31:47+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -254,6 +399,17 @@
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "0fa642a61278",
+   "title": "\u2018It Was A Tough Day:\u2019 Mike Tomlin Weighs In On Steelers\u2019 Putrid Offensive Showing - Steelers Depot",
+   "summary": "\u2018It Was A Tough Day:\u2019 Mike Tomlin Weighs In On Steelers\u2019 Putrid Offensive Showing &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPLTR5WEpWdml0aFlCUW9KbHMxeTFuVHNQMTNmeGM4R2VhUjJWb2lOd2w4M0JPUGhXX0wwTGxnN1dUWndqd1paeGJXa3BZT093Y1NpdXU2bUJQeG45M2FfVWtOcUJ1a2lST0VSTkNKRTkyWE9lUkhjd1EyNGNSa2JveHE1eGJpUlRXaHYtLUhiT1JhMEIzQnRZTWJiY200WEJRSHhFVEEtbG9KcEJfcHpBbVp3?oc=5",
+   "time": "2026-12-28T06:34:53+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "b4dac566e0b6",
@@ -582,6 +738,17 @@
    "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPc0pVb0N3WFFDT0lnUFF1STlRQnQ0ZXZBZm1DSE5wczgzd3U1YlpUT2NtaWw1aVVUZVpHNkc2MEFEZDJpZzlxZ0o3UlVRcnF6T1lDclZSMF92U2FPekh5Y091bm5oeTUxaHlJS3ZIYVhaRHBzV1BtckxIUl9DWnF3N1JRakd5OFpKcXJIaXVwR3ROOHFIdzNuTnJ3RE16aE5kdXlRd2xEVXh2TEZLR1Bfb0ZLODlMWlBoQk9JdUdxUUFJSWdaUEhiVkM1Nm5WR2NvNGVNSGhqRDR6UTZEeGxZejkydzdGVlVadHpYRWUtYXdFMkUtanZNNlFvZ2llZEIxQmFYTnVGWG1xUQ?oc=5",
    "time": "2026-12-28T00:44:15+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "d9c9e34dac3c",
+   "title": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard - ESPN",
+   "summary": "Steelers to start QB Drew Allar in Week 17 after rookie replaces Will Howard &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc3d4U2MzZ2YzVWhaelFXWGhIRWRaNjYtNEUtMzlOc1Z5UENHd2p1b3NRZmNRVEJndGZGLXBRemd4Mk1OMnhTMS1IdkVmenBRWEZIMVdKRGVVZ3R0b0tBVFVtTkUtb0xzYUlMUmh5dWk0c2l6RVRuSVVhMmpkc0NkYmF2eWNub1lJdGc?oc=5",
+   "time": "2026-12-28T00:44:00+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2036,171 +2203,6 @@
    "cat": "Players",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "1156984d5b4f",
-   "title": "Former Pittsburgh Steelers\u2019 Top Pick Has Joined Hated Rival - Yardbarker",
-   "summary": "Former Pittsburgh Steelers\u2019 Top Pick Has Joined Hated Rival &nbsp;&nbsp; Yardbarker",
-   "source": "Yardbarker",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQMUxKZmE0dXNMMl9qdjdIeThVbDNfeTlPcjkwZl9CRXI2MFNSaGNNUUtTYnhUVEx2dlFfTUdBTklBU2Vpb3JIV1lWYzdILXNOUnNVVmp4bVZja1pRVWI1emJpMmRZMmpMMVVXN2xnR3VJdEZXNWt5RXVzZTMyM243QnhBMzUxTTY1dURZOGZsVFY0ckMtOVh1ekVmRjRNUkZQRmF6V3d5eWo3eVQyVXpJYVNXTG9neWc?oc=5",
-   "time": "2026-12-27T20:13:43+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8727d04298e2",
-   "title": "Steelers CB Jamel Dean Exits Game vs. Panthers with Injury - Yahoo Sports",
-   "summary": "Steelers CB Jamel Dean Exits Game vs. Panthers with Injury &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQNTI0cF91MlBWTkFqMGxRRWJmdzc5b0RwWHEzZDVxU3RKLXVfOXZhT3JNbWduVkFnZUZWRktyOERFNGw1MklzM3BpQmlaX3NQajJUaGdCLS1LbXdGbTZjRUVGanlnTHR1MkdBbU40NjUtcmM4b1F4eThFSW9nQ1h5TFdaZjF2Nmxn?oc=5",
-   "time": "2026-12-27T20:06:52+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "da7d84244e49",
-   "title": "DK Metcalf echoes Jaylen Warren's concerns about \"culture\" of Pittsburgh offense",
-   "summary": "Some players on the Steelers have been careful not to say things publicly that could make things worse.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/dk-metcalf-echoes-jaylen-warrens-concerns-about-culture-of-pittsburgh-offense",
-   "time": "2026-12-27T20:02:44-05:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4c2eaf105bef",
-   "title": "Steelers Make Final Move With New QB Before Key Panthers Matchup - Yahoo Sports",
-   "summary": "Steelers Make Final Move With New QB Before Key Panthers Matchup &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPRC00SkQtVG5JRGd2TmxyWVpBX1h4Q3NyS3ZkY3VtMnN6a2FFb3lwU1JzdmhHajktM1dMVnF1eGxoZ0pvMEZ4eXZHZmZQS0pwX1dTTmlrNmkwQ0Q4ell4b0FIM3J5TXVoSWJhWFVXUDdrT3ZuZXFaV0QyVEJVWkk3NTQ3SnhWQQ?oc=5",
-   "time": "2026-12-27T19:51:03+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c8ae9d5903bc",
-   "title": "\u201cHave Some Respect for Yourself\u201d: Ex-Steelers Player Urges QB to Turn Against Mike McCarthy Over Name Blunder - Yahoo Sports",
-   "summary": "\u201cHave Some Respect for Yourself\u201d: Ex-Steelers Player Urges QB to Turn Against Mike McCarthy Over Name Blunder &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQZkJxM1dBbEJucmRXUkpnY3hxZU50NjRIUDBpMGZjbVlUQnpkU2Jya0dRbk5jbDZHekpjZlFLaGZaa2xMdUpIdjJCSXcyRUZGc1Y5bDVMVEtVc1h2N0NYNlRNZTB6ZTh0eDZLa2pTVWJ1b3Y0SGdhV1ltYVE1OFN2eXBZaUl6VUxfRnFpTXAyQmo4UQ?oc=5",
-   "time": "2026-12-27T19:50:59+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "994970424192",
-   "title": "\u2018Refuses to adjust\u2019: Former Steelers Super Bowl champion blasts Mike McCarthy - Yahoo Sports",
-   "summary": "\u2018Refuses to adjust\u2019: Former Steelers Super Bowl champion blasts Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNNHVCbE81V2lGd3BLVlh2b2lTdEVsakRncjJPV0ZyMkNIVjQyNmNBV045S2VOVmExOHBVbkJjcUlqQWFWaWIyZUhab2VsdlU2WURYbFpLNWZLdmVlLXZXamNwbndJYVpzVml3NWxBdTlSa1huODFfRTY3OFZpRjVqUmRLdk9qQzZYWWE1WW95anlOM1E?oc=5",
-   "time": "2026-12-27T19:50:29+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "77829ce70fe5",
-   "title": "Panthers guard Lewis suffers knee injury vs. Steelers, ruled out",
-   "summary": "Panthers starting left guard Damien Lewis was bent backward awkwardly in the second quarter and immediately grabbed his right leg on the ground before being ruled out with a knee injury.",
-   "source": "ESPN NFL",
-   "url": "https://www.espn.com/nfl/story/_/id/50893247/panthers-g-damien-lewis-injures-knee-vs-steelers-ruled-out",
-   "time": "2026-12-27T19:49:56-05:00",
-   "cat": "Injuries",
-   "verification": "Official",
-   "importance": "med"
-  },
-  {
-   "id": "b1c3b05b1257",
-   "title": "Sources shed light on embattled McCarthy's controversial OT sequence",
-   "summary": "Sources described to NFL Network the thought process behind Mike McCarthy's late-game clock management sequence that led to frustration among Steelers players.",
-   "source": "ESPN NFL",
-   "url": "https://www.espn.com/nfl/story/_/id/50888493/sources-shed-light-mike-mccarthy-late-game-sequence",
-   "time": "2026-12-27T19:49:56-05:00",
-   "cat": "Players",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "b88c49f44939",
-   "title": "Could Steelers fire Mike McCarthy for cause? Insider floats theory - Yahoo Sports",
-   "summary": "Could Steelers fire Mike McCarthy for cause? Insider floats theory &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaUFWSDVhTHpYN0dodTk3QnNMWG1ub1pFUGZycGpydDBwUnM3Tm5vX01CUHFwcE51MGlsOWNPU19iSFhOd2U3TFQ2akNYQl9KYlpfVGhUXzBQMnJaeWt2SnotSkxjalNuTDI2Rm56bGRGVC1rajI0cUJ4M1ZjdVV0d2M2eDE4S3F6V3FQdlB1Zw?oc=5",
-   "time": "2026-12-27T19:49:48+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "b7ef3778ca4e",
-   "title": "Steelers to start QB Allar in Week 17 after Howard throws 4 INTs in debut",
-   "summary": "The Steelers will prepare rookie Drew Allar to start at quarterback in next Sunday's game against the Titans, coach Mike McCarthy said.",
-   "source": "ESPN NFL",
-   "url": "https://www.espn.com/nfl/story/_/id/50896428/steelers-stick-drew-allar-qb1-week-17",
-   "time": "2026-12-27T19:49:29-05:00",
-   "cat": "Coaching",
-   "verification": "Official",
-   "importance": "med"
-  },
-  {
-   "id": "de95a484fbea",
-   "title": "\ud83d\ude08 'Steal City': Panthers troll Steelers multiple times to lead NFL's petty posts",
-   "summary": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
-   "source": "ESPN NFL",
-   "url": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
-   "time": "2026-12-27T19:49:29-05:00",
-   "cat": "Game Day",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "4efa4d9580d7",
-   "title": "Panthers lose LG Damien Lewis to knee injury vs. Steelers - ESPN",
-   "summary": "Panthers lose LG Damien Lewis to knee injury vs. Steelers &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTFhmY19jbUtoWDd2ZHZZYl80S3ZjUFFsZDNMOTI1MHZQejZaT09ITDVCdVRkVEl3TnNTZ3NJbVRXcDNwYVJZbjZPQlFOR1lQX2UwbURRdkhLRlQ3STNvWnlNcnZtbkxUVXJDaHJPRmhlVzVsLXVSZ1NBUEF6RUx3OWd4bmVIY1Nta0NPWk9nTWgycE5ZTFZKNWpJT0h2YnJHWVU5aTBR?oc=5",
-   "time": "2026-12-27T19:46:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "97774e972c84",
-   "title": "T.J. Watt Continues to Climb NFL Record Books - Yahoo Sports",
-   "summary": "T.J. Watt Continues to Climb NFL Record Books &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNUm9xSlBJM2NYTWdMMWVMemZuaExxb01NdUpmRHNjbTNhdjBWaE5TckcxX2RsTHFyaVJLSW1PM1dKMC1MT19xX2YxSUtrZ2tBQXFWSklGa2gtM3p5YldDaXZjYm5FRTJ4X2xSZVZ4THNTM0ZjMGUzZ0tPQTBrc1lqOUtSVQ?oc=5",
-   "time": "2026-12-27T19:33:43+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5bbfd77f7b1c",
-   "title": "Panthers lead Steelers 7-0 at halftime - NBC Sports",
-   "summary": "Panthers lead Steelers 7-0 at halftime &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcTR4RW9zb2psTDE3aWxhZGNwSmJoSDM3X2toVHB5TFBGcmZobkpIM05zemhrYkVPcHQtdDdDWTFvQ29fdHRqcHNqbWQxY1pFTmRydnFNNUlGSHNHdzBYaDFTQ3pGRFBzX3E1YXphT1YyRHkwYk0ybmZsbFRBbFBSTGRONExTck92bDFsaktOYWhNRUxxVGRFenhQMEtickVHNkE?oc=5",
-   "time": "2026-12-27T19:33:33+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "335ec91f1b20",
-   "title": "Steelers QB Will Howard throws interception vs. Panthers on second career pass, picked off again later in 1st quarter - Yahoo Sports",
-   "summary": "Steelers QB Will Howard throws interception vs. Panthers on second career pass, picked off again later in 1st quarter &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOdTNBNmNZNTRnT3JkeGtYc2NQc3B1dmp3OXdCMnBkTXd1M2VNVlBGVHgycTJhS29JUlYxZTlJR3lVX1o2Q3JoZHAzOE1EMzM4enZ6VFYyMVpncGdmRlVPWXBYY25RTVNYU1VSZGFLRWpsQV95aGotNFJYQUtuZ2tmQkIxczY5SnJkZnlkTkRFdlJVWkliNVVXM3FlRkpQbWN4UXpvSjRLNTVnM3FnOWdKUHVES1Z1VW8tQ0pRS3Y4SVBSa0JXZ2ZSQzJSUkZhc2hyckQ4a3FQaFFqWmMtVDl6UGppSG91b2VJc00yZ00xaXhJNXdnbTBpM08wSQ?oc=5",
-   "time": "2026-12-27T19:27:28+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
