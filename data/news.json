@@ -1,9 +1,141 @@
 {
- "updated": "2026-12-28T19:51:35.906523+00:00",
+ "updated": "2026-12-28T20:44:12.282358+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "3cfed5ec2a64",
+   "title": "Mike McCarty Confirms Continued Role for Will Howard - Steelers Now",
+   "summary": "Mike McCarty Confirms Continued Role for Will Howard &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRmdscWhRSWpMMGZ2Z2FEZlBpYTFkWFhvTVFabVhqZ3hseGU2ZnZIZGhoLUdYWjdHMjlfQzJOakdzNkIzSHRBSEg3eTdGZVZPNGtTSWpITXA4SmZwZ211b1F3cmdhWkxNMGYtakJsLXdDbkRhM2NoSlpWMUNtX0R4bmQ5SQ?oc=5",
+   "time": "2026-12-28T20:38:08+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "35e7e1319fe8",
+   "title": "Steelers' Mike McCarthy Explains Quick Decision to Start Drew Allar - Sports Illustrated",
+   "summary": "Steelers' Mike McCarthy Explains Quick Decision to Start Drew Allar &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRnpBNWE3MGgxdGRNN3BEaXQtQU9vZUlZcTBIbXFXOF9Vam5fM09OWkYzLWpqVy1YckxWQUh3QjdrdU1wb2JEb0RHaUFnSlFkT0tFdno1VEV3OEJDU3U2UDhmdHFQNWp5Si1Gdi02czhORExBOWE0TXVsbC00VFZETm5lYXRXenhhYmMydlJLSEdfTWxibW1MSjRiTXFDd0dFQncwQ1YtcWF2VGdaLTgwbg?oc=5",
+   "time": "2026-12-28T20:34:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c7ab6518c9de",
+   "title": "PHOTOS: Best of Week 16 vs Panthers - Steelers.com",
+   "summary": "PHOTOS: Best of Week 16 vs Panthers &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Xa0xqYXJ4aGllR0VINHlPNWxNYU94ODA5cTc2aVg3aWFCUTRSNFBOZGpoVVE0a0Zsejc3dHFRU0pRVmh5eGlVeDd0Z1RtMGZrZjRBYXo3d0V0TEJ5YmpUSDcxUFdqbUgyS1YtQlBHTHdvRGtD?oc=5",
+   "time": "2026-12-28T20:33:44+00:00",
+   "cat": "Game Day",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "1e8f4a299d24",
+   "title": "Mike McCarthy's hollow non-answer just exposed a deeper Steelers mess - Yahoo Sports",
+   "summary": "Mike McCarthy's hollow non-answer just exposed a deeper Steelers mess &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNRTlpWnJqTDliOUh6Ukt3NTdwWTNoZmJBQUdqS2E2ZXcyQno2Q2NsR3RhZjYxSnZBNUIwZmJhU0pQVTBFZ3QzTlZmSzNsdUJxbHZRVWdDQ3ZWRUo4SHZYczVnRmpuX1Y1YVBTNmlKR2FRbXpkSkRxQ0pNXzV1cWEtX0lRcTlqZWRqMVhEVWFn?oc=5",
+   "time": "2026-12-28T20:27:42+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9cd6a3e140f3",
+   "title": "Mike Florio predicts that the Pittsburgh Steelers could ask Mike McCarthy to step down as head coach instead of firing him - Yahoo News Singapore",
+   "summary": "Mike Florio predicts that the Pittsburgh Steelers could ask Mike McCarthy to step down as head coach instead of firing him &nbsp;&nbsp; Yahoo News Singapore",
+   "source": "Yahoo News Singapore",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQM0tKM3Q1TkhkbEdHbWJ5bTZSMXlFc1d6UmZ4dzNmUC1QTzJkbEhTc0ZOemRzdlhJNzVSY2hlb0JqdUh1N01tRXdpd0lQeGNHc25tVWYtWXhPR1ZtVDVDOGc0bTFDUjg0U2R5TUpocTFVejY4bEplbEthMmhiYVFUaFkxU2NYUHVL?oc=5",
+   "time": "2026-12-28T20:24:52+00:00",
+   "cat": "Coaching",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
+   "id": "3e58aabe6c18",
+   "title": "Steelers offensive snap counts, Week 16: Who saw the most action? - Yahoo Sports",
+   "summary": "Steelers offensive snap counts, Week 16: Who saw the most action? &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNS0hMQ2d5VWdla0dQTEtiMTNBcm8yR0JOakllOWlyX2wwdTI5V0oyTnZfcm9wZUNhVzRRMTRpd3dZb0lLbl9Ca00zSTRENmRvb2VoRHNSOE1Tc2xiRVNkYkdTNUNaZm9DX2l1TXZoVzFaWVRKaFBObG00dGJSdkJfZzNZR18wT3F0YjFpTXgzZVI4UQ?oc=5",
+   "time": "2026-12-28T20:14:41+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "e17e8e4ea97e",
+   "title": "Challenger for Steelers Playoff Spot Takes Huge Injury Blow - Steelers Now",
+   "summary": "Challenger for Steelers Playoff Spot Takes Huge Injury Blow &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcUJVd2hTYkw2U1J4bE8zc0NmRHYydERnMWR5Wl9xWlJtVzVrbVBNdjBrZzZNbnZBMXRQeVpIVGdFalgxTmZVX3dib0pLUk9Sb0ViRU55c04zdWV0bzBNTktISEtVc0FiMEo2TGNCcm5VYnBUSnJTRlVtTmZTVGFVeDE5aGMyenpxMjlDVg?oc=5",
+   "time": "2026-12-28T20:12:30+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "7976dfaf9720",
+   "title": "Robert Hunt burns Steelers after S Jaquan Brisker's insulting comment about Panthers - Myrtle Beach Sun News",
+   "summary": "Robert Hunt burns Steelers after S Jaquan Brisker's insulting comment about Panthers &nbsp;&nbsp; Myrtle Beach Sun News",
+   "source": "Myrtle Beach Sun News",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4zc0NwSTd0Mk04djlyNUtRVnhYd3dKRmhleU55ckFWaV9PdzZ4T0Z5bk9QdlVyQzhwdjRnUXBTMlJjaTFxcjZNMWl5VEhUUjQ0WTE2cEpkTmc5TU10RU9sZmRqS212Y2p0VGhsY3RyRQ?oc=5",
+   "time": "2026-12-28T20:01:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "88868753ce5c",
+   "title": "Bryce Young Cracks Milestone After Win Against Steelers - Yahoo Sports",
+   "summary": "Bryce Young Cracks Milestone After Win Against Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVF96cHN0Wlg0dzN0UTJ6N0NiSkxEc3l0eENVRmZ0MjJLQW9EUldxcWJxcUlNRnBVUjZLQjZzTW4wbkxRNWtudTlLUzU1THdGbjZmYjl3Zy1GUnJuelkwVUF6VXY0cHk0TG1BSVJWSVBWa21pdFhuYXJPQ2loLWRWekVQVGVUSG9sMFJCNkdn?oc=5",
+   "time": "2026-12-28T19:50:37+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "546285c468d6",
+   "title": "Bryce Young: 'Whatever it takes to win at the end of the day' after victory over Steelers - Carolina Panthers",
+   "summary": "Bryce Young: 'Whatever it takes to win at the end of the day' after victory over Steelers &nbsp;&nbsp; Carolina Panthers",
+   "source": "Carolina Panthers",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdF9RbE5JczFiN0ZZUWdvNTFZcUJwcTNLbnBNaXdaLVVBWFg3QllycTAwUzdsZFlaVGFFazZZYkxpTUVZU2lWMDhkckRWbGJteDZ1TFNJVmtfSFdHcnpvd2hpZGZsNVI0SXRmQ0Z1emZuWjVPU1VDbFVURzllUHJ6VjB3Sk55MjVmeWliekxLVTRtVThSdDhITmFQRDB5cVY5bDkxMFM1enVwVTQ5UXptdzhyRGtEUE56?oc=5",
+   "time": "2026-12-28T19:47:24+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c9d546ddfdf6",
+   "title": "Pittsburgh Steelers lost 16-6 to the Carolina Panthers, and coach Mike McCarthy said the situation is \u2018frustrating for everybody\u2019 - Yahoo Sports",
+   "summary": "Pittsburgh Steelers lost 16-6 to the Carolina Panthers, and coach Mike McCarthy said the situation is \u2018frustrating for everybody\u2019 &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQRl9abHpTREZLajU5d0JFVThWNUI3QkhEbW53UXJwUXBFQnZaa0dSVEgxZGl0NjRuc3ZQMmFfUzNpa1RacWkyVEFIV2kyOFUwV3dxZmYwLTJkNkJrb2pFcC1aZTNVY05uWHBhZWxjbkc2a1Z1bFA1VVlQZ3FOWnNneFNlNmxoSkV5dkE?oc=5",
+   "time": "2026-12-28T19:45:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "23d8a5237be1",
+   "title": "DK Metcalf Blames Play-Calling and Culture After Steelers Throw Five Interceptions - Yahoo Sports",
+   "summary": "DK Metcalf Blames Play-Calling and Culture After Steelers Throw Five Interceptions &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMnE4WVRIOEdoNkVqM3EzOWR6bjhlalQwV3lxSlRLN3pzREJKWEFWRlZOM1hFR05rWEQ0QVhFUHR4bzVpR2kzU21MUWthZEhKUFBleGxQUjRmQS1tN19WYVVnYnQwMUZOUk9XMDYwR21yX0pLUU5rTm8yRFdoZ0Y4anJlUFBPQ2lQTnk4?oc=5",
+   "time": "2026-12-28T19:31:40+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "9d583362dcb1",
    "title": "Steelers can still clinch playoff spot in two Week 17 scenarios - Yahoo Sports",
@@ -148,6 +280,17 @@
    "importance": "low"
   },
   {
+   "id": "eaee2984651a",
+   "title": "Bryce Young: 'Whatever it takes to win at the end of the day' after victory over Steelers - NFL.com",
+   "summary": "Bryce Young: 'Whatever it takes to win at the end of the day' after victory over Steelers &nbsp;&nbsp; NFL.com",
+   "source": "NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQenJINFhuYW0wYU5obUhvSWxkSWJ1WU9pRTZucDVfSXJUYlNObVdYX1ItS182Ujg3dVVrYV8xWDFXU1hWZ0d4QUkwUmJ5WUlJYUQxdFBmQzJwazMzTGlaTWoyNzllblFvVTVjcTZDck9uTXljQXlyTDNBNm9EMmU5SGpRa3JKME53SWNua2l4MHdUYzNiNmNpSndBdXhaSEdFWnBDT2NWSE1walMwbl9abFBZQQ?oc=5",
+   "time": "2026-12-28T18:30:39+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
    "id": "5d6e2aead853",
    "title": "\u2018You gotta fire Mike McCarthy\u2019: NFL pundits slam Steelers\u2019 coach - TribLIVE.com",
    "summary": "\u2018You gotta fire Mike McCarthy\u2019: NFL pundits slam Steelers\u2019 coach &nbsp;&nbsp; TribLIVE.com",
@@ -155,6 +298,17 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVW5hRS1fNjhFVXJwU3NQdWM3R0tQdjJDYVQ0eHpqd0VneURLb2hSZU11cGJyRW9IUTByNzUtLU5YX0ZTc1kwN0pZNEFERXBxTmg2aHZJM3VtRU1FLWNRZEhnYk1abzZFX1Z6WGRRUHd5NVR2UVl0SVpibGZzeTFNSHZ2dF9uOTBzRUlCY1Q1NXBCblE?oc=5",
    "time": "2026-12-28T18:29:44+00:00",
    "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "658e956f2117",
+   "title": "Steelers Dealt Brutal News Regarding NFL Playoff Status - Yahoo Sports",
+   "summary": "Steelers Dealt Brutal News Regarding NFL Playoff Status &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPSUR2aFFTZjFzTlhQYS1TWldHNVdtelE5dnJPUUljZGthOHNVU0x1NGVRQ3p3bWNIc1lRRzRhR25WOWx1MHJ1YzNwNXZDRjBkZjY0U01fb3NCSkU4dVFaa0tqdTdVWHpOLXh4ZE9zUVNuTnllRklqZ01FUmRuM1JQUFc0TnVIc19nNG9MUFpCellCS3c?oc=5",
+   "time": "2026-12-28T18:26:46+00:00",
+   "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
   },
@@ -307,6 +461,17 @@
    "summary": "Medina native Drew Allar starting for Steelers vs Titans in NFL playoff push &nbsp;&nbsp; Sacramento Bee",
    "source": "Sacramento Bee",
    "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGbFlzSXFtaFlseW85OVdHOUhYVEFEM2tQR3Vtam5DMlh2SUszblJ4bUI2Z21NUHM2Tm4tWnVxcXhKdDdaRmJwdV9DQmFDR25PdGhkNXRzNzM1M2x6UHRHdg?oc=5",
+   "time": "2026-12-28T17:04:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a25614460d6e",
+   "title": "Medina native Drew Allar starting for Steelers vs Titans in NFL playoff push - Columbus Ledger-Enquirer",
+   "summary": "Medina native Drew Allar starting for Steelers vs Titans in NFL playoff push &nbsp;&nbsp; Columbus Ledger-Enquirer",
+   "source": "Columbus Ledger-Enquirer",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1La1ltMjV4bWwwQWFwY2tNX0x4cnRJV1hfaktHdk9WY19HaUhqdW5NOGZEZEZHZFY3RXdDYkVZLU1NMXk1QjJyOFBkandSb2ZmcGNza3FjYUIxSUdoYUt6aFl6V1lVdkRoeEhRQQ?oc=5",
    "time": "2026-12-28T17:04:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -533,6 +698,17 @@
    "importance": "low"
   },
   {
+   "id": "46aabccec5ba",
+   "title": "What We Learned About the Steelers in Their Week 16 Loss to the Panthers - Yahoo Sports",
+   "summary": "What We Learned About the Steelers in Their Week 16 Loss to the Panthers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPa0t4TEJFMUxzalJZOWJza01GRjhTUGpIM3NQc3RweHdaSDhWakwtanVrX2JiTllmOHhOVXhaWmFWd1kzc25tcTVZV1hRRnFLUHM3eTdkQXYzdTNmN29rTFk1OC1vVVFUQkpwRHN3dzFwMzRrV2pPMU9TdHRaSjRwTGg5b2V0VUxNR1E?oc=5",
+   "time": "2026-12-28T16:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "562faa438ae2",
    "title": "Steelers news: Pittsburgh's QB debut roulette not seen since 1998 - ClutchPoints",
    "summary": "Steelers news: Pittsburgh's QB debut roulette not seen since 1998 &nbsp;&nbsp; ClutchPoints",
@@ -627,6 +803,17 @@
    "source": "BVM Sports",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcllKM2Q0Uk9GNzYyQnhWY3Z2X1prcVM5SDI4ZFRtR2lNTzJpR2ZvTUtGbmIySnFvY01zeUFLblBRWGFQdUhESVhJVDNwS2NodGVtSkdMcWRLcUpLUXM4czdtTGU4aXBtUUpUX1hpYWpCeWdhbjBNdHJnQ0pGUl9uYUdYRHB6cnFBMks2TGFWdVJsY2dvREhuYXhqZGVGWkJlVWJXQXNrd1FBdzkta2w0a3RkNS1Rb2NLN0cwN2NTbzhDUQ?oc=5",
    "time": "2026-12-28T15:21:36+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7a1a18e8479f",
+   "title": "Steelers most to blame for laying another egg vs. Panthers - Yahoo Sports",
+   "summary": "Steelers most to blame for laying another egg vs. Panthers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNVFRHS0JiaEtRYU9tM0pEYnQxTk4wbWRZenVCbXhjYlE4YmszRXFYZTRUeW1DSy1DdS1qQ0NkMlA3ZkFfMHB4aVRaTFNTdGhZUzBiMk1iZ294SHZUWVo0andTNUEySEl4Si1JMVRfYUVRczVpcUIxRDFTM1V5bUVnd05sdFdEblZheFlvQm1rc2M?oc=5",
+   "time": "2026-12-28T15:20:56+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2015,193 +2202,6 @@
    "time": "2026-12-27T22:43:18+00:00",
    "cat": "NFL News",
    "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3b3a1792a398",
-   "title": "Steelers Players Blast Mike McCarthy After Loss - Sports Illustrated",
-   "summary": "Steelers Players Blast Mike McCarthy After Loss &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNeFUtUTNGeDY5dF9ockJBdnJkaGFkUEI1Wkw1N3ZCZTZ2cFdkcTFDaVpCWjdvUEJnTE5SWi1Uajctdl94YU9CbmhfTUFaWHBtWDVqYmxRcnJUSmFFRzJ4czB3dlZaZGZrVzBQX1hRd2xGdy1LOVNVai1ZSWJFaG9INWN5NE0teXQ4UjQ5R1lPOFFfcWM?oc=5",
-   "time": "2026-12-27T22:42:48+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f7ba40478568",
-   "title": "Steelers To Start Rookie QB Drew Allar vs. Titans After Benching Will Howard - FOX Sports",
-   "summary": "Steelers To Start Rookie QB Drew Allar vs. Titans After Benching Will Howard &nbsp;&nbsp; FOX Sports",
-   "source": "FOX Sports",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONzkzSmRPSUNuMGxWRkFKNU14RkdPRHZPbFVXV0Q5N1NzX1RtV1lybTZTLVlsN2FvVTlCTmZTUEpPeF9LenRaelhiTFRPWkJzekRBUGtHc3h4TmFleE9lcERUcTZCejdiT21QaTJxUnd4S3dSSHdGaThVSzVpdDBSMXJoT1pQYmlpOXRQT1BNMmFzWFZHODlheHNrNU54bEZGTG9uVzlneXhBZ2lKekU00gGvAUFVX3lxTFA3UjIwanVITTlKZ3RMcnZaOEhPanRTUnE3SzdPOHpwQmhyMXI4UTdjc1RjUzhINlFBUmI2a0VlSGMzZlpKQVBrVFcxNEsxR0xsMzFyQXJXWUJ0Zjl2LXJPWm5SR2hEMjZlOXY5aXV0LVRYbUxMN3I4ZHd5akE3dGYta2hjSXYxSGhrQ2hIZU9xNE0zeWpTbGVnRWlSMWhuamRFYzVycDY5VnZIZE1NUUU?oc=5",
-   "time": "2026-12-27T22:42:44+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6f26eb1d75ce",
-   "title": "Drew Allar is the Steelers\u2019 new starting quarterback, and the team\u2019s playoff hopes are suddenly riding on him - PennLive.com",
-   "summary": "Drew Allar is the Steelers\u2019 new starting quarterback, and the team\u2019s playoff hopes are suddenly riding on him &nbsp;&nbsp; PennLive.com",
-   "source": "PennLive.com",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQTDROSUNVQTl3RF95dE5CT09wQUtvdFEtY2dObkhjUklib3pISFNNRzVQazBFYkYtVjE1WURhOUxfRGhuUUNScENVRzY1aFk0dEJBRlpwc0c5aTdSMXBCRnJQdlVpakVjdHR2Y1FCZGh4cGVhaWZhc01hcVk2MUExUUx3OUNfQ0NmU25UanV1Z2hObWFVeEtPcDU3NExrdkpyZXdHSHhGZDRQdFRBY1g3MDVmSDdNNXBjMlZTS0JheUoxeDFYZkpRMEhra2VTclRpcVlwcDE5TVZxcWZabm45eVF4RDBUc05f?oc=5",
-   "time": "2026-12-27T22:41:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "de972a369eb1",
-   "title": "4 instant reactions to the Steelers disgraceful performance against the Panthers - Still Curtain",
-   "summary": "4 instant reactions to the Steelers disgraceful performance against the Panthers &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQLTQ0VXBBZ3BDX3BoTmtuUDB1VG8yMERsdXRfU3RKVjdIV2tkTWtPOGlRTUFiVFRaNzlxcnE5cmNMOXQwUGRWNnlEeS1SdXQ2SU9NNUd0a0VGZXFuOHRyNVhybUlFQXVhMTJrbjlMU3BrRmx1OXJ6bUw5aDdfbUVyM3NWS2M0MHVfaUo0TFhfeXZNeFo2ZXBrZEVkd1luSm8wOTNoT2pEVVRIazRhdnV3Y0ktRzZQUkhoTXFV?oc=5",
-   "time": "2026-12-27T22:37:24+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "063a014679b8",
-   "title": "T.J. Watt on behind-the-scenes efforts to fix the Steelers: \"Clearly, nothing works\" - NBC Sports",
-   "summary": "T.J. Watt on behind-the-scenes efforts to fix the Steelers: \"Clearly, nothing works\" &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQZzlZa3dCNjJoV2xWb3lkejVScjEtN28zLXRzdFd0ek5ZSU1VRmpBR09JQ1ROXzkybk1vNVU2OWxDZm05RWJfTEYxeHZuX0lla1NtUEF6SWJ6SDItVUFtR0FWOERSclVBWDFaQVMzb0MxYkgtUkFLQTBRbDJTSjltRmlUU3ZDbXZWc1dXb3FQNnQ0RDZJbUpMM0dyRmFDX0VjQXBsNmxxYWxQTklzWUVDb3pFS0M2RHFYUHo2bkZONWhqRUN5RXpSaG1ZRXA2cGJnY0taWXNodVE?oc=5",
-   "time": "2026-12-27T22:35:27+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b2b1b11fc4ab",
-   "title": "Mike McCarthy changing Steelers' starting QBs again following Sunday's disaster vs. Panthers",
-   "summary": "The move comes after Will Howard threw four interceptions in a loss to Carolina",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/mike-mccarthy-names-drew-allar-starting-qb-after-disaster-vs-panthers/",
-   "time": "2026-12-27T22:33:59+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1c0efee504fe",
-   "title": "Watt is the Steelers Player of the Week - Steelers.com",
-   "summary": "Watt is the Steelers Player of the Week &nbsp;&nbsp; Steelers.com",
-   "source": "Steelers.com",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1YeHFjYWoyVmdrZXFfMTFHdUZXOE03VzRWWWlFckN2RENPS19jNW42UWdNRUlBejBFUEtxdVR4U1F6TVRuekZLcWNBZVFfQlc3M3Y5Zm8yU3V2TGs2elZucHFBamVfVU1CMXdLTEVrSElqdU84RHdyTg?oc=5",
-   "time": "2026-12-27T22:28:59+00:00",
-   "cat": "Players",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "c8483971d65e",
-   "title": "Steelers rookie Drew Allar to start vs. Titans - WPXI",
-   "summary": "Steelers rookie Drew Allar to start vs. Titans &nbsp;&nbsp; WPXI",
-   "source": "WPXI",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQlZ2UjFFdE1LMzNtTTRPVEFab3h6bFRCX1Yzczhpb0xXTU1ZUkVxUGRzZ3kxNUxXakJnZ09aTVBranBXak8yWkZETWR6eUtJT21ESFQ5LTBOdUQ3S0Y1SEhCNHp0Y2VpZk9vb0lmQkUtYVM1LW5DeURNWHRqUDR2SDY0bUQ2OTUzVDVZeWtkUDlNQTUwTGNONGxORUtEeXNzNUNjeEs3c3gwWFVhZTJFRG54RjZxRnFQME12YXlBRdIB0wFBVV95cUxNY0dnd1I4OUdLYmtJM1Z4N0kwR01KMUE5cXdFZE1yMVA0RHR1NDVaelBLbXRidkpKZ29ZbU5sRmZTZTdMQ0hHN3cyTzQ5NHFiZ18teVdIZ29BSTcxeXJmNXBIenV1Zl9FYWE4WjczYmlObDk5cm5mUE4zLWRURTJ3QXFGRE9saUNWMVAtSHVxVk5Zd0ZHU0tCMEFHMWkwSTgwQ3dyNlFWV1lQYm1zTWtEYURqT0FKSHJVOXd4Yk8yZXJIQ1JoeDRQYlpNWG4yZHRPeTE4?oc=5",
-   "time": "2026-12-27T22:27:57+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d6e60a685771",
-   "title": "Steelers Rookie Drew Allar to Start vs. Titans - Steelers Now",
-   "summary": "Steelers Rookie Drew Allar to Start vs. Titans &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE93M3F3MUJzLTZ6M04tUEFBUUN1UFFKLUdySFZkMGN2cUFadU1mUTlCbnFkSGg0bjQyTThmY0JmOGxkR2dCT3NhZU9zS0dacVNqdUFfbEFraE5iVEpZNHFZX0NLaW9VanpORFo1dGVKb1hzXzVXT3A4Qkl3?oc=5",
-   "time": "2026-12-27T22:22:50+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ae63d4a5a0bc",
-   "title": "Steelers set to make another change at quarterback - WKBN.com",
-   "summary": "Steelers set to make another change at quarterback &nbsp;&nbsp; WKBN.com",
-   "source": "WKBN.com",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQT1dwNEt3Y1FKWFJubW53aE5Dc28yY0pNaHlYZ0hCT1Y3YzM2MnMza01JTmVWd2cySVlEUldaczNoZU44SXZqTFUzTWxyeXhvcGg0ZzVQZlVlQUh1dUNxcFc0Tl90VURTbGFYZXkzVENXOU5iRktfTDdLSndHTWlSMmhZT2xqbmZEVEZmUHp2bWFVRXV2VEFXeDZpclVETHI10gGmAUFVX3lxTE5mNzFFb09wTDhqakItaDVxNjZHa3pSWlJUQnplVVNES2JLSTBXTjU4d0M1ajV6em15UDJjcldqVV96OHFzOWQ1REEyRTlOTjA0ekRkVDNYY1RqTWU1MTdZYzNQQlQzbGNvV1h2bzZXTHRuU1VyZ1o0c0RKUkljallmc1dZbzkxM3ZoNVZ0NTg0eVdDMFNMakNsOHpxSHFCT2MxSDMxRkE?oc=5",
-   "time": "2026-12-27T22:22:40+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "72ef019a8b08",
-   "title": "Steelers to start QB Drew Allar vs. Titans - Behind the Steel Curtain",
-   "summary": "Steelers to start QB Drew Allar vs. Titans &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeHp2Vm5qYlBjN1ZMbjFlTmd4TUhrMkpxa2V0VEpIVG1kYlRBNkNWVnlMcktja19GZ2RUOU5LcENTXzB2NmxPejd1Vmhidk51bkFHZEhaY0xtU1FER3Fabm1HaDM0ZHROZTlONXNqQXc5STY0SHdVZG51TkUxQ0JKUGczTHRVbjhEOHpqSVRNVDBzSzd5dG53TzViTThWUnYzWVEtTENsYTBLYy1VMXo4ag?oc=5",
-   "time": "2026-12-27T22:21:34+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1675639ffcab",
-   "title": "It\u2019s Time for the Drew Allar Era in Pittsburgh - Sports Illustrated",
-   "summary": "It\u2019s Time for the Drew Allar Era in Pittsburgh &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9fUlJrWGZFZ01HNF9FNTBhSnJuQW81Wm95S1JMZFF4TzdmWDEyT0FrS3BFNU5mbHhsTDBpRmlrSGs1dENiUm9iM1BxY2xpVkFEaWRoRVlsTmtxMFJhc3NuSW04QmJ2dXQzNUtiLXlpSS1RQ05w?oc=5",
-   "time": "2026-12-27T22:19:49+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0a85444f922b",
-   "title": "Steelers HC Mike McCarthy Announces Drew Allar Will Start in Week 17 - Yahoo Sports",
-   "summary": "Steelers HC Mike McCarthy Announces Drew Allar Will Start in Week 17 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNclh1Z3haWkNzZDlDcFlPUGg4d09tb0YxVFZrc29abHlkd3NHWFlNMlM1aUY5V3dVdFdBczkzS2xGUy1zWG16ckFreS1LV1FqeldNaHBaa2FTSVJUWnR6emtIaVk2OTNVcnhOU01QRWtfRDFEclF1d3Rsb0tEcmVRYk1SZ242eVhyRVFJWjdaZnhDdw?oc=5",
-   "time": "2026-12-27T22:19:28+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "698dfc260b3a",
-   "title": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights - ESPN",
-   "summary": "Carolina Panthers vs. Pittsburgh Steelers Game Highlights &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNWlZocHB1Y2lUeG5WUkh5azhqR2xsMFVFRk5TRG9RcXAySmVZaFppWFd2TS1QNTVVQjdfOVZ4S1A5Vl9NTjlRT1NkODJhRnY0WVFaMXlmT1p5Z1B0MFdHR0Nxd0lONEVfZHV2bXdyV0xpeVJ4elFDZmg2UGZDY2MwcjF3dWhPZ1pQSW5JYmZGc3hQMW9vWmYzemJLTjk2R3VEVXIzWA?oc=5",
-   "time": "2026-12-27T22:16:26+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "185652b06fed",
-   "title": "Biggest winners, losers from Steelers' Week 16 loss to Panthers - Yahoo Sports",
-   "summary": "Biggest winners, losers from Steelers' Week 16 loss to Panthers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPb1lRaC05TjB0NGFoSW5icnoxTFFSUVA2RUUxQlZtaTFSb2JYQ0QyTV9LNW5rME15SVItZ1dlQ0dsbk5JblZlM3UxOVhKLXJ6cHlXMFBMV3BpU1NhOTRxU0tfQzN5eTBQZDRRaTZCSlJaeFpOMHkxdDNrTzdhaGNvSDNUb0lfc2k0QWJXZGthRW1sdkE?oc=5",
-   "time": "2026-12-27T22:15:37+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "79a359dce548",
-   "title": "Steelers to start QB Drew Allar in Week 17 vs. Titans - NFL.com",
-   "summary": "Steelers to start QB Drew Allar in Week 17 vs. Titans &nbsp;&nbsp; NFL.com",
-   "source": "NFL.com",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOYnpFMkgyNHV2Ulk3aTA1cmN3S0RpQlhUZjRDZ0JCVzdOVkt5SW51cUpLcWFDNzRHbmZNQnVsSzRfYjlYV2dqYkJZZUpoNVJLOGRJeGNsSVdzMXk5RHMwVXQ4MzBqN1lvbS1aR3BJdWdXOFhaOE1sejEwMUE5R2ZHWTlfNA?oc=5",
-   "time": "2026-12-27T22:12:59+00:00",
-   "cat": "Game Day",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "aa17f66d5740",
-   "title": "Carolina Panthers' top plays vs. Pittsburgh Steelers | Week 16 - NFL.com",
-   "summary": "Carolina Panthers' top plays vs. Pittsburgh Steelers | Week 16 &nbsp;&nbsp; NFL.com",
-   "source": "NFL.com",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1BeG9mVG5iRlQ3d3Z2cDlPSG9rZVVzeHhhX2d5VUhIOWM2LU9ZcHI4WTBZOFdQVmFqSDdIdUJucU9zdWFzVTNoclJDeWdyX3h0WmE1Z1RHQ0J2cTZsWkppWHFJdGpYY1lYd2t5V1NfXzU0SDA?oc=5",
-   "time": "2026-12-27T22:09:25+00:00",
-   "cat": "Game Day",
-   "verification": "Official",
    "importance": "low"
   }
  ]
