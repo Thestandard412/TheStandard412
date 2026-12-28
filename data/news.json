@@ -1,9 +1,62 @@
 {
- "updated": "2026-12-28T22:45:44.566259+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2026-12-28T23:43:24.711643+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "ad379906ffad",
+   "title": "The external heat on Mike McCarthy is ramping up in Pittsburgh. Drew Allar can lower the temperature - The Messenger",
+   "summary": "The external heat on Mike McCarthy is ramping up in Pittsburgh. Drew Allar can lower the temperature &nbsp;&nbsp; The Messenger",
+   "source": "The Messenger",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPRGdHSUoxM2hrOXkzc2t0YlV1dGpqX3o5RU1LaV9aaTkwemF6ME84QVcxbG4yVTEzZEVjdFo1RUZBbEQ5WWptcm5ISEVLWkhvTFNFdU5CbUkySUp5V0NVRlJIVlNYbnFxdU5UTDQ3S0NkVFJ1N0NneU1wZTNPSTVCSE5zY1hDVFRBdjNrNXZyVnBSR0JldElqdWhSRQ?oc=5",
+   "time": "2026-12-28T23:34:30+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5a53bee45ee1",
+   "title": "McCarthy: Steelers' 'best interest' is for me to remain play-caller - theScore",
+   "summary": "McCarthy: Steelers' 'best interest' is for me to remain play-caller &nbsp;&nbsp; theScore",
+   "source": "theScore",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSmVGS1AydGpGOUtsaXQ3ZFBQVnZDejRWVHJOczlzblp3ZEp2RHhycnl5RnhHMXo3OXY4SEE1bFV5SEVLQUV0aUt3aEtmOGU2NTNFN0prbVZIRWEtbTAyY0UxZ1lwRDNBb0JiU19QUzBXRUhsUnJCOFdSam45b182WE5Wa3cyenJGSVNEWG4tc3d4Y2NQODVTc1JkYXJDVDZXMGU5QzE2amVuZw?oc=5",
+   "time": "2026-12-28T23:23:50+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "fb45bd604eea",
+   "title": "Steelers HC Mike McCarthy Has 'Extra Meetings' to Fix Offense - Yahoo Sports",
+   "summary": "Steelers HC Mike McCarthy Has 'Extra Meetings' to Fix Offense &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNRVJINHBGeFNNY25FRG1mX0t5QTQyZGZRTDVUOUhBVXFabTRLTnRvbzIyZzI1NGxlU05leWw2TW1tNWhWdEhna1JxZmJpUUlrMnVLbFQ1cDNqdXU1OUdLN2Z5dG9LVjlITklKbGFHNHNlWDE3b19QWUpjX3FmU1kzanpuSGMwYnZqVVBCXw?oc=5",
+   "time": "2026-12-28T23:09:17+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7b4f58e1ccf0",
+   "title": "Steelers notes: Will Howard will serve as No. 2 QB, Mason Rudolph could return this season - TribLIVE.com",
+   "summary": "Steelers notes: Will Howard will serve as No. 2 QB, Mason Rudolph could return this season &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yY3VIajNKNm9NVkxHVkplaWVaTGRjQkJBcDNkOUFiR0hkUG5zR3RmS3JqeEtVNlNPT3BXbTdqSWdBbG83Q1dnVEMzMVAtSnBNd2tkemZR?oc=5",
+   "time": "2026-12-28T23:01:21+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "92fdcd895779",
+   "title": "Steelers to Make NFL History With Unusual Back-to-Back QB Decisions - Yahoo Sports",
+   "summary": "Steelers to Make NFL History With Unusual Back-to-Back QB Decisions &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOR2hPd21ONEQwbTIxWDV2U1VyMy10eFdiTnFLM016dXMyRUJhVldMX1lZRm92X0FFVUliLS1yTmc1WXNnV1o2di03TF93aG1CQ2hhT3BHQ2xSdmlMcFhFbC1vVzVxLUllZlNaazhLM19sVXNqMjdwUDRXV2xTZjI4cGhXZVVQT3ZoWTZNdU9nYw?oc=5",
+   "time": "2026-12-28T22:43:09+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "42fbfa9e8585",
    "title": "Steelers Tight End Pat Freiermuth Sends Message to Will Howard - Steelers Now",
@@ -12,6 +65,39 @@
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOemxXb0JKU2c1M2NGbGpPSzE5d0J1NzFyVVlwSDJ3T1hYY2dZMUt5Ykp3WXdaN1pwdU9wdnVBalluX2stRzBfd05mNDQ1RmtCWHBSUzJCS0hTbnFnZ1ZmdlQ2Sno5YUJDQzRxMVFWMHA3Mm9LUkFsdGQ3T0hQa3ZmVUdhbGc2TEdxYjdwMVJyX3U?oc=5",
    "time": "2026-12-28T22:42:30+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6d4d8bb3475a",
+   "title": "Steelers Tight End Pat Freiermuth Sends Message to Will Howard - Yahoo Sports",
+   "summary": "Steelers Tight End Pat Freiermuth Sends Message to Will Howard &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPa1p1dlo0eTFxbGRrQ3ZMWjVKLWFyb09XdlhlRnJCZDhXTVprMmFmaTJ5YXhYN1BEaEZCNnpzOUtqMkdSemJTZjVKVWpCd3gteEY4WXFjLTRpbEdtQzJ0dVdDZ0UzZHpqWlBVcHVBOHlXYnlEcTZqbVREbHM4RFhvYU9fNGVJVjlib3g5SkdnRQ?oc=5",
+   "time": "2026-12-28T22:39:24+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "00468c7feaf9",
+   "title": "Steelers news: Dan Orlovsky reveals how Pittsburgh went from the standard to a 'mockery' - ClutchPoints",
+   "summary": "Steelers news: Dan Orlovsky reveals how Pittsburgh went from the standard to a 'mockery' &nbsp;&nbsp; ClutchPoints",
+   "source": "ClutchPoints",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNcEwyNHRUQjdiZ2Z4M2pDUEZjeEJXRTk4WXljS3ZycTZDamhNNlVLemI3anF1bUdyUXA3TFRUQkNSa1FsMGJFb3p2UUh0RV9KYkdMWXAwTDhkcVl3S2Zyd3pQR1QyN05xd0E4akpfbnppaFFQcWRRMW01dTJubXB1cGltdHh3WENyTm53Zmk1YVI0YVdFX2ZfY082R3hlc0JkLTZ2RlpRRmVaSS0xQ2JydEM2NS12NlZYQWJBdnltY2RCeHNENm5DamV3NldlNzA?oc=5",
+   "time": "2026-12-28T22:39:14+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "041d736ae780",
+   "title": "Steelers name Drew Allar starting quarterback against Titans - WTAJ",
+   "summary": "Steelers name Drew Allar starting quarterback against Titans &nbsp;&nbsp; WTAJ",
+   "source": "WTAJ",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPMFpmcGN2QVZlSnhYUFJvUG1lWkpTSlZYMzVodzdrM1N4UThPNnA4WEJoNTh4MkZyekNjMHVVZlBPVXN2U1JsaWplNVpxaWNEdkpoMGJyTjJYSk01Zk5xRkg3VGlzNGVQYnRTbnlJeGtRQjNCYVBFZFZtZmR2N045M0RGQlBCZTNLekpKbm84SnJrRlpBUkRrUjhoaF8tZ0JId0w1R0cwTmJiUXE40gGyAUFVX3lxTFA5OFlfejVfREpuS2FvcTQzNHprNE84dE5ab05PbkZPbTltWG1kWms5ejlGc3RsZTJjbkZ3aFQ3YXVuSXM5SWl0bXVIQk1USjh0eW1FUnQyQlR2OXUwc1JCVDRiSlhyempIclhuaHJ6TFBDZ1B5T2tCSmU3YlFaWHAwa0ZMX3E2N242Szl3OFhDTXFCaXhMVE9UdUdBa29oUkthdjdhODZJQzhSZ1RSNkVJQWc?oc=5",
+   "time": "2026-12-28T22:32:28+00:00",
+   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   },
@@ -44,6 +130,17 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPekFrS0ZXdXJEVjNyUmtUSEljQzR0Z0dXUVpVT1VUN1FqeFphY0RIdzY2X2ZEV2RKU3l0ZUVGUGFzN1dUY0IzX1FWRGx6cXc4a1IyQnNTbm5NdFEtR0lzODZzanZRcWNuZHVIOTFOU3FxS2c5MjhCYTlMQ2pOYXJFb3M3VEdXWF9xOHFjY202dFlqZ0IxcGltOQ?oc=5",
    "time": "2026-12-28T22:20:09+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4312baacfb48",
+   "title": "Mike McCarthy Says It's In Steelers' 'Best Interest' for Him to Call Plays - Yahoo Sports",
+   "summary": "Mike McCarthy Says It's In Steelers' 'Best Interest' for Him to Call Plays &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPUGZ4NWg2TW44R19BcHN4UVRoT3lScXcwYjgzMkZ6MzBYSURFN1I4MDliLUZvUUpxcDlRN3N1dEFMOWlFd1NSMU1sX1VnMjJsZEtrU3E4Y1F1R25xajVtdGRIaTlIdURlcUJiaVJuRHdBNVVJbEs0cFJVRDFJZlR0RG1wekJtLU5tV3o5eXRB?oc=5",
+   "time": "2026-12-28T22:18:35+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -233,6 +330,17 @@
    "time": "2026-12-28T21:11:54+00:00",
    "cat": "Transactions",
    "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "c515d8a1e66f",
+   "title": "Carolina Panthers head coach Dave Canales praises his team after Week 16 win vs. Pittsburgh Steelers - NFL.com",
+   "summary": "Carolina Panthers head coach Dave Canales praises his team after Week 16 win vs. Pittsburgh Steelers &nbsp;&nbsp; NFL.com",
+   "source": "NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdkNTNVBRYnFKSHN3aUNlNzZWek1OOHpVd0tweWRsb1BYWmtHRXgwMm1BT0xYRzlHV2dhUUFJS2ZnVnhIOVVGcHBMM1EzZ3ZIQ3VBbmFDeVFUOTRSYjd0SExldGF3V3lJMVQ2OW1yOXV4LVdndE9ENEVHY2xSeFNWWlZ0OTAySTBwVGNwaXlBMA?oc=5",
+   "time": "2026-12-28T21:08:00+00:00",
+   "cat": "Coaching",
+   "verification": "Official",
    "importance": "med"
   },
   {
@@ -489,6 +597,17 @@
    "importance": "low"
   },
   {
+   "id": "0c9b4e9d1e28",
+   "title": "Steelers Week 16 Top Initial Grades: Ramsey, Watt Lead Defense That Deserved Better in Panthers Loss - Yahoo Sports",
+   "summary": "Steelers Week 16 Top Initial Grades: Ramsey, Watt Lead Defense That Deserved Better in Panthers Loss &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUkRWaVgxSVRfcnBNMnRmQXNNc0RTY3R2NVd2U3NsMDlGRFVVSWl5d1JQUDlrWGVBLWpqOHFWbjMtTko0OGtYME9rOUdFRFk1ZGN5RWxRcXh6RDcySE4tUVVBOV8xbFFmUU9JaV9ELTZnc1hJSDNjVjNuM1dTa3NjWU5GdWVfdlVB?oc=5",
+   "time": "2026-12-28T20:00:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "2f014961ba13",
    "title": "Watch Why the Pittsburgh Steelers deserve their current quarterback disaster - The Herd with Colin Cowherd - FOX One",
    "summary": "Watch Why the Pittsburgh Steelers deserve their current quarterback disaster - The Herd with Colin Cowherd &nbsp;&nbsp; FOX One",
@@ -654,6 +773,17 @@
    "importance": "low"
   },
   {
+   "id": "15ae4a71c14c",
+   "title": "Mike McCarthy Has Strong Words for Steelers Offense After Week 16 Loss - Yahoo Sports",
+   "summary": "Mike McCarthy Has Strong Words for Steelers Offense After Week 16 Loss &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPU2xoWkRZMDh0STJVd2RRa0J5dmtIOU9FRW1wRG1ManY4MU9ka3JGUnlFbURfX2x3QW45V0d4ZVJGbUFPR1BTVFI3X3pUM19tbHI3NEVJNllTME44V2xycUlKcGVUNXQ0cVNwTGd5Ukx3czNGZGJib1JpX1pDRHVyZjZTSDZ1TUFSOWhhTkVodW5Jdw?oc=5",
+   "time": "2026-12-28T18:41:04+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "c451253b7d0a",
    "title": "'What's James Campen Doing?': Kaboly Questions Pittsburgh's 'Disappointing' Offensive Line - Steelers Depot",
    "summary": "'What's James Campen Doing?': Kaboly Questions Pittsburgh's 'Disappointing' Offensive Line &nbsp;&nbsp; Steelers Depot",
@@ -740,6 +870,28 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "18a5a91b585a",
+   "title": "McCarthy says he's not giving up playcalling: In 'best interest' of Steelers",
+   "summary": "Mike McCarthy says he plans to continue calling the Steelers' offensive plays because he \"feel[s] it's in the best interest of the team.\"",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50904028/mike-mccarthy-says-continue-steelers-playcaller",
+   "time": "2026-12-28T18:27:49-05:00",
+   "cat": "NFL News",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "de95a484fbea",
+   "title": "\ud83d\ude08 Panthers troll Steelers multiple times to lead NFL's petty posts",
+   "summary": "The pettiness was on full display by NFL teams in Week 16, led by the Carolina Panthers.",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50896096/nfl-week-16-trolls",
+   "time": "2026-12-28T18:27:49-05:00",
+   "cat": "Game Day",
+   "verification": "Official",
+   "importance": "low"
   },
   {
    "id": "658e956f2117",
@@ -1622,6 +1774,17 @@
    "importance": "med"
   },
   {
+   "id": "f6a51c77494e",
+   "title": "Barnwell: What Week 16 losses mean for the Browns, Patriots and Steelers in the AFC wild-card hunt",
+   "summary": "The Browns, Patriots and Steelers are fighting for two wild-card spots, but all three suffered bad losses Sunday. Let's sort out this race with two weeks left.",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50892628/week-16-afc-wild-card-playoff-picture-pats-steelers-browns",
+   "time": "2026-12-28T12:02:03-05:00",
+   "cat": "Game Day",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
    "id": "ddb9aed979bd",
    "title": "4 Winners (and 4 Losers) from the Steelers' loss to the Panthers - Still Curtain",
    "summary": "4 Winners (and 4 Losers) from the Steelers' loss to the Panthers &nbsp;&nbsp; Still Curtain",
@@ -2036,171 +2199,6 @@
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNlh3ekhaamd6RzNyUzVzMmVaUngyb1VHLVY5STlDdVRXQ2VnVXIzR01EU3I0QTBVMFJzeHU4LXNFLVpDYmJvQ0FuTm1fVUhWbVZEd3FaazVMeGpReDRQTVNFU0hkZ1dEWUdCWWtUbV9qcWZoak9yV0JwZFVYSFhzeFlVV0xzYkNQRE1Od1pTSDh0S1dRaXpodnVRVktqMEFHN1FLTnlJQmdua0tzQTQyMk9CYTVNV0pzeXFRam1kMA?oc=5",
    "time": "2026-12-28T03:11:15+00:00",
    "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "091d579807bd",
-   "title": "Mike Tomlin Weighs in on Another Brutal Steelers Offensive Performance - Steelers Now",
-   "summary": "Mike Tomlin Weighs in on Another Brutal Steelers Offensive Performance &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdnRySEk4NDIwN3J4WkJ0QjB2SExJZDJIMWprUjh0TEd5QWVCRWxhV2RXWEZmZlVJSmJkSEFpcjJwdmxhUlV0WURTSzlxMDQwR0dBQ09ZX3k5OVZVNnZHdUxyc05lRDdiNUFmWE5TYzE4QTJuV0Q4a1NVOEc1bGNMYUZtMFpnZnA0R0g1MTYwWlkxWWdVVjhlNU90VQ?oc=5",
-   "time": "2026-12-28T03:07:30+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "eac479feea78",
-   "title": "Mike McCarthy announces Steelers\u2019 Week 17 starting QB after Will Howard flop - The Big Lead",
-   "summary": "Mike McCarthy announces Steelers\u2019 Week 17 starting QB after Will Howard flop &nbsp;&nbsp; The Big Lead",
-   "source": "The Big Lead",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNWThHS0s3d3BnTUk0WmtZdllDMjlvX2lZTUJpUzd4LUZha0dvMUozUDZLdnlXU1hOQ2hBY1dnN0xvRnBhMUZNS3E1VUppZ1R1Q3piMXBPc3M3Y3pFbFNfUWt3OXZoSVBkdmktSEcwRHp4QWU1Qms5eGxsVklyWXZMTGZmMnJDSjE1dGxFMmdRbm5uQUNLSUxGeGhobU9TUEFqS1FWZzVhdTBISFVwX1dic09R?oc=5",
-   "time": "2026-12-28T02:53:08+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "high"
-  },
-  {
-   "id": "804a96dfa82e",
-   "title": "Steelers\u2019 Mike McCarthy issues defiant response amid possible locker room turmoil - Yahoo Sports",
-   "summary": "Steelers\u2019 Mike McCarthy issues defiant response amid possible locker room turmoil &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRHBDUHVyeDdrTHFLazlIV2U2bWFmZkFzZ0xvZ0h5blFteG9MWEM2Q1FCWC1MclpFbEtPR0JveWloeE8xdFYzbHlhbFBsN1pEamgwellLdTlfR3ZMQ055VHJtZktZQ2kzWHlmYVJKZWc1c0U0RDZqTGpySmtDSzRqV1dVS3F0VkNzWGlBRWtlWmlPcnR1?oc=5",
-   "time": "2026-12-28T02:48:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4d2d2d6a9b46",
-   "title": "Injury Update Revealed on Steelers Cornerback Jamel Dean - Steelers Now",
-   "summary": "Injury Update Revealed on Steelers Cornerback Jamel Dean &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQc1BkeFZ4d2NkaWNvZnBJV2U5NDNYcGs5Znl1ZU5ia2lVWENsclB2MVZneVlZMzZEMi16eF9FWVdEWS1rYV95R3VKUTFDUXBBcmVfSFE1TDdRYzVFNHFfZzFiLUsyNFRnd2RRbUZVZlpCR1pIdEQtTFBCSTdLem9ZYlBISVVKWFRL?oc=5",
-   "time": "2026-12-28T02:42:30+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "b110490d3f86",
-   "title": "Injury Update Revealed on Steelers Cornerback Jamel Dean - Yahoo Sports",
-   "summary": "Injury Update Revealed on Steelers Cornerback Jamel Dean &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRXVjQjltU2dDMDd5ajVMaDI1WFpWdHNtYjRpRnNiVTNMaVdpVW9fNDVyeVBrWUV4MGYyUDYwbXRtT3h1X3UxSUoyZFNQenBDbXZLQ2tWYnc1YWFOaE41dnduYk9XbU5OaE96cksweHEtSkpmM2xuTXc1dW5ram9sNmx2OVNmWktmdUttNm05MGlrNi03SlR2akp3?oc=5",
-   "time": "2026-12-28T02:41:00+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "5631a974313b",
-   "title": "As Steelers fans send \u2018fire Mike\u2019 chants through stadium, how much leash does Mike McCarthy have? - Yahoo Sports",
-   "summary": "As Steelers fans send \u2018fire Mike\u2019 chants through stadium, how much leash does Mike McCarthy have? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNZjZLa2pfcDNOcjh6UmtjOWNsZ3A0cDZrVnRlZ0FyMDFvSXg1ZXZjVmRJR1NLbF9TWF9yano4b3Nnd0kyT3ZMQ2NpVVl5ME9CTldpTFl1V2JYLVF6X3YyaEFlLU5Kd3haeEtOczJ4VXdmOEVJQ0gyM2NKQkM0alAwcjFsS1FRYWNNY1R2RlRha2hoQkpybkNJZDNvczVuT1hIUkhoUzBPUV9MTWZNX0F6WlZPckNBempjT2k0RTVTMnU4dDdtZDg3YlB1SzB6RkFQaTdKREI3VzUyc1hNM1E?oc=5",
-   "time": "2026-12-28T02:38:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "da2b5eb35512",
-   "title": "How can Steelers clinch playoffs in Week 17? - Behind the Steel Curtain",
-   "summary": "How can Steelers clinch playoffs in Week 17? &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON0RBQkxneFNkamNMOXlENnpXeDZDSkUwMWtFQXZLaWZ5eXByeHVWM2NZeHdKNWdzbG84QW02aU1uLWJLcFZiME9XNDFsMUJDZUdyQXZsRjVhY2h4MDVQbTd3NHV0MFpOc09vSW1Md2RHWFJSZnZIMFV2UEtMZGlrdWMwcU5rZS1PQ0ExcU9Udlhpam1UcnQ2OFZXYURqTlRpX1BuV0ZqUFF4dktJM19QSGFyUQ?oc=5",
-   "time": "2026-12-28T02:29:19+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d7ece7d8e8f5",
-   "title": "Will Howard bombs in anticipated Steelers debut - DK Pittsburgh Sports",
-   "summary": "Will Howard bombs in anticipated Steelers debut &nbsp;&nbsp; DK Pittsburgh Sports",
-   "source": "DK Pittsburgh Sports",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUw0Qmg0TVBzLWtsWlA0dFdPdFp4a2xoTExuUm9acWZYMEp2LVVZMHdSUklwNTRrZzhZVlJ0aC1LUWNMQ0dTdWtZVjByYTEwVnhjeGNBVERSdkRSUnZsdHZmY2FkeDFkWDd2dHZmNVRhVnFFdjU0TUNhQ1dzYWFqYVFKR0tELW5vUGJ6b1Q5RG1qdGhRbHhlckZ5TlUyLWxuNklWcndKWEgwZDJmY1ZkT0lzRzY?oc=5",
-   "time": "2026-12-28T01:58:56+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "22ec15866f4c",
-   "title": "Steelers news: Mike McCarthy issues defiant response amid possible locker room turmoil - ClutchPoints",
-   "summary": "Steelers news: Mike McCarthy issues defiant response amid possible locker room turmoil &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPOWZoRFF0enNYaEZfNjBhZDlpam4wTENhbWNtV2JZR1VxWHNFYTNsRWc4bWhKWjhXQVJwNjYzRjJkWWMwbHJPaWZMdFBRcnRsOWlwV0hyRlJIQXA3T0kxS0drYmVSU1UxcjdwenNRbndGMUNKOXJFemhQU3RybTRPTHFQUDd5Y0xzOE02ZW1LX2JMeXRXb1dXNV9ja1UxTjV6eHR5dGEtbnhoWGVwRGVldkJpTmxsY3pPRTVlWTA0VDBSTTExbWRsbQ?oc=5",
-   "time": "2026-12-28T01:48:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "aa5dca7b1c88",
-   "title": "NFL Power Rankings: Carolina Panthers Rise After Statement Win Over Pittsburgh Steelers - NDTV Sports",
-   "summary": "NFL Power Rankings: Carolina Panthers Rise After Statement Win Over Pittsburgh Steelers &nbsp;&nbsp; NDTV Sports",
-   "source": "NDTV Sports",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdlRWSEFnUGdfdlN0aEJUN1FOR216VWRmdjkxRXFTbFZMSlotVnE5dTdINEtJRWpscGlEUzlFUDMzN1dkR0tMa0JLU1FGalh4ZmtBTG1BMFhmR1RESlVfSXNFVUEzRUFYTjZ4VzVBeFhlYTkweXRJdmdZSFJCcW5DZk80V2tjbTJfS2dfeXQweWxFUGF2SnhfWjZKZVJvS09RNzV4bTBEZy05RlUyX1NFcmt2NWJRbWpiaGFTY21MOWJ2QWl6?oc=5",
-   "time": "2026-12-28T01:43:10+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e427674bf8b3",
-   "title": "Batko's Quick 6: Steelers vs. Panthers - Steelers.com",
-   "summary": "Batko's Quick 6: Steelers vs. Panthers &nbsp;&nbsp; Steelers.com",
-   "source": "Steelers.com",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8ycFkxRzNMc1hPZlpmZ2hZY3Jzbm4wRjlNMlBCUU1NVTlFRjI4a0VyTV9DWDI2RFJlRXNLaWJIVmtrM1lwZmVWcDhETGFHZElYakRtSmlWNUVHT0s5eEtsNmF0dkZUNG12bVZncXhNZjZKRy1y?oc=5",
-   "time": "2026-12-28T01:42:32+00:00",
-   "cat": "NFL News",
-   "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "75c8fb7ac266",
-   "title": "Mike McCarthy unfazed by \u2018Fire Mike\u2019 chant from frustrated Steelers fans during defeat - TribLIVE.com",
-   "summary": "Mike McCarthy unfazed by \u2018Fire Mike\u2019 chant from frustrated Steelers fans during defeat &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5GeUowc1FWLTVnOWMxNnJmNG1uREk3ekJ5eGQwYTB0UUNqdHdlYnluY3BvQ1Z4ME1nb1czdGVtcGlxM0NmQkpRS0xGRGdkQmRUWFhiZkRn?oc=5",
-   "time": "2026-12-28T01:41:39+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7b8f39698ab3",
-   "title": "Steelers' QB chaos deepens in 16-6 loss as 'Fire Mike' chants hit Acrisure Stadium - San Francisco Chronicle",
-   "summary": "Steelers' QB chaos deepens in 16-6 loss as 'Fire Mike' chants hit Acrisure Stadium &nbsp;&nbsp; San Francisco Chronicle",
-   "source": "San Francisco Chronicle",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQemNXR09VZEVHVWxCNmZ6WDFINi13RGVJVnN4RWVJV2Y5RmdqbmVFSnc4azBTSmwzWHNoVjlJaVFaSFJxVldxYUlsOUoybW1Qb0FJdEJCbWxfaFBUaE1iTlZxUDJHUlhZY0lvdG1aVEI3V1RFdEM5cjJVbjNNcG1BY1R3UUYtSy0wekJpZTJKdkdWTW9ESzd4c2diMHU5YVRKMk9MaA?oc=5",
-   "time": "2026-12-28T01:37:43+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a37c65a0a255",
-   "title": "Saunders: For Mike McCarthy to Fix Steelers' Problems, He Must Admit He's the Biggest One - Steelers Now",
-   "summary": "Saunders: For Mike McCarthy to Fix Steelers' Problems, He Must Admit He's the Biggest One &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMGlUb3JzdndOd01NWk1mSTAzRE9rZkNnMFZzZzd0TS1PbGlaUGpYLW1rUlVCcVJGM19lVm01SnJhLXk4TVptemwwdEYwdk5VTlZ1SEpFMGI4eEpmYzNUWUIxQWhLbWc2RzE3Yjd5cHZEb19FeGdoaU9jTlRfNFNRMTZVYTJjNnRoSWUtbXBhNExKeVhnRmJGNFVwYXFnR2JNbDdqTFZtTW9jSERQeEtF?oc=5",
-   "time": "2026-12-28T01:37:30+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2c9a66e98bdf",
-   "title": "Howard struggles as Steelers' offense falls flat - NBC Sports",
-   "summary": "Howard struggles as Steelers' offense falls flat &nbsp;&nbsp; NBC Sports",
-   "source": "NBC Sports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMzhPRzFlOEtJeUJ6STUtc2hzWUpRQWc0N3hDVnhOWlQ4ZkxQRjN5R2dqU1RkLXdoWHpJMTJ3VTVuR3BEdEJvaXBJejNqWmNVSVVxaHF0UTZYN185Q2RLM2lhTGdiWkhaS1BpUU5iTDhKbTUwVGhSVjFwSEpQWUV5Y21FcFpkQWxqWmNFRGVXVElDNzQtaGtBaWZzck1vUHhyS2FlUGcySENnWDdNS1hTTklRVQ?oc=5",
-   "time": "2026-12-28T01:35:49+00:00",
-   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   }
