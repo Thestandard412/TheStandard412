@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T07:07:40.114250+00:00",
+ "updated": "2026-12-30T08:55:29.387803+00:00",
  "errors": [
-  "Google News \u2014 Steelers: HTTP Error 503: Service Unavailable"
+  "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "8de173defc32",
+   "title": "\u2018Who Wants To Come Here Right Now?\u2019 \u2018Who Wants to Come Be a Part of This?\u2019 \u2014 Ben Roethlisberger Warns Steelers About Retaining Mike McCarthy as HC - Yahoo Sports",
+   "summary": "\u2018Who Wants To Come Here Right Now?\u2019 \u2018Who Wants to Come Be a Part of This?\u2019 \u2014 Ben Roethlisberger Warns Steelers About Retaining Mike McCarthy as HC &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmhwRTlmZDFoS1ZBNlpmTlFobG5jY0tmck1yQVhSRlpyS3ZyLTVMc1ZmWGtNWUVCQnpGc3hPSVB4RGpkOWxRVnBGa1dBTzI0em0zMm1RdjBIenhKNWR3THpId1J5N2FtazZNU0FuWWR5SVdTeFh5UWRtVmRaTFZGd1Juenk?oc=5",
+   "time": "2026-12-30T06:05:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "abdeea1310ac",
    "title": "Kozora: The Most Frustrating Part Of Pittsburgh\u2019s Run Game - Steelers Depot",
@@ -77,6 +88,17 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0UyZ1RuWVJ4QmpOTFoxaXM5NHFMMWhTd3hwS3Q3WElSMlE3cFlIZWxKTm0wa2c4Sml6OE1PVTZiN0VKMUd5S0txaXFJZDNuSFNoTDlWOWNISUlCSUt2V0dTdHJVOGN0MmsyWHA2NGo1TDZpdUl4ZTB4NGFrbHVvNUh2aFVlZXhIMGc?oc=5",
    "time": "2026-12-30T02:30:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a3fed69a705d",
+   "title": "NFL reporter shares prediction for Mike McCarthy\u2019s future with Steelers - The Big Lead",
+   "summary": "NFL reporter shares prediction for Mike McCarthy\u2019s future with Steelers &nbsp;&nbsp; The Big Lead",
+   "source": "The Big Lead",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPUVBLZkhQUWpSVzl5SUhOMEt0UnJhWEVpS1VLcVBMN1V1VGNlbERKV2NEeXNoVDVBdGgtVEhvdDVVcHlaT3Z3ZGVfekhfcDJsajI2LVliMjBjX2UxTEpuRmVvakc0SDRNRHYxNTNEdEVjYUVVVW5jTXh6SzJSM0JvREVvaFFMeHVmNlE?oc=5",
+   "time": "2026-12-30T02:29:47+00:00",
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
@@ -421,6 +443,17 @@
    "cat": "Injuries",
    "verification": "Rumor",
    "importance": "med"
+  },
+  {
+   "id": "59cc341ad60a",
+   "title": "Panthers make life miserable for new Steelers QB Will Howard during 16-6 victory - mtairynews.com",
+   "summary": "Panthers make life miserable for new Steelers QB Will Howard during 16-6 victory &nbsp;&nbsp; mtairynews.com",
+   "source": "mtairynews.com",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOckpLWjVhT1YxenlqUkhYM05JdVZpVkxkZGJPVEJzNDlza3VtUVpuUlV0X2JwY21LNFltbEt1QkRtY08yeTVNaFpsQUdZU3FINmdsWmNUbXpHLXE1aDhLQlBZNHhOa1hCTXM1ZExjZTNDV0xhTDA4WEdVWGZ1dmpWR25tdkI5LUxOdVNoRW1rcVYxMXFrV3lWLUE1NEYyZHUtb2JqS01OeXdzZ19sdGM5VVJCeHRzS2l2dWJBWDMwVGFFV2QtRkhja1g1VTJDdDlDd2x1eGpOOVJ6dURHbEoxYVZ1YkxZOXdRclh6MkZoRGFvRm4wWjU2VFI0RQ?oc=5",
+   "time": "2026-12-29T23:11:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "760d53399895",
@@ -2170,39 +2203,6 @@
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
-  },
-  {
-   "id": "4655ef43c4f1",
-   "title": "Daily News & Links: Panthers Player Calls Out Jaquan Brisker; Steelers Fans Are Fed Up with Mike McCarthy - Steelers Now",
-   "summary": "Daily News & Links: Panthers Player Calls Out Jaquan Brisker; Steelers Fans Are Fed Up with Mike McCarthy &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOMHBOLU1UNlJQMTFrZVVqX1RubVpaR0N1MFpWY1VHczJ5dzJpRWJ1RkloSGpFZEFUbU1Sb3BpaTZzMEc0aFhwOXd0MnJ1UWVTOEsxQzZWbGRad2h3bko0QXZYS2pOTmpJZnNZaWpZM3hkVWtfelJDUHE3OWZHdGg2dVNOb21ZUWFtLU1vSkhnaFJ3emZGaWZiV1pncEo2SFJsQmliWHNZeml6REhJXzVlVHFNVGtMLXNnMDdLWlZiYzh2VkZG?oc=5",
-   "time": "2026-12-29T11:02:30+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "431e417dbb03",
-   "title": "Four QBs, \u2018Fire Mike\u2019 chants and Aaron Rodgers\u2019 mistake: Why the Steelers collapse is shocking - The New York Times",
-   "summary": "Four QBs, \u2018Fire Mike\u2019 chants and Aaron Rodgers\u2019 mistake: Why the Steelers collapse is shocking &nbsp;&nbsp; The New York Times",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOeFJkak5DS0RTNkFHSjdzNV9jT0xGR2x2SHJWSnRlQTg1YWVvcjM5RTdVQjRBVmFDblZvZ20xa3JObWo4RXhXT2I0RzZrU21veHJycmduZC1YUTZTYXdScUlHTWhWYy1Kb3hINWJ1UTUwU0FOb01OTVhwSEhGNm5ET1QzV3BCQS1oTUQ5bURabmp6dVN1Tk4wYlBn?oc=5",
-   "time": "2026-12-29T11:00:52+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3cc9a3b7d48b",
-   "title": "Five Head Coach Replacements If Steelers Fire Mike McCarthy - Sports Illustrated",
-   "summary": "Five Head Coach Replacements If Steelers Fire Mike McCarthy &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRlJlUWQ1aWZwUmhadzU0MkFrUzIxLWNEcG8yWUlEVWptVEFoemtqQ2lIeE80UkNYZFNkNTFWM1YyV0FaQmk3RkhHX25PY1FuU1JlLTVIeWtPNzFremxhLUdSTlF5MkZXN0NOakM5ZjBKOHNkUmlBN3hNSUhzV254ZXBzSUpBVWplWHlhWHBQa3pxekNHeU94UFQyV0Q1dWNQSXhDaEVOTQ?oc=5",
-   "time": "2026-12-29T11:00:01+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
   }
  ]
 }
