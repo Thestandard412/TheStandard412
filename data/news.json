@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-30T03:55:17.716526+00:00",
+ "updated": "2026-12-30T04:58:14.467872+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "5034772f0209",
+   "title": "Drew Allar\u2019s Moment Has Come for Pittsburgh Steelers in Week 17 - Nittany Central",
+   "summary": "Drew Allar\u2019s Moment Has Come for Pittsburgh Steelers in Week 17 &nbsp;&nbsp; Nittany Central",
+   "source": "Nittany Central",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYlQ3MHFrSVVtSzNZellzdlBVd3Z4MlFUVWlZbWxkWVcydm5fbnhsQ1hVeEZFM3dfdVNtTWVDekFtTmRxamJSb0NLQUZUTEwyWnRGTmRmajFTblRKVktNWXJCc3pjZC1KUWdCYmw0Z1RPTTlNb2VkWkVKdlliZ0F1akZUajFKdDY2NFp2WklfUDlKY3czTVo4Zw?oc=5",
+   "time": "2026-12-30T04:03:18+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "cee38166af0e",
    "title": "Coordinator Graham, Steelers defense remain harmonious despite turmoil on offense - TribLIVE.com",
@@ -308,6 +319,17 @@
    "source": "Audacy",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYW9iTGNETnhRYllnR0VST3lzb080a2RncnQyQktFU0xTQ2pfRWg4bElqdW5oelM5ZzliYzdhajl1YmZZdDZNWkNqYk1RdE5kSU1WSUdmS0lLQTRFa0xxMklBZHRMclUxa0tjR1dFTEtBSnJJU2t3UzA5N2pHZHdVNEx6WDVBdzFaN0Joa2wyVGpqWkdNbDdMOUh3VFFLYnhFYnd2dFZvNTZfUmFvU0gxbg?oc=5",
    "time": "2026-12-29T23:58:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "7c666ecea559",
+   "title": "Steelers land Arch Manning in new 2027 NFL mock draft - Yahoo Sports",
+   "summary": "Steelers land Arch Manning in new 2027 NFL mock draft &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPcU9DRVQxYUp1TFlEMi02c25BYUx2U09adENfTXR4em9oWS1LV2xrLVM2SkNuNVNrMkVIS2RwaEo3SHo5dlg3MUdKSHpYWnFVMGU1OEVRSmV1bGFyY3FUVVlxOXE5ZkM0UE9YSWlvVkMtVTlsakV0UjFQSmtMWGJ1eEVydnkzMGVrbl9BTg?oc=5",
+   "time": "2026-12-29T23:55:31+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2180,28 +2202,6 @@
    "time": "2026-12-29T11:00:00+00:00",
    "cat": "Transactions",
    "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "cb7502ba3757",
-   "title": "Latest report about potential blockbuster QB trade could lead Steelers HC Mike McCarthy to make desperate attempt to save his job - Yahoo Sports",
-   "summary": "Latest report about potential blockbuster QB trade could lead Steelers HC Mike McCarthy to make desperate attempt to save his job &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQS3djQWZhZ2JrTHdDU2hZM3hYTnFTUVVQV2o2b0tHdDZJVUFJaFM4LU8yWGlxQi1EU20zT1AyX1dweVhteVpTZXI2QW9Na1dXZGhseDVLRktrRjByUm5FQTBDRU51dUFHbWdsZnVhbE5jaWx3bWF6bFR6blZGVWZMZXNaN0p5WV9ZNHo3Ukk4UHU1c1cxLUE?oc=5",
-   "time": "2026-12-29T11:00:00+00:00",
-   "cat": "Transactions",
-   "verification": "Rumor",
-   "importance": "med"
-  },
-  {
-   "id": "13e0d5a9f7d6",
-   "title": "How will the Steelers handle their Mike McCarthy problem?",
-   "summary": "Everyone, it seems, knows that the Steelers have a head-coach problem.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/how-will-the-steelers-handle-their-mike-mccarthy-problem",
-   "time": "2026-12-29T10:59:31-05:00",
-   "cat": "Coaching",
-   "verification": "Reported",
    "importance": "med"
   }
  ]
