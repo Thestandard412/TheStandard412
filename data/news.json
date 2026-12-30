@@ -1,9 +1,31 @@
 {
- "updated": "2026-12-30T04:58:14.467872+00:00",
+ "updated": "2026-12-30T05:55:17.890978+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "abdeea1310ac",
+   "title": "Kozora: The Most Frustrating Part Of Pittsburgh\u2019s Run Game - Steelers Depot",
+   "summary": "Kozora: The Most Frustrating Part Of Pittsburgh\u2019s Run Game &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEtObzczbDVTYXozUERHV05WbEN6akZCR0N6TGlhYUllYVEwOU9ldXNYTlk1QWFENld3c0JDNU9Rdm04ZDZJVFlDcVZJY2gzR3N4UVYxZkg0UExEUFV1T3lJdzZpRnJVQzhyV1NnMWtpam5WbU9LNVFGb3BqNjRNR2dKczB5TVRXam95TnkxeXRqN2FpbXc?oc=5",
+   "time": "2026-12-30T05:19:57+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "39d96a40d65e",
+   "title": "Should Steelers bring Aaron Rodgers back? This ex-NFL GM sure thinks so - ClutchPoints",
+   "summary": "Should Steelers bring Aaron Rodgers back? This ex-NFL GM sure thinks so &nbsp;&nbsp; ClutchPoints",
+   "source": "ClutchPoints",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNYWg1bk81eTJ0MVltSWJWUWI4M1RVYXYwZGx5UEcxbm5vY1RXclQ5SC1nalpaV1J5Z1dyOXZaQnVwdmNmV3Ytd2RmbUFaSmpnRm41djhKRjl0VU5fQktRck00QkJ0SmRoUmZodnhBTEtacW1FWGtDd0xYVjREOGE5bWstUlcxRy1zX3IzblBYZi1RNE1Rb3c1QldfS1VSN1BtdUtiTmhyUkNJN29fOFY0akQ2RWIxYl8xTE5jZHFzdF9RcDZGWE9lbWhB?oc=5",
+   "time": "2026-12-30T04:58:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "5034772f0209",
    "title": "Drew Allar\u2019s Moment Has Come for Pittsburgh Steelers in Week 17 - Nittany Central",
@@ -14,6 +36,17 @@
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "1eaada19cf53",
+   "title": "Steelers Predicted to Replace Mike McCarthy With Former Mike Tomlin Assistant - Yahoo Sports",
+   "summary": "Steelers Predicted to Replace Mike McCarthy With Former Mike Tomlin Assistant &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWC0xOUg4LUg4Mzh0ZTNMQmdDa19vTWk1a0dtWW5kVEJxLUtkVDNYOEx3SzdwbEJ5emVKODIxOGdEbm9ObzdSYktTUzRORnFOZlVDWnZGek03bkgzWjFGSnpzd0F4Mmh5V2FKbV9zTXBKRHpYR2ZOUTBDSldHOVp5MU55bm4tdGZwMmJuVk15OWlYZHMzcXMtNQ?oc=5",
+   "time": "2026-12-30T03:42:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
   },
   {
    "id": "cee38166af0e",
@@ -2169,39 +2202,6 @@
    "time": "2026-12-29T11:00:01+00:00",
    "cat": "Coaching",
    "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "3e9b62274b53",
-   "title": "4 unsung Panthers heroes who became impossible to ignore against Steelers - Cat Crave",
-   "summary": "4 unsung Panthers heroes who became impossible to ignore against Steelers &nbsp;&nbsp; Cat Crave",
-   "source": "Cat Crave",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDFSNXVpcjhMN1pNSFlxcXVyOTNiQm9FYklrdDlkZTZVQmh4cmFtTGx4bE9ZSTVydFdubjJxcmFfalliOGl4b0pGeUg0M3RkRWVBQUpDeHU2R0NSUkw4cjBwbnJrTlItaGFQT1EzYzJhTXdza1kyRDNjOUMtTlBGRGMtVXJhZWZWWUI2SG1KYlRWbTg3SV9B?oc=5",
-   "time": "2026-12-29T11:00:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7e511bcea878",
-   "title": "Daily News & Links: Panthers Player Calls Out Jaquan Brisker; Steelers Fans Are Fed Up with Mike McCarthy - Yahoo Sports",
-   "summary": "Daily News & Links: Panthers Player Calls Out Jaquan Brisker; Steelers Fans Are Fed Up with Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQmNQQkJTUEFJNGJPUFhwaVZNUjhyZWxpRm1jM0Z5Zm55Z1pTZFJ2SXJlNFoydU9EZ0lVNVZ2WFh2X2NHb1VjY2R1TmJaWDFtZnQyY1dKLWtpeWhNdGo4OUpubTdfdGt3Mmd5Qk12OEJDUlJEcGNxRzJpSG5YUVFlR0VVMFM0SFdOV0EtWGRB?oc=5",
-   "time": "2026-12-29T11:00:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d8bf42f188c6",
-   "title": "Latest report about potential blockbuster QB trade could lead Steelers HC Mike McCarthy to make desperate attempt to save his job - A to Z Sports",
-   "summary": "Latest report about potential blockbuster QB trade could lead Steelers HC Mike McCarthy to make desperate attempt to save his job &nbsp;&nbsp; A to Z Sports",
-   "source": "A to Z Sports",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTTN0ekdxOEhFbmROYjhPNzA3cTFpV2VzaXpMemFqcE9Bb2F6bEZNem0wZXROZW5zWW5sSy0yWE1tYThMLUhpMVBBb01qM2FIMjl2dTZReVpZemg4cjYzVmFEd1hKWlJlQ2s4M2k0U1ZkNEF1ODZyVjRTQnJFTTB5eVhiT1B5MDZGbDMxNWluaVNaOXZIYTdrU2VvX0wzOUhTVHZDdFdpamxuTDd6cmFHbVhfMmcxVUt5TWNNOE9FdGJNZ09m?oc=5",
-   "time": "2026-12-29T11:00:00+00:00",
-   "cat": "Transactions",
-   "verification": "Rumor",
    "importance": "med"
   }
  ]
