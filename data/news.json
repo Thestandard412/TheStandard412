@@ -1,6 +1,7 @@
 {
- "updated": "2026-12-30T16:50:06.855006+00:00",
+ "updated": "2026-12-30T17:46:08.828918+00:00",
  "errors": [
+  "Google News \u2014 Steelers: HTTP Error 429: Too Many Requests",
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
@@ -585,6 +586,17 @@
    "time": "2026-12-30T12:25:00+00:00",
    "cat": "NFL News",
    "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "f99f68de43c5",
+   "title": "Panthers CB Mike Jackson named NFC defensive player of the week",
+   "summary": "The league has recognized one of Carolina's key defensive players for his performance in Sunday's victory over the Steelers.",
+   "source": "Pro Football Talk",
+   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/panthers-cb-mike-jackson-named-nfc-defensive-player-of-the-week",
+   "time": "2026-12-30T12:12:22-05:00",
+   "cat": "Players",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -2189,17 +2201,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdjV0X3NqcDQxZkFpMEd1UXczT0dqWkxVT1ZpRWR4OEhNdWVURnZqZ3F0ZGpnaU1rU3JVNnFKOWFyczU5MEY5eHNPNmoyZGwxNG1ZVmt2QmdZWkVXR0JzdmFINjNRNWRYX3ZrT00zUXFQU012aGtTWmVhMjFkTGZEZTN6dHpYbDFZcVR4Nkd0UldzemlmUnc?oc=5",
    "time": "2026-12-29T18:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9027e8c34bb8",
-   "title": "'Get The Hell Away From That Stadium': Brandt Believes Steelers Must Escape 'Riotous' Home Atmosphere - Steelers Depot",
-   "summary": "'Get The Hell Away From That Stadium': Brandt Believes Steelers Must Escape 'Riotous' Home Atmosphere &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOcU5Xb1Bodm01NnM1SFdhd0duRmZBQmstcV80emFJVEVLZUtQdGYtdWR6WEVYSmItT2loSzBFQk1mQXlQN3k2Yl9UWnlQT1lvQXpXNGdqUmsyZXk5Zk5wamlWcGljbG1BQ3EweVctaXo3RmNDQ0g1Rm91b1R2cHNsOTNfZDhyNTRiUmYwdEdIVzBwSUZia29TRGxmOTYzYTNCRk5jRllUd1lGUDVIQktTSGdOSlVMck84WGFISFVGTzlWVmZDSWswQWdiR2JtUmc?oc=5",
-   "time": "2026-12-29T17:34:55+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
