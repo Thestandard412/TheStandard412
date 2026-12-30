@@ -1,7 +1,42 @@
 {
- "updated": "2026-12-30T02:53:55.038898+00:00",
- "errors": [],
+ "updated": "2026-12-30T03:55:17.716526+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "cee38166af0e",
+   "title": "Coordinator Graham, Steelers defense remain harmonious despite turmoil on offense - TribLIVE.com",
+   "summary": "Coordinator Graham, Steelers defense remain harmonious despite turmoil on offense &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1Pb3YxZk5LOU5fMTBYNm5uS2p4R29IUzRxaWs0VkZWM1JIQ0cxZUoxNW1XUTlHbmFmaXB0RGRYSElpWFFIbjhva3Z6dldnZjRMeXRmckRR?oc=5",
+   "time": "2026-12-30T03:07:36+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "924a9bda5cfc",
+   "title": "\u2018Feel So Bad for Jaylen Warren,\u2019 \u2018Talent Wasted Because Mike McCarthy\u2019 \u2014 Steelers\u2019 2-Time All-Pro Rips Pittsburgh HC for Ruining RB\u2019s Potential \u2018Breakout Season\u2019 - NewsBreak: Local News & Alerts",
+   "summary": "\u2018Feel So Bad for Jaylen Warren,\u2019 \u2018Talent Wasted Because Mike McCarthy\u2019 \u2014 Steelers\u2019 2-Time All-Pro Rips Pittsburgh HC for Ruining RB\u2019s Potential \u2018Breakout Season\u2019 &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMizgJBVV95cUxNRUhucEd0anhrNnNKZTE0NklrYnNab0NlNkxWUTJhOWxNaEExQlVBcUYtNEdoZW85c3BSaWlnUDVjb0VQelRyTzhrOWJDaEluUFNxRWRYVDBsUFYxQnhObHJLR3J0WUR6T3pBcU43Y0NLNU5oV29Id0dNZ2NvWGpKVks4cGJkOVcwSGtESUdHT21qNHctb0taakhTOThXdnhhVGNsRm5mODFaeVlPaElxZ0NadktxbGNRWVNZb25iODVTVkVTQWRtanJGd1dLV2FZY0dxa2REV0JBSDlncjB3VTcwV0VjQWlTRVBRaVR0a1J6ejB5Y2ZKTzlwRW81MDB1WDBiVWFJdkZxMG5qOWVneHFhaGdiRDhIeWxHMFE3ckhSSWl2WnZUQUMyX19rR2s3cDJUajVzMkxSeGIwVXJBMTV3ZnAxSEFDQ2ltV3dn?oc=5",
+   "time": "2026-12-30T02:31:47+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "810e8dfef62c",
+   "title": "Steelers Workout 3-Time Super Bowl Champion Ahead of Week 17 - Yahoo Sports",
+   "summary": "Steelers Workout 3-Time Super Bowl Champion Ahead of Week 17 &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQc0UyZ1RuWVJ4QmpOTFoxaXM5NHFMMWhTd3hwS3Q3WElSMlE3cFlIZWxKTm0wa2c4Sml6OE1PVTZiN0VKMUd5S0txaXFJZDNuSFNoTDlWOWNISUlCSUt2V0dTdHJVOGN0MmsyWHA2NGo1TDZpdUl4ZTB4NGFrbHVvNUh2aFVlZXhIMGc?oc=5",
+   "time": "2026-12-30T02:30:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "e6aee1121865",
    "title": "Coordinator Graham, Steelers defense remain harmonious despite turmoil on offense - TribLIVE.com",
@@ -42,6 +77,17 @@
    "source": "Heavy.com",
    "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNODNXUVdvZlRUaHd1cF9sT2dBbmphZWlJcTJOMFFZOXphbFJfRFMwcEZqY0RLNzNud1pEUU9HM1pOM003ZWFjcDdxaUtkdWxtaHBTdHp4dUpWTzVvQW8wc1o5a3NBZGQ0UnpXWmljUGJJT2FpUXRLSGlFSWpvaE1zR3JnaXBCaXAwOVV2RDB4cWhKMW5kZzlaZzlqQ1lkZFFEMS1QeHF6cU9idUZtUWJudGtB?oc=5",
    "time": "2026-12-30T02:10:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "369fd00dce3c",
+   "title": "\u201cI Don\u2019t Think So Either\u201d: Ben Roethlisberger Believes No One in the Steelers\u2019 Locker Room Wants to Play for Mike McCarthy - Yahoo Sports",
+   "summary": "\u201cI Don\u2019t Think So Either\u201d: Ben Roethlisberger Believes No One in the Steelers\u2019 Locker Room Wants to Play for Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPVnNNbjVXQXNhbVVaYmVTQ3hqbmE1d0FueXNsZ0dBbW04MEc5REhlYTdhbE4zeFZrTjYyYkRLSWxFRHJXdGVpbWR4ZkdmX2haVUFIckpiSTFtZkJSY09SNjMtZG5WWk44OHlTU0FXRUQ1NjFTcnZMOGFRa1JQSlFhNA?oc=5",
+   "time": "2026-12-30T02:05:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -812,6 +858,17 @@
    "source": "Bleacher Report",
    "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWnJUdGdkS1NCdzQ5MURYbHdaaUxwLWJDelduSU56LThaT2c2VnQxM2VJcm1CYWhXNTVXaEFqdVUtMHNld0VVSzVxNUVTOEM0NkVqOG1QTS0zXzNLeTZSTk1tcVdJbkd2UHA2UkFSMm9qNzdlN1IxQ2RwYVVkUTBZRTZsVmtVaFh6c0d3bnBteWdHNGluRWU5d3hZczA2Njl0VEx0V280MWhyNGVXM3BULVFjdDlsSDVSTjNYTmg0WQ?oc=5",
    "time": "2026-12-29T19:54:26+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5a5178e8c78f",
+   "title": "Colin Cowherd predicts a nightmare for the Pittsburgh Steelers after Aaron Rodgers\u2019 drama - MARCA",
+   "summary": "Colin Cowherd predicts a nightmare for the Pittsburgh Steelers after Aaron Rodgers\u2019 drama &nbsp;&nbsp; MARCA",
+   "source": "MARCA",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNNWdFS2hhX1ZibVJXSUVrLWpLQkJER0ZCOTlZLTBQTmtYMnI3Rmp3aC1JZ19iTWFWZVF2dHUxYmNNdm91c1A1WnpSV0xtTVlFM2xaZHI2aWZDcF9NeXlkWF9YT3FWeVFVcFRmYmxMUkpwN2dzY0g3RlBuYmhSSE1xdl9hN3BqVkZvOG5iREt1aFhjbXo0TVZGODB2RkFsWUZGN0RSY2JYMENZSHFGUlpSUVV4TExfcnBaX3luc1gtUG1XLU5zVmVjZWFzSHVhUW1hOEJPek82bGMxTktyTXRhWVhCcjE1Z9IB5gFBVV95cUxNNHk0Y1JZRlZEYkd6V1U1dzQ5ZE9GNWY3bDZ3LWhhcjlJbmFuWTI1c19yd2QyV3l4bkdISl9SbWN5cFhuSFZjeHNlalVNVzdUcVNBb0FPT1c2cVhuTFRWcmY5R3lHSFNzeHBYbEQ3bUdobUl0b3cydVlzR19MaEZnRmhJcFVqM2RIaXRHRUZwY1FISTVjUTJVYjVfNFBMcjl2dU9sczlsaHQ0YVlwdE5NdU9tOWgzSVVKR0psdFhFX1dSQzNBTXVTbEVLYnJBLVkwbEZVVU1RTjZsaDcyX3lMdHl4cWREQQ?oc=5",
+   "time": "2026-12-29T19:54:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2146,61 +2203,6 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
-  },
-  {
-   "id": "75d3ae939751",
-   "title": "Mike McCarthy Refuses to Give Up Playcalling, Insists It\u2019s in the \u201cBest Interest\u201d of the Steelers - NewsBreak: Local News & Alerts",
-   "summary": "Mike McCarthy Refuses to Give Up Playcalling, Insists It\u2019s in the \u201cBest Interest\u201d of the Steelers &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNNnBNR3Q1dEp5UklJV3RlY0wyLUZMNzN6R3R4ZWI3dDEtMGp2a2NTN1FGWGJrUVdnRk5TeWp5VGN6eUN2OXF1SlBZc2xBYXBNbUlTM1ppUVh1QW42VWEyTFQ0VzNjY1dTWlU2R0h0V2R3bGNWMm5TanY0b0xkaFZjLXFJY0JIVkFzWmpuVGR5MGpZWUl5aWRVMGJQVnVSY19iTUs5MEZuSDVva3JTM0lhS1JRbjV5Zi1VbUdWUjkydjFYbWpLZXZNbTAtaDJBRFhqS0lReU94Qno2TGxrVXBLOURzam5CLThYb2JSNF9qQ3N1ZGdQNmc?oc=5",
-   "time": "2026-12-29T10:34:19+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "6790fffd49cd",
-   "title": "\u201cThey Need Aaron Rodgers Back\u201d: FOX Radio Host Urges Steelers To \u201cSwallow Their Pride\u201d and Call 4x MVP To Avoid Getting \u201cBurglarized\u201d in Playoffs - Yahoo Sports",
-   "summary": "\u201cThey Need Aaron Rodgers Back\u201d: FOX Radio Host Urges Steelers To \u201cSwallow Their Pride\u201d and Call 4x MVP To Avoid Getting \u201cBurglarized\u201d in Playoffs &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd1NVS1NiQWtmVjJqNGczNVBHRmczZWtzS3dtVUVpSlRKZGRVb014WUxjOV8xOXZDS1VZZVlLTjJmTFhJUm5TcVpJc1NGRTVzR0pQdkRQOHBzMmhodmpWZlE4d3pDTGhaek9Bd1FJemdPemdTUGRtR0hjTENXZDdzbVM4MUxYUlZX?oc=5",
-   "time": "2026-12-29T10:30:56+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7c3b6d12a378",
-   "title": "Drew Allar\u2019s first Steelers start creates another opportunity for Mike McCarthy - The New York Times",
-   "summary": "Drew Allar\u2019s first Steelers start creates another opportunity for Mike McCarthy &nbsp;&nbsp; The New York Times",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRmtHMlZHNDRFTjBsVUVrZGFLUGRINW41TWVyQkpDY2t2SmR4Y0tfTzV3Z0FOR3NvVUhKaDdxNkw3Q085NmJ4dXRUdExCOVY4d1drazBYTkpiQ1l3cUtEQVVBRnhwY0dpTUNET3NVdk5MV0l2cTd3cG5lYm1Qem1wUHFzSENUNnpsa0JqR2QtcGs0eTdfa0ctTjhoZlU?oc=5",
-   "time": "2026-12-29T10:30:06+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "eb8f30da7313",
-   "title": "Steelers' QB chaos deepens in 16-6 loss as 'Fire Mike' chants hit Acrisure Stadium - New Castle News",
-   "summary": "Steelers' QB chaos deepens in 16-6 loss as 'Fire Mike' chants hit Acrisure Stadium &nbsp;&nbsp; New Castle News",
-   "source": "New Castle News",
-   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQVnJrc0ZfQzZ5Q1lsWU9UR3lycER1c2RYOE5aZlBLd2k3bUxIdkRKdWs5Y0ZBUHI1aUk5eVNwLUs4TDdidGVyZ196ZXcxaWRjc1JnZjhyUWtnNHdGNmxTYkZIVko3MXFLNUJLYm9LT1ZxM2d1RTE2Z3J2a2JxTGxEb3JvR3NUaXlPSDZCSzlzY3ZjRU1iOW1Zdk5XMHNQTFQzb2lNcVRhRlloZmprNGpiQnBHS2kwX3ZvSTJYaDlXczZMZlBYYkVPalR3T2IwTHpaV2ZfRW04V3BBN3FQRTRMSkp1SVFfY0VSQk52WnZqVEZ5T1dYa2RZZXh0endlYlBtV3piaE12VWdrMFJsM2c?oc=5",
-   "time": "2026-12-29T10:15:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "213bc8856201",
-   "title": "PFF recognizes several Steelers edge rushers among NFL's best in Week 16 - Yahoo Sports",
-   "summary": "PFF recognizes several Steelers edge rushers among NFL's best in Week 16 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjFLaThZY2FVaG1Gdld1czF2M1A1S01pY2J4cDBXS1VQNnJqbXJVT0FtWG15U0lrUTJoQTZaaENvQ1JTNnh5dzU1clNJSm5xektUVHBub09MZTB2X0xUWWlHS2Rfa2dhaG9FMGN4WV8yMDh1NHE5Zmc2dFNBUm9fcWVKcEJZeXNzYkFkU051MG1wNVU?oc=5",
-   "time": "2026-12-29T10:09:33+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
