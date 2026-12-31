@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-31T04:57:50.039428+00:00",
+ "updated": "2026-12-31T05:55:28.698543+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "715a30e0426e",
+   "title": "Multiple Steelers Players Earn High Honor From NFL - Heavy.com",
+   "summary": "Multiple Steelers Players Earn High Honor From NFL &nbsp;&nbsp; Heavy.com",
+   "source": "Heavy.com",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQVctYVJDQzlYWk15eUNuM0pHTVRHVnRRUVo1Q3h0SXhHYWQ2VEowTjBTbVpNcHY4VTNvekNCY0R1M2g1Y3RWajJGcnNZRmRWemNuM0lkQ3h4UUdsVFFPRHpSeTdUdnRyYjA2d3RWYlg0Ukt5NmhwMEwtaXM1NDlhZXRKQ194OWZZeGdKeFVRR0FSRkh5M3ZqX2NKOENocUdUX2c?oc=5",
+   "time": "2026-12-31T04:38:04+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "a9d4e15a7174",
    "title": "Becky Lynch Trolls Aaron Rodgers at WWE Event in Pittsburgh Following QB's Split with Steelers - Bleacher Report",
@@ -82,12 +93,45 @@
    "importance": "low"
   },
   {
+   "id": "0af582679fe4",
+   "title": "2 Steelers standouts named to the Pro Bowl - Yahoo Sports",
+   "summary": "2 Steelers standouts named to the Pro Bowl &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcHlGSW5xeVRkSUx6S0RTSVU0Tmd6c0tPOUt0UVJNRF9sNjhDczdiN0lhYTFjcmQ5Nld2ckowOFE4UUFwX21zYkM5WW1NZEFEdDAyVG5kRTNWbWVQc1YxSXpVdVFmNENpZ1dSOXhsNF9NMlR3MER0T3lSYkJMNzJlZnJBQWp4TUJrX05j?oc=5",
+   "time": "2026-12-31T03:23:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "bebe90c7506b",
+   "title": "T.J. Watt, Zach Frazier selected to the Pro Bowl - WJET/WFXP/YourErie.com",
+   "summary": "T.J. Watt, Zach Frazier selected to the Pro Bowl &nbsp;&nbsp; WJET/WFXP/YourErie.com",
+   "source": "WJET/WFXP/YourErie.com",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPNFBic1g5M2cxdmF5WC1NaWRHT3FDNXM3RFB5cjVBWTJmRzU5c3I5aWNzRzdINEpDOWtmbldRSVduRGVYU2pnaUVSN0RvalEzYWFmU1JqcFdMclAwUDM2dW4yWm52aG8wRmx0cVd4SHVjM1J6U2dKdG1namxyUTQ0S2FVdVA5em45LTNlNjk4eUlPbUJ2ME0tdm1pZXZMdFHSAaQBQVVfeXFMUFI2UHFoSVd2cGpMeXppbTB0SEFJUWFtWThwSkwyRUl4U201cV9xSWVqM1NUcjU3N2ZCc19SaFFnY3pLSjVkelBRTUc1MnIxdlpEdWh1ZVdIY1d2NWpUcXo5NkpMZTdTTFc0ZS01QVlPU2RGXzMxWWpISUVyQXUzUmdacVc1M0FwM3pLOUl0NjFUMHg1dEFfNkhkcGotSGt3cXhfNVA?oc=5",
+   "time": "2026-12-31T03:18:53+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "825f7f2163bb",
    "title": "Two Steelers named Pro Bowl selections - Behind the Steel Curtain",
    "summary": "Two Steelers named Pro Bowl selections &nbsp;&nbsp; Behind the Steel Curtain",
    "source": "Behind the Steel Curtain",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRW5QUTlid19NYW1JdHhGQzlKbnNwVWVFQmI4UFFsNnY2WXFUaUVSeGpFNW5adXhHSjFObXlyRFlRWUNOdGlNWndXbFJOc3h3dUtvbHNEYTlUYTRaY2xTTm5IczBIMnZ1cEU2VzZ6bERuMWtSaGREa3hpN3NiTWRmMkFIdDB6ZVdweUxKbFVpNEVMMEs0WHpSNHJUSEppdFJfeERpeTktRUk0NklC?oc=5",
    "time": "2026-12-31T03:14:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1609bcef432c",
+   "title": "STEELERS SQUAD SHOW: Pittsburgh Turns to Drew Allar at Titans as Mike McCarthy DEFENDS Play-Calling - KHOU",
+   "summary": "STEELERS SQUAD SHOW: Pittsburgh Turns to Drew Allar at Titans as Mike McCarthy DEFENDS Play-Calling &nbsp;&nbsp; KHOU",
+   "source": "KHOU",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxQbU5KZ3FmUFdDc3d5Y0kwUlBuTXZkWmR3WmlsN3drZ0FmLUJZYUV2OEtMTTJEUmxNMG5MajFmUnJTN05DT2pDSnk1a1V1NU1aOHB4Q2xJSnVSajVFMmFWS1prSlJEcU9BNFFxbXVTSS1tZDh6SmNaOTZwcjB4S1A2UnJQMnU3c0dlWGdNQl80NTllaFdjLVFzWDJmU3RQTF9sdGF4c0RnV0F1Z0tueFExeVhuMUVGeVBlMzllZ0FGMG9mSGE0cmNiWFZQUzVSNnJhd3dacTRJa0RfcEVIM19kaFY5VE5fLUlUSXVWQXlZemZYcUlqVHlveXFvZkEtQ3pkR2t0ajg3bVR1eTRLNGt5TGJWX09iTG0yOXNzckVvYmJBUVRoTE1DS3lKb3BrdWJrU2lSUFl2Zw?oc=5",
+   "time": "2026-12-31T03:09:03+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -330,6 +374,17 @@
    "source": "kagstv.com",
    "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPcnhJMnZqdWM1VkJyTkNRUkViZ2E5OW9xX21FNjFXdVhVcWlNd3lCdWlzMFoyQjRUS0xJSTlyTTZ4SUFNVWM0TG1qOXVvbHJoNGlMSWk3WGdzcU9pM1Z3ZFF5cEhGdEdUa0FxcUhSZ1RYRDFodV85dU11dFVWSFBTX1VfNm5Dak1ISXRLVlJOaTJ3VU5tYzdWWmR2MUJiTmEya1FuUnBRREFBZFVpMjllMUxPZGx4YmdmbW9qSENJU1RqQzVRMmk0SlJFaGlFejc5SVo5a0lJWGI2TUk0WEFyZGM2blZINXhqa1UxdTRGTFdJSGNFYmlNYy1VVnpEa2hQQUtJZUlSVnI1QkROVnlRcXpQZFdYdnBtaXdwZ2dPemFHeFZxcXhtZ0pSY2lpWVVOWHEw?oc=5",
    "time": "2026-12-30T23:12:36+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2e3a381db693",
+   "title": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale - cbs19.tv",
+   "summary": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale &nbsp;&nbsp; cbs19.tv",
+   "source": "cbs19.tv",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxOX3I0ZUlKWDhtNXFzVVdHd1dSSDE2WjBUMnlUWFpXQV9NejJ5OFBrWWVpZFQ4LXE1TnlOeFNWdkVmVlN0Z2dTWTNlVGt2NmlFeTlZWTA1UWsxdE5MU0JrZko3Y05VbG1qWGVpbFY1Q0s2SWJwZjJTMklBbWx2UHdXVlV6YUpNcUxPZ1BKd0p2M0otM1ZZdlB1SXlQWERhVUw5cHFXeVIxY1FZaklkWHF1eXFjQXo1SVZEcnVBaThUVi10YnE1M3dQa1IwQS1pRkJ6VGF4R2t2WEdZdmJwZm9NNTFRaVpjQW9uOGhQb0szb2s3WjlXdTBwMjFlMnNmNV9zQkJrRFJQa2stTU5tRTYwdWZaLU9XS0MwQ2Nqa2tFZDBWRncyS1VTajY3QVhLTEsy?oc=5",
+   "time": "2026-12-30T23:11:39+00:00",
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
@@ -995,6 +1050,17 @@
    "importance": "med"
   },
   {
+   "id": "00cedd485117",
+   "title": "Pittsburgh Steelers vs. Tennessee Titans preview | Week 17 - NFL.com",
+   "summary": "Pittsburgh Steelers vs. Tennessee Titans preview | Week 17 &nbsp;&nbsp; NFL.com",
+   "source": "NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5kcXdOOXBGZkNsdnpJMWVIOGVvNjBRMUJuX1A0T2l6cU9Hc0dxaGppWmtobS01OUdNaVFxcWlycFQ4MDdVRHJLNll5aXBRNDM4d0VrUHktOHN3bmZxQUdTWWtkbkJ1eUtUdHhvNFB3?oc=5",
+   "time": "2026-12-30T19:42:51+00:00",
+   "cat": "Game Day",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
    "id": "7b7cb7d48912",
    "title": "Steelers Try Out 3-Time Super Bowl Champion Tackle - Steelers Now",
    "summary": "Steelers Try Out 3-Time Super Bowl Champion Tackle &nbsp;&nbsp; Steelers Now",
@@ -1147,6 +1213,17 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "8de280d4d776",
+   "title": "Pittsburgh Steelers release kicker, sign two other old friends - Yahoo Sports",
+   "summary": "Pittsburgh Steelers release kicker, sign two other old friends &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNV1Q3NWk2bThIMG81VEE4a0dfZ3phajhERzVmTVBNS3cxMlBwTzI1M19LN2U2c096RFhNeUowVWhqMDdBaG5SYWVVRHFfVy1fVTdMMDRWbDV5Mk5aQWczbldHd3JvSkxoanpLRDFtX2FuSllCdFhvMXhJWWUxaHBJdFdUbHFCS1lfdm1kWVlCemZkS2loZkww?oc=5",
+   "time": "2026-12-30T18:49:24+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
   },
   {
    "id": "44dc9f23ddcc",
@@ -2126,83 +2203,6 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
-  },
-  {
-   "id": "db698c0913aa",
-   "title": "Steelers Week 17 power rankings roundup: Pittsburgh\u2019s slide continues - Behind the Steel Curtain",
-   "summary": "Steelers Week 17 power rankings roundup: Pittsburgh\u2019s slide continues &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPVXRIM1I1VmFFMTFnZU82MjBsc29BUGtrVjBmQmoxZVdUVkE5N0hQY3l3MmpPM3g1bDVDOEpudTRKb0hKXzBOc3ZhM3NpNF9KNmtfblZ4ekQ3ZHdSYWV6V3A0S3hfWXZkLW5pT1RxNXRXTUowSy1uNXJ0d19OT1VVU0pfc3BCTDZxa1QwUVJjaVExTERUUDhNNTMtZFpEaXI1Wm9JUHduYkd0MW5EYktlSmdYRzNKRWJlalB1cFpReEh6bHRtc0tqdUlkdkt3cG5QVE1neFcxc21DV0xLbDFoQg?oc=5",
-   "time": "2026-12-30T13:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b4990654b2c8",
-   "title": "Steelers' Will Howard decision exposes another Mike McCarthy flaw - Still Curtain",
-   "summary": "Steelers' Will Howard decision exposes another Mike McCarthy flaw &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOWW5kWVdmOW5sMVZSc1RYUklhOHh4S2FVTHlvT3JfQTNLd3RkVzVzUG9qb3VsUkpRNVhiM0d5R1RwODY2ajhid2hTQUljQU1rU1RDVWowa3YzYkFtSWlYc3pqQ1FwOC1jV3ZCTkVRclZjczVuWW8yVmVPYUJxWTYwTWVval9SRGhOWmlpM1RDbFdJUXp5aGdyNnZ6UnNmcVAxS1d6Yll3?oc=5",
-   "time": "2026-12-30T13:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7f0de6526123",
-   "title": "Two Long-Shot Ways Steelers' Mike McCarthy Can Win This Fanbase Back, and Save His Job - Athlon Sports",
-   "summary": "Two Long-Shot Ways Steelers' Mike McCarthy Can Win This Fanbase Back, and Save His Job &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPa0tyQ1FJUVlrRHdCNnZVWmJjTXNiZ3F3Y2MxQ0h2UlZyQ3p4Mzk0TnY3V1h6aEg1bXU4ZTE0SGZvZFFSN25Lb0gtekFzX0NpRWpuRlhxeUc1T1JfT1BZWDhGV0xMOHBwcUh4SE9nUlFoVU1xRXVXQWR4VEJraFBRazRSXzhyZWlGdDFNdGhpYUo1VEg5OGRnYXp3aGVNTTRCOHgyc0EtRkhHN01Ub0ZWS1Y0WQ?oc=5",
-   "time": "2026-12-30T13:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4d059d5f08dd",
-   "title": "Two Long-Shot Ways Steelers' Mike McCarthy Can Win This Fanbase Back, and Save His Job - Yahoo Sports",
-   "summary": "Two Long-Shot Ways Steelers' Mike McCarthy Can Win This Fanbase Back, and Save His Job &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZU5PcXJtSjBhT3JlUXBEVE1XRnlMWDlYVXJXemNHYkc2VlFyWWdsUVVucnRCeGZJV2VYdmxQeXhvNmxhOEdlc1BhYjd1aHR0NTZSVnhjZFVhbm90VDdxbjFLbEZPRGpZNks2UU9lLVFCUjhrb1lyZTVLb0tMWGxuM0Zfby1MWlE?oc=5",
-   "time": "2026-12-30T13:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2c0b790b226f",
-   "title": "\u2018Watching This Job Closely:\u2019 Insider Gives Latest On Mike McCarthy\u2019s Job Security - Steelers Depot",
-   "summary": "\u2018Watching This Job Closely:\u2019 Insider Gives Latest On Mike McCarthy\u2019s Job Security &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOQURwM2pBLS1HRmpsM2R4UTB1aEtCNDg3YjVPaGZPSDBmNFQ5bkpTYjlpNWE2NTc4T3dTN3FLN0pzamhHekpyTkY4MXFBWUk1N1QwNUZodGloenFpOUhMQnBKN1ZBZTYtLUQySERlb2d1MlN6SnQzRGlnOTRxdzVxczBXcUJqYUR2YUpEbnE4N3pBR01LanlyM24zTGo0STVORURQZGpYemRuUzlwSGlzT2Nn?oc=5",
-   "time": "2026-12-30T12:54:06+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "459ab46e3470",
-   "title": "Steelers may keep Mike McCarthy but strip play-calling, insider says - NewsBreak: Local News & Alerts",
-   "summary": "Steelers may keep Mike McCarthy but strip play-calling, insider says &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQdDc3SXJKenhNejNxMjlhakNCek15aVBhNnY3R1FFdGY3T2NZNUVqQy1YM2NzX3F3VG5nSU5nRzI5dmVBSUFac29FeHBWMkJibUZjdXV0bUs2bzdWd3IxMWZkTmpqRHB4Mmh1YndtQmo2VVJLbWJOUVhoU1JEZUJVYXVEWllxUUhFZUdVWVltamVxLWdMOUtHdmQtVWFfa3VKZlZXZW5vY05jM1JpZkdNZXkycWRQQUotZElJSUtmVVB1Um1DamJhTQ?oc=5",
-   "time": "2026-12-30T12:48:48+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0b4af8fcbad0",
-   "title": "January 3, 2027: Tennessee vs Pittsburgh: Third Quarter Spread Pro Football Prediction Market - Robinhood",
-   "summary": "January 3, 2027: Tennessee vs Pittsburgh: Third Quarter Spread Pro Football Prediction Market &nbsp;&nbsp; Robinhood",
-   "source": "Robinhood",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxONU9MYW81OTBzaU1CRTRPMUFqY2pYZ2p2aGVvVFVoSmxYbUhlSTNvZEZpUG40V3hrWTlKc19EU25mSFVMMmFfSnBOd0tua0V6NUV2ZVh3TFRYV2hKbWtNZDJqT3NXT2FDb2VvNjlWOVlLYWpkNC1OQ21xRW92eWp5MEplb3JGSE5yUVZXWmx4SWlhNFVUS2F5RF9tRVJSLXJYTDVZT2hCcw?oc=5",
-   "time": "2026-12-30T12:41:06+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
