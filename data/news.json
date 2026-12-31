@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-31T09:52:38.788902+00:00",
+ "updated": "2026-12-31T10:51:20.315717+00:00",
  "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
+  "Google News \u2014 Steelers: HTTP Error 503: Service Unavailable"
  ],
  "items": [
   {
@@ -333,6 +333,17 @@
    "cat": "Players",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "1ccf8477c630",
+   "title": "Week 17 buzz: What we're hearing on the Steelers' issues, coaching carousel, playoff races",
+   "summary": "Are things getting messier in Pittsburgh? How many coaching and QB1 changes will we see this offseason? And could we see any playoff race surprises?",
+   "source": "ESPN NFL",
+   "url": "https://www.espn.com/nfl/story/_/id/50909936/week-17-buzz-predictions-coaching-graziano-fowler-2026",
+   "time": "2026-12-31T02:10:34-05:00",
+   "cat": "Coaching",
+   "verification": "Official",
+   "importance": "med"
   },
   {
    "id": "f2925b806348",
@@ -2188,17 +2199,6 @@
    "summary": "Steelers' biggest 2027 draft needs ranked from biggest to smallest &nbsp;&nbsp; Still Curtain",
    "source": "Still Curtain",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNRkhZaV90R2JlV21oOGRObnNfV09jaGFkMldkempwLVBkaWFXVHZvejRBMU5BbGRCcThCMVVPRTBnX0N5bTNHd1dvYlV4OC1zVEhqQnRlQlpzdm5HamZZRzBEbmtSaElTZU5nMjE4Z2FnV1JLM1hYSkJ6bGhDeTc1UU0xX3RmeDRlREE5R2VWY0VrdVpOOVhXOTlTZEZ5ZmE4OFBXNFA1aw?oc=5",
-   "time": "2026-12-30T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "34c37ce5b260",
-   "title": "Steelers \u2018Taking Notes\u2019 on Mike McCarthy, Putting Offseason Changes on the Table - Athlon Sports",
-   "summary": "Steelers \u2018Taking Notes\u2019 on Mike McCarthy, Putting Offseason Changes on the Table &nbsp;&nbsp; Athlon Sports",
-   "source": "Athlon Sports",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVg0ZFBDV1BXZVVZbWktY3E2bkxQQ0FOclpvR0dDdXgwTWMxREZ2Wk5xbExKWERsVEo2QXdVbGZCQTZaNWZYVFBSdkNzVXR2cjZYdDJzZzl0SHhqbkNCS2VvMVdCYzVwWjN2LXhpQ2ROenFjSmNZRTBpYTJGWmJtdUc4Q29uMHhiMTZMQV9oc0xyRWN1OTdrS3VOYk1FQ1VPcEtaT19mZDBWUQ?oc=5",
    "time": "2026-12-30T14:00:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
