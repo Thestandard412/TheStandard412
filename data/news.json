@@ -1,9 +1,20 @@
 {
- "updated": "2026-12-31T08:54:23.202850+00:00",
+ "updated": "2026-12-31T09:52:38.788902+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "25d9b550c5be",
+   "title": "Awkward Dynamic Still Casting Shadow Over Mike McCarthy | Steelers Practice Report - Steelers Now",
+   "summary": "Awkward Dynamic Still Casting Shadow Over Mike McCarthy | Steelers Practice Report &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBtS2ZsRDM2bGpMT09Sa0JjUDhtWUlvbmFJWS1hTzlOVlZxZ2pQcEY4cTJ0WVBBUTdCdjk0bm5qRjBHSWRtUnJGRkw1SFV5dEhjN2h6d0Zn?oc=5",
+   "time": "2026-12-31T09:45:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "47b77980b216",
    "title": "Watt And Frazier Earn Pro Bowl Nods As Steelers Set Record - Yahoo Sports",
@@ -25,6 +36,17 @@
    "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "f02085c313e5",
+   "title": "How former Pittsburgh Steelers quarterback Aaron Rodgers found his way back to family with wife Brittani - The Times of India",
+   "summary": "How former Pittsburgh Steelers quarterback Aaron Rodgers found his way back to family with wife Brittani &nbsp;&nbsp; The Times of India",
+   "source": "The Times of India",
+   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOel9vWU8xQXBGZENqc1pwODlTV0FWU0JEcWNxMS05QnE3bE9IUW5vQ3VYeFNaWFBmeHN2aGV5TFJ3Vmc1azhjbllIeHVMa1o5S2FINGNqQ2RrUlZ0OGdVamkxOV9kX1I4aWpLT3BuQzN2Q01Pb0xHdzdlLUhKSlU2M0ZZRlJHckU0Si0xLUxCOUFQT2VwT0x6dkFGU0R6NjlUb3FFNmdrZDFZNnJQT2I5S2UwSUpxWXZua2JpaklhZWd0WXhBSmludF9ibzNjTzdyV0QwNTk3YmdSNTFtMHlQMENGUjFQSi1zTWx5NTBCX2JyV2VFU1l5M3JIU1lIcXpMSnNsWEgwaGJlLWFETlJoWTJhbzNHTThQQU0zZ3FR0gGjAkFVX3lxTE5mb0RsZHBZM0NCVGdPbmJpblhVTmFHUVhkUjg4b1Z3M0NKLVI5d2xnSy1TanE4bmNldGF4YTNFR3Z1UUpaUUd3TGtWSDJ0NmVnQTgzV21SRkhvM0ZKU2FqZzRMZjNmZllzNWFkNEI3cG5aRmJSZ1o5ZU9heU1LODFUdm00LTRncEpRZmV6bFc4Z3RaSm4zYjFySU85c2FyWENFOXVnR1B3ZDBIS3FwUmZFVThvSDJtb3JQb2RDdG9WT2p0elhISWRLRHI2NklpdDkwcWFvOFZ0U0p4RUdhUkN3dFFnRXZhYjhaVmlYVEVJVFEwV2U1aldkUE9mVXZvNFd6SWN2N254NFBPRUpGcTZwck85RDJFSDFCT0FtRXVWSG9KQQ?oc=5",
+   "time": "2026-12-31T07:40:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "cecb4f7b191c",
@@ -58,6 +80,17 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "ac4457126a06",
+   "title": "Pittsburgh Steelers Player Stats 2026 - ESPN",
+   "summary": "Pittsburgh Steelers Player Stats 2026 &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVRudnVtaDEtX3BRQS1SS0xtQmN0VFlwS3RidVBNNmY1NTBhQ2JSOUdXMElTdURvbjJCZnh6enIxbjBLN3NZdnZlQWthTDlDdmpyVHhIVkN6aFR3TnliYWxGTGRsaV9mTVJhVmZDRi1Xb0RZekEyMThQR1FDQlhBTDNhTDNQcWVhazQ3bjN5QlhiQ292SGxWNURQTE1kWkdaQlA4eklPaEtCN01kWVE?oc=5",
+   "time": "2026-12-31T06:51:42+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
   },
   {
    "id": "473ddc07b700",
@@ -2166,39 +2199,6 @@
    "summary": "Steelers \u2018Taking Notes\u2019 on Mike McCarthy, Putting Offseason Changes on the Table &nbsp;&nbsp; Athlon Sports",
    "source": "Athlon Sports",
    "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQVVg0ZFBDV1BXZVVZbWktY3E2bkxQQ0FOclpvR0dDdXgwTWMxREZ2Wk5xbExKWERsVEo2QXdVbGZCQTZaNWZYVFBSdkNzVXR2cjZYdDJzZzl0SHhqbkNCS2VvMVdCYzVwWjN2LXhpQ2ROenFjSmNZRTBpYTJGWmJtdUc4Q29uMHhiMTZMQV9oc0xyRWN1OTdrS3VOYk1FQ1VPcEtaT19mZDBWUQ?oc=5",
-   "time": "2026-12-30T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ef32f14d231b",
-   "title": "Ben Roethlisberger reveals why he was \u2018bothered\u2019 about Will Howard treatment before he even started for the Steelers - HITC",
-   "summary": "Ben Roethlisberger reveals why he was \u2018bothered\u2019 about Will Howard treatment before he even started for the Steelers &nbsp;&nbsp; HITC",
-   "source": "HITC",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSEE4UnRsb1drQzA4N0ZuVVpPanBaN0pFMzBTTEdJRHVGOXNqZFR2TERuYWtZdURWZVBZSjcwVmVBUkx6aUlHSTBybXZtS3FnVHZuZV9yYUhkd0VkakMtOGlwWmNubUNIRU9QYmw4SHhqWHIzQWtKazRDbjNSTDZId05XbWxYOHg0dEhoN1Z5a3ZrQ3NIMV91cVYwc2I4b1k4MDg2Vk5KVmx4c2pFMHFwMndxZnhiaDVfMFRMeC05LVhfYW9JaHNKaXRpLVNOcURuakE?oc=5",
-   "time": "2026-12-30T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9b51866147eb",
-   "title": "Gerry Dulac\u2019s Steelers chat: Dec. 30, 2026 - Pittsburgh Post-Gazette",
-   "summary": "Gerry Dulac\u2019s Steelers chat: Dec. 30, 2026 &nbsp;&nbsp; Pittsburgh Post-Gazette",
-   "source": "Pittsburgh Post-Gazette",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVjYwbDJRTElyZGJxaGswSGs1SFliaG53NkVmQ2U3SzQ0dGJseEtManZMYTRzaEJLMUtJdm5XbXlQZEc0Wi1hRERWVllLbzlWQmlKelMyWHJrQl9BTUhKS19pamYyQUZhR3Y4blExaTVnS1FVNUJwU0kzb2g3RFpmemdRR01xUjR3WUxJRC1GQ0ltenVadVpTcllhOHo5ZTlF?oc=5",
-   "time": "2026-12-30T14:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "1edfdac306c1",
-   "title": "Steelers 'Taking Notes' on Mike McCarthy, Putting Offseason Changes on the Table - Yahoo Sports",
-   "summary": "Steelers 'Taking Notes' on Mike McCarthy, Putting Offseason Changes on the Table &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWm54UW5YVjNnME1mU3BZUldXMlFEY3k5YW51V1BSWVZEV1VuQU54TUNIT3FRX2dyRUVXbEFwUmw5WDczOVFHMWVfeHVwTGNGa3AtazcxeHNZVXRwdnVuTVF6azVuYWNQdEJkbGVEMkZoaTVZQWhTc2NuaFV6LTUxZ1lmUGwzZ0ItdUFRcGdXX2NNdw?oc=5",
    "time": "2026-12-30T14:00:00+00:00",
    "cat": "NFL News",
    "verification": "Reported",
