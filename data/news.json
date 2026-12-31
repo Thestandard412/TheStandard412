@@ -1,9 +1,53 @@
 {
- "updated": "2026-12-31T00:58:10.613112+00:00",
+ "updated": "2026-12-31T01:59:47.470179+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "f2925b806348",
+   "title": "Former Steelers WR George Pickens slapped with massive fine - WPXI",
+   "summary": "Former Steelers WR George Pickens slapped with massive fine &nbsp;&nbsp; WPXI",
+   "source": "WPXI",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQNmhxOWNNRFc4UVNKOUpRcGY5TjloWFhwS1l0UHRGeWgyYXdrLVh3WFo2Qmp4Z1Ztd0JrU0hxMU5QNWY3V0wtdGp1Q2pOUVd3ZnFJWlJWNnV6OHlaU09HcTg0bE1OeHZQQ2MxUGZnS1JHaGY5QjFUR2E4dXhCdnhsOWJfV0MzWjJ5b09oSU5fOVhGeTlJelNDcjdRTGlRT3RzSm00WlZLWDZTbVVhRHJQV2JyN0hUcThocHRNYi1vXzVCN2xWUzZ3M3VweGhLRHdlRkxNc0JB0gHqAUFVX3lxTE9DVTdMNS1PY1Q2eUhKQTN4V19veFUyTWxaazBpa2thZ0ZPZUY1bnN3R0JHQ2pxUURfZ1BzZ0x2RkVPTDNtV0RKUE44ZGJBaXVQVGN4UHZEY0lOeEpKdkx4Yk54a1VPM3BBbU8xbW5SWDc2WWJhM21zVkdaNk5aVldzajhTM29HY0Z5cHQzLVp5dDVfOTFhSTAtWlJETHBMM2ZXUmpseWx6d001ZEpkenY4R1dUY3FZV0kycmkwbDlZTHR5OHdVUTI1eU1LTjhjMFZ6OFAwTXQ1RFZvdDhOaTlHaVNXU3FYRWNFQQ?oc=5",
+   "time": "2026-12-31T01:35:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "baa41bdf37ca",
+   "title": "3 Titans miss Wednesday's practice ahead of Week 17 vs. Steelers - Yahoo Sports",
+   "summary": "3 Titans miss Wednesday's practice ahead of Week 17 vs. Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNM0FOS2NuRUFHQi1UOGQxb0gzTVFiYk1URi1NQTRqN1cwRDEzV1dXRzZUX0NlYnljaTc2YVFBZ3o4eDU5UU84MDJJWm1Bdk44Z0p6bC01bllsS012T004THo4MXZ2ZTI5UXEwTi01VzRNV0lzYUJNbVdycDRmRE9GRzNpaGpndXhtbnVzaUhJSQ?oc=5",
+   "time": "2026-12-31T01:30:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3a5effa5575f",
+   "title": "Cam Heyward Has Telling Response About Steelers HC Mike McCarthy - Steelers Now",
+   "summary": "Cam Heyward Has Telling Response About Steelers HC Mike McCarthy &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVTFObUE2QWd4dDhWTXZkeXI3QlMySUd4MHdIbmpQTl8xZnhoeTQ3Vlkzd21MaEJyRDVRNXp4WFN6SGNWVzhvdTdhVFA5NkxYSHBYMnBJREFXdXViODZ5RklJTmZWeE5VaWs3TEFkMVFGVVItbF9WeVJLanFwMG44M0c3andLYy1ZdG83MFhxMHJqcDA?oc=5",
+   "time": "2026-12-31T01:27:32+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ea7d2bb6717d",
+   "title": "Kinkhabwala Noticed Lack Of \u2018Focus\u2019 At Steelers\u2019 Practice Before Tie Against Baltimore - Steelers Depot",
+   "summary": "Kinkhabwala Noticed Lack Of \u2018Focus\u2019 At Steelers\u2019 Practice Before Tie Against Baltimore &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaThwYjh1OUdBblNyc2dOTXRNQXVPV3BCLVlDNzZDYnYtbnZNcTFjcjRCSGI4MkhPSlhsZjFtV2hSa3FQR1RFY1B0SmRnaDFSOU1iNG9EZk9TczJEZmtDYWM5U3JZSGk5aVhtNVpvd3pfZlp5dWpoUUprNE1XMzRQNGFWbVNHOHBON3NaeThYZjB2Y09YRnNBZURmZkYyckRidzlnUmhWejRITDVNTk9sbFNmM1h6SG1uUFE?oc=5",
+   "time": "2026-12-31T01:04:57+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "26d3f74bb2f7",
    "title": "7 Steelers miss Wednesday's practice ahead of Week 17 vs. Titans - Yahoo Sports",
@@ -60,6 +104,17 @@
    "importance": "med"
   },
   {
+   "id": "7cf27d7decbd",
+   "title": "Rookie quarterback Drew Allar prepares for 1st NFL start as Steelers look to clinch playoff berth - WPXI",
+   "summary": "Rookie quarterback Drew Allar prepares for 1st NFL start as Steelers look to clinch playoff berth &nbsp;&nbsp; WPXI",
+   "source": "WPXI",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWXktNXlaQ3lXRDhfRUJOYkJQRWQ0ZW1idDNjQXNhMTducUU4TGtaWDQxNHJfY3VvT3htSmxEYjI5c0pUSjlkQ0JZNXVRU1VIUDhxVFJEOXJFTFhadTFVYV9ULXdpUXoxcFpVWXhNcE1vaW5pZUVKeEhrdVNRT2FtS20wT0hpa0FsbTUyeU9rREU1Z1B2bWRSWndqc3lhb0hxZG9TSDVzR0RLVzdDUTFaTWx5NDlHTXBYLTdfSzUzVWF3aUQ1ZVowVWlwdFVnZ2VNd21LU3JsT0Jhc2o0aFpUT2U0ZWhyVlVjN3hjLXpIU3JYQ080TkptUlFDd9IBjwJBVV95cUxNRTg1ODBsa2xJdE9xMldDSjJCbkdfUDhTa0NkSzZCb09nc0NYZEdQVWZMN3N2YVZQamtEY05jRW5HTHNheFNaSTVjU0FRNjgyeHJFV2ZBX1Qza01TTlRHN1RNRzlITnNvVndyZUxnVWRNeXpHUG1kZHZPM2tabzdCWEgtMXIyM2Z3LXcySklFMGkwX1B1bDlkRDJNMmctbHlsQ3hIbmhOSDN6b1BFME5OS0cybG5pcTJObjd3Y3NLTkZaTmtPODBiNW1CNWRSVV9GUWNueUVIbEl3dGdTSkZQaHdmQTJ5YXNaNS1CdXdtelZsU0l2bk1wWDh1Wlo0cTJIdWk2SmFwcnppdUlRRVVr?oc=5",
+   "time": "2026-12-30T23:27:11+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "b06f0edd5972",
    "title": "'We're Gonna Be Better:' Nearing Return, Mason McCormick Confident In Steelers' Run Game - Steelers Depot",
    "summary": "'We're Gonna Be Better:' Nearing Return, Mason McCormick Confident In Steelers' Run Game &nbsp;&nbsp; Steelers Depot",
@@ -109,6 +164,17 @@
    "summary": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale &nbsp;&nbsp; 13newsnow.com",
    "source": "13newsnow.com",
    "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxPMzZTQm5ENl9yWXI3RXBVSzNaZVlRakw0djdwckd2QWhudDdRc3ppenFTTWkyc2lScVNhUTBpX0xXS2FHaGtHRS1JNmxXODFlcTE0U3RDNWNUZEdDbnV6aWJSMWd0X0JpR210S3RmLXA0WEl4VUFpTk9DdE51WHhNek05TjliYXFob0lHVElHQXpNRmRRa09Yejg4N09RY1htdzliYWUzWFdhQ29mU3FqT0dSdm13bzRLWU5NNzZhTTZtYXR5bDV2dXpCSUtrRDY0Q29QMFdBQmhkbkRLdDZrMkk2NXI1eENKcXFmSW1ncmZrZ3VhSFhkaWxMZHE4NlN3X0FSVW4wVVplbS1uaWZsUkdWSFZURlZYMVgyQlZqRi1obDFHVzBGUXZ4Ymtvd2lVMWV5enczaw?oc=5",
+   "time": "2026-12-30T23:08:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "65af81b236ee",
+   "title": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale - WNEP",
+   "summary": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale &nbsp;&nbsp; WNEP",
+   "source": "WNEP",
+   "url": "https://news.google.com/rss/articles/CBMisAJBVV95cUxNNTc5Sm5wS29hQ1BsMTFlVlhEakxURk9CZDR0R2dKZ1d5VjE2ZklxdWpBb21JU0s4c1dCa1Zfa3pCdndIUDhhRmFnZTRxZC1lRjZEeTJKVXp3VXR0blRsVFBjUllTWXUzQUEyNWtfcWEyQ1lGX3BRUDFHM1BFYVlxYmpJLWkybGdQYVJaeElBV2c3X1RqdmJwVHF3RTJkRW1NZnJSRXlNTGc3YVNLQTd5NnhCM1FaeFVCOUo0b3JhaHdTdGJXMkgyUXpVNUl6VjRxbk5nbElqTndSYWpOMFZRYjJNenJrM2FUb2RZOUhZRHZOM0wtdnFsVUtVQmt4N09NMWRaWUkwdnc5UGpDV0Fyc2Q3LUVGdVdjcjh5YnFpZUU5bUVDNjRXY3BlOGs1aHFV?oc=5",
    "time": "2026-12-30T23:08:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
@@ -269,6 +335,17 @@
    "importance": "low"
   },
   {
+   "id": "ea0772876021",
+   "title": "Steelers\u2019 Jamel Dean, Chris Boswell miss practice ahead of Week 17 matchup - Yahoo Sports",
+   "summary": "Steelers\u2019 Jamel Dean, Chris Boswell miss practice ahead of Week 17 matchup &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPNjNVUnRweWxTVkpVN2FsLW5jYjdpMlZqLUJTejBOMFdrVHhxbkt0clBTZ01GMko1UlR3MmFKNHlaYTdNVHVZcHdwc3B6SC1fdVA4b0JSYUdYaW5FeDlodjZXWnRsTDRxY2tMUy1NY0JlbUZVS2xQank3MTRNMjhjWGFFLTZCVnVrM2c?oc=5",
+   "time": "2026-12-30T22:12:06+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "3d2bd0512195",
    "title": "SN+ Subs-Only Live Stream December 2026 - Steelers Now",
    "summary": "SN+ Subs-Only Live Stream December 2026 &nbsp;&nbsp; Steelers Now",
@@ -357,6 +434,17 @@
    "importance": "low"
   },
   {
+   "id": "ba799f8735c3",
+   "title": "Steelers Week 17 Wednesday Injury Report: Freiermuth Working Way Back Ahead of Drew Allar's First Start at Titans - Yahoo Sports",
+   "summary": "Steelers Week 17 Wednesday Injury Report: Freiermuth Working Way Back Ahead of Drew Allar's First Start at Titans &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNWE9wVHZUNk1TWGxnLUctcFpyeHJjMEstd2N6bkROdTBqNks1azg4VFJBczhLb3kxUDZQTkY1WnplQ2NiYVExbkNrNWQyLU0zUU1RUzZUWTlfNnlyZ05UTkU0aDhZRUxWRnZoWnRDRmh2SEt1eVVYOE5ORDFrSmhKTG9IRDJMaGVHOUhSSFRwTQ?oc=5",
+   "time": "2026-12-30T21:47:31+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "30dad86f6427",
    "title": "Steelers injury report: Freiermuth and McCormick limited - Audacy",
    "summary": "Steelers injury report: Freiermuth and McCormick limited &nbsp;&nbsp; Audacy",
@@ -434,6 +522,17 @@
    "importance": "low"
   },
   {
+   "id": "2e76485e6d12",
+   "title": "Ranking every Steelers QB to start since Ben Roethlisberger's retirement - Yahoo Sports",
+   "summary": "Ranking every Steelers QB to start since Ben Roethlisberger's retirement &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNTlIweFBFYW5VZGRnZHNNajg3ZjN5dzMwcFZtWGNTNVdud2NtTE1QNWpDOE1KdDB5YzdtQWxPOGxOdTRsMFFsOVhGaWxvc0FBUzExa1VtNklGZ3hMek96NDR6RmpMMzlWOElnbnJXZDdkTGIxdENNc1poVms1c0F0dzhsMFlYendCX3MxSA?oc=5",
+   "time": "2026-12-30T21:17:35+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "a2720fb59fed",
    "title": "NFL insider suggests Aaron Rodgers was right about Steelers controversy - Yahoo Sports",
    "summary": "NFL insider suggests Aaron Rodgers was right about Steelers controversy &nbsp;&nbsp; Yahoo Sports",
@@ -463,6 +562,17 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxON1NGLXVlSFJuWEdFNjI0RHYxQUxZSFcyeVNKQy12elZyd2ZLTHZnTkREejNfR0dZZkdjZjlsbUYwYkwyeWhCNE1TRjVpUVhiRmZ5ZDRrUWQzQVZDQ1lFb0ZDZVZVNmtmTlVOSkhKR0pkak50UWJsellad29RZm42NlQxVXQ?oc=5",
    "time": "2026-12-30T21:05:16+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c0dbb21b06ae",
+   "title": "9 Steelers who may be playing their final games for Pittsburgh - Yahoo Sports",
+   "summary": "9 Steelers who may be playing their final games for Pittsburgh &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRmx4bEt4SnhwMHA4MTJ2RjIza09CMG1GZ2RkNTNMbWtxSlpnSlBTQUtpc19WMmNqeHhpME9OQmptV3NoaWRkQzB1N0VYNk11NTItUV95YmlJd0hNVUpON3dVbzIxS2VTU2RQR3VDTzdKTlNfX0M3TWhDV2otN3U0NGFoQ2lLLWRN?oc=5",
+   "time": "2026-12-30T21:00:01+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -2090,116 +2200,6 @@
    "source": "Steelers Depot",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRmh6WGVJclJWY0pCZWUwOHlLWWlBSVlfOUtVNjF4X2hfZWdqcEdtX0xOUlRDR2FMT0xDaWtxSmdfNUJuY2hvRVJwYlZ1UjIxZUo0Z2U4Umt2V0cxU2ZwZ19SbjhJa0lLU0xEd1lWSmJWeEtkVU8xMW1ucWpkbWFBR3BUVVp4SGNUMUNpcU4tMG1GcVZ2ZGVCMnRrT1h0aXVTZmZZ?oc=5",
    "time": "2026-12-30T10:41:15+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e7e0f9ce1ee1",
-   "title": "Steelers' QB decision for Week 17 will end 75-year streak - Yahoo Sports",
-   "summary": "Steelers' QB decision for Week 17 will end 75-year streak &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQLVNJaUt4Q0Rva3pSMmdNTWljb1pJeDdMa1Zkd1JyNFp5aUpGVGVzclo1NkdpaHU4SjNwN08ycWs4Y2psaG1lRzNzNUUydjJMU29yTEZ3TXN1NnFSanFkX1dGVHZ2WTY5RFZRZ2xZN1FVY2cwS1R5RHJCSFNpQXNyWU5qTDNKUVNl?oc=5",
-   "time": "2026-12-30T10:31:21+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7a59a181c897",
-   "title": "Luck of the Drew: Steelers QB Allar to make first career start on Sunday - 90.5 WESA",
-   "summary": "Luck of the Drew: Steelers QB Allar to make first career start on Sunday &nbsp;&nbsp; 90.5 WESA",
-   "source": "90.5 WESA",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPd2R4UGtSQUpSRnpUYTdESDkyLVcxYjJiemdab2FOTWdrQ2tsaS1kR0tnUW1LSE1PanQxU2tPWGFUZ180VFRVa09IT05QQW5ZM3dJWTJCdzlzbnRHZnRWMU9uS1k3YmQ0aGZIQ2Y0VW9mVFktbXFKSFRVWjZBUGh6cjlmTGVWYmEwWEJhMVBZd2FRbW8?oc=5",
-   "time": "2026-12-30T10:30:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "075cf895e147",
-   "title": "Will Howard Is Backing Up Drew Allar and the Pittsburgh Steelers Are Sorting Out Their Quarterback Mess - NewsBreak: Local News & Alerts",
-   "summary": "Will Howard Is Backing Up Drew Allar and the Pittsburgh Steelers Are Sorting Out Their Quarterback Mess &nbsp;&nbsp; NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQZmtnV0pYYnkxdjZUbzAzVlNUN25BRXBkQzlGQzhMUkpQNVRQdGtyNUVPYUkydWFYUDRsWEtES0thWTRVQnd6NXlJa3RqSmUzc1hCbXdyQUM0emV2S096RUpmZklPWEJPMF9hRnNKUXRqYXM2ZXd3bW1YR0xsZVNRWUZoQjBiYjhVRlAwXzNULUxjUXhsR3F6a0dFNDhGMFpmUzhGV0d2a09Pc05jdHJ0eW94WHVZZkhqYnU2TmZxd1JxZW9vT3lQcnBtcWIwNzN1MGFwUzV2TEJTR1RwMW9VZEZVVnNEWkJZUEJjMWhOUkhKR01zeXQxWmZ2WjQ?oc=5",
-   "time": "2026-12-30T10:30:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "65f612702c8a",
-   "title": "\u201cIf Aaron Rodgers Did It the Right Way, People Would Apologize More\u201d: Micah Parsons Says Former Steelers Star Made a Mistake by Speaking Out Against Mike McCarthy Early - Yahoo Sports",
-   "summary": "\u201cIf Aaron Rodgers Did It the Right Way, People Would Apologize More\u201d: Micah Parsons Says Former Steelers Star Made a Mistake by Speaking Out Against Mike McCarthy Early &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR01xNlBkYkdPMGxEV2piMmtZSzVTZ2tLdWRpUEFzNUxuYVdBcU1oN0l0bjEwM0p3NVQtM0xTa1hNQ1k3X0VSSUh2YW5HWko5WXNFTkZuS2FoVExFTXpHb0VOby1LajViaEduX2lBOEMwNjljMWJSa1FlM01SaWM5N3FlSWxmVnhtUUxKT1hTMlc3X3BWMHNGQ0VR?oc=5",
-   "time": "2026-12-30T09:58:58+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "64208d848385",
-   "title": "Frame by Frame | Week 16 vs. Pittsburgh Steelers - Carolina Panthers",
-   "summary": "Frame by Frame | Week 16 vs. Pittsburgh Steelers &nbsp;&nbsp; Carolina Panthers",
-   "source": "Carolina Panthers",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNVlE2YmlzRHdDRldOck10OXdUMm9zNC1ZNWRndl9ESnc5Q3dzVWhpOFNvUktyclNRSHoxMUREdVl4SDFPbXlYZkNoZERpV2Rma2U2dDhYNFhiQ2p0d3NocjVENUh5TXctc2FyaC1lOUdSV0ZCclNSVHVTYjNKMjVLNUVLRQ?oc=5",
-   "time": "2026-12-30T09:37:29+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "46c3151aaa3c",
-   "title": "\u2018Hate How He Was Patronized,\u2019 \u2018Made Him Look Terrible\u2019 \u2014 Micah Parsons Believes Aaron Rodgers Has Only Himself To Blame for Steelers Crashout - Yahoo Sports",
-   "summary": "\u2018Hate How He Was Patronized,\u2019 \u2018Made Him Look Terrible\u2019 \u2014 Micah Parsons Believes Aaron Rodgers Has Only Himself To Blame for Steelers Crashout &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOVVQWER1eC1uZDlOdnd6bnYyWXphTFBheWRwdi1sUnZWRFl6YUstQzhXb1dqT043eU12cEhWUllrMVV3aDZzQ3VHMmtOUjJkX2ZwU3E2akVyMkc3dk9TTmlLX1BwRDJpVUNwX0JRSXpCcVIwS1dLZVNFTTJ6ekxsbW5CaUMtZGZaVUE?oc=5",
-   "time": "2026-12-30T09:30:42+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "888534fbb4aa",
-   "title": "Tennessee Titans vs. Pittsburgh Steelers Fantasy Football Matchup Breakdown For Week 17 - FantasyLife",
-   "summary": "Tennessee Titans vs. Pittsburgh Steelers Fantasy Football Matchup Breakdown For Week 17 &nbsp;&nbsp; FantasyLife",
-   "source": "FantasyLife",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQUGN4cTNid2VlTzdHTjlmd0Rpd01hRFZJbUI1bTM3QkllTERmSV8xdkFSVktXdzRxSS1uYXItRVVpY0hfbnVuWDhDQ0c2alQ2YTBPZ2NpV0psQ1NEdTlUTXF1ejktSE5kbkNGMlNwRmE3STdjWlhPWW9CNFd1RGhEQVBvZmZadlhYWTFyNVhuMC0wZkFma0N1WUdMeWZXaWxHc3FqMkNWRUZtN1hYVXc?oc=5",
-   "time": "2026-12-30T08:59:53+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "26f838db9022",
-   "title": "Steelers vs. Titans (Jan 3, 2027) Odds and Spread - ESPN",
-   "summary": "Steelers vs. Titans (Jan 3, 2027) Odds and Spread &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Hc3lyUG9aZ1Z4c0NUNi1JUWR1aFNtLWpId1d6OFFhVXlVOFBneHJLeXoyMXJKMEJ4TkRQalBSdWY5SnBZZXJFSmlJVlBJMHdJTEJWMllLOURtQlA3?oc=5",
-   "time": "2026-12-30T08:56:01+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8de173defc32",
-   "title": "\u2018Who Wants To Come Here Right Now?\u2019 \u2018Who Wants to Come Be a Part of This?\u2019 \u2014 Ben Roethlisberger Warns Steelers About Retaining Mike McCarthy as HC - Yahoo Sports",
-   "summary": "\u2018Who Wants To Come Here Right Now?\u2019 \u2018Who Wants to Come Be a Part of This?\u2019 \u2014 Ben Roethlisberger Warns Steelers About Retaining Mike McCarthy as HC &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTmhwRTlmZDFoS1ZBNlpmTlFobG5jY0tmck1yQVhSRlpyS3ZyLTVMc1ZmWGtNWUVCQnpGc3hPSVB4RGpkOWxRVnBGa1dBTzI0em0zMm1RdjBIenhKNWR3THpId1J5N2FtazZNU0FuWWR5SVdTeFh5UWRtVmRaTFZGd1Juenk?oc=5",
-   "time": "2026-12-30T06:05:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "abdeea1310ac",
-   "title": "Kozora: The Most Frustrating Part Of Pittsburgh\u2019s Run Game - Steelers Depot",
-   "summary": "Kozora: The Most Frustrating Part Of Pittsburgh\u2019s Run Game &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNcEtObzczbDVTYXozUERHV05WbEN6akZCR0N6TGlhYUllYVEwOU9ldXNYTlk1QWFENld3c0JDNU9Rdm04ZDZJVFlDcVZJY2gzR3N4UVYxZkg0UExEUFV1T3lJdzZpRnJVQzhyV1NnMWtpam5WbU9LNVFGb3BqNjRNR2dKczB5TVRXam95TnkxeXRqN2FpbXc?oc=5",
-   "time": "2026-12-30T05:19:57+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
