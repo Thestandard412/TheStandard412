@@ -1,7 +1,97 @@
 {
- "updated": "2026-12-31T02:54:30.859100+00:00",
- "errors": [],
+ "updated": "2026-12-31T03:54:23.069624+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "7bbff0686d0a",
+   "title": "Steelers\u2019 T.J. Watt, Zach Frazier named to the NFL\u2019s Pro Bowl roster - TribLIVE.com",
+   "summary": "Steelers\u2019 T.J. Watt, Zach Frazier named to the NFL\u2019s Pro Bowl roster &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPRFJhZlIwaHItYnNqeTR4azR2bWpwSGl3SEswSzBLTkJ1UzFZWndpNUxra0Rwbl8tYS1Qb3pIdVVlZVNuQ192U2RqVWJFbjJmcmVHYU52bzVzbzJuejRHc2s2cnYwUjEwVEJpcHZYTlFLQ09leUtrTjJJU2RDb1p6UURnXzFWTFRncUtoUnBfMGhnX2Z2MU9nVQ?oc=5",
+   "time": "2026-12-31T03:44:12+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fc7a4dab132c",
+   "title": "Two Steelers Selected to 2027 Pro Bowl; Fewest Since 2014 - Steelers Now",
+   "summary": "Two Steelers Selected to 2027 Pro Bowl; Fewest Since 2014 &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSXY3cFhLbHI3bFVhaEZLTVp4YWsyLWNuY1hpaVgxUWtsdy1ERDhvYTFNNHhNVTZUMnR3Mk1lMG9FY0xhTno0dEdSNUVicUw5dlRSWW5GM1pQNk1mSnBzY0FoQTR2cHQ3blZSeFdIeGloT3oyTVZwRVVSYXpmaEt6dW92NVRlNlkz?oc=5",
+   "time": "2026-12-31T03:37:32+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8466a036ff89",
+   "title": "4 Steelers limited in Wednesday's practice ahead of Week 17 vs. Titans - Yahoo Sports",
+   "summary": "4 Steelers limited in Wednesday's practice ahead of Week 17 vs. Titans &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOOHZmVklkZlBMNHgwVG1lWFB2aXJMYjJmTmE3MFc1Zng3NThjZ1FTOVNvaFg5MTlxaS1GWldNQ3FVOXJnNjhnaGhoMzU1eXpNQldzTVFHYzVBaW9PTmJFaWJkSTRnOEpZZ09mUC0xaXY0RFhwRjRVYU0tOHFXZmwwVFVUUHBGa0lJTkpSeXJTVTIwSEZEUlE?oc=5",
+   "time": "2026-12-31T03:30:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "08369815d2af",
+   "title": "TJ Watt and Zach Frazier Earn Pro Bowl Honors - Audacy",
+   "summary": "TJ Watt and Zach Frazier Earn Pro Bowl Honors &nbsp;&nbsp; Audacy",
+   "source": "Audacy",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPU1lBOWdyVVhwWWpkOFAtc2NJLThoZ0xYNHNrMUpsV2xUdVJ6RVNBdnBCTWs4T0Y2NzJOamJFcDNLTDVYQnlaOWRuR3FHQjYtREM2Q2M5VHZYaXhPdThyZG5zczJ3UTBBYTBFc0tMOU4wWTUxa3F1QUZqSm9hem10ekFUeTcwa1NTbjlhTERQNjBOZ0ZlT3BPS2tINWxaTi1KazBGSGpfZFA?oc=5",
+   "time": "2026-12-31T03:23:00+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "825f7f2163bb",
+   "title": "Two Steelers named Pro Bowl selections - Behind the Steel Curtain",
+   "summary": "Two Steelers named Pro Bowl selections &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPRW5QUTlid19NYW1JdHhGQzlKbnNwVWVFQmI4UFFsNnY2WXFUaUVSeGpFNW5adXhHSjFObXlyRFlRWUNOdGlNWndXbFJOc3h3dUtvbHNEYTlUYTRaY2xTTm5IczBIMnZ1cEU2VzZ6bERuMWtSaGREa3hpN3NiTWRmMkFIdDB6ZVdweUxKbFVpNEVMMEs0WHpSNHJUSEppdFJfeERpeTktRUk0NklC?oc=5",
+   "time": "2026-12-31T03:14:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a0e040f7f1a1",
+   "title": "Two Pittsburgh Steelers Make 2027 Pro Bowl - Steelers Depot",
+   "summary": "Two Pittsburgh Steelers Make 2027 Pro Bowl &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONlRnaklJeWlfVTlobXRwUEdsNFVRX2FZRjBZemtmU0dLTmU3WUZfSW9MWWVxY24yZFVJbWc3cXZJZ1h4SVF2bUNVbS1HNVFUS3lIOF9WTzdqRnExS016eDVmR0F6MmpwUGNDdGU4ZHBHVVM0TnZ4WHVQeUdIYWdIQmlRUQ?oc=5",
+   "time": "2026-12-31T03:04:57+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "0a07dcca6d21",
+   "title": "Watt, Frazier selected to Pro Bowl - Steelers.com",
+   "summary": "Watt, Frazier selected to Pro Bowl &nbsp;&nbsp; Steelers.com",
+   "source": "Steelers.com",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8zQlRDZjF0b0VJR1RDZ1BTYUdySTVLSkVJRkt4ZzZrLTY3OTNCRDh5dEdDTmctSzdhaW9KaTM3cG9LMjFucDluZVRod1Nld0JsbUpwRTFMUjk3bEVRWnZWMzB5a1dtMXFNWjctWWx4Sjg?oc=5",
+   "time": "2026-12-31T03:00:45+00:00",
+   "cat": "Players",
+   "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "f62e16a82e3a",
+   "title": "STEELERS SQUAD SHOW: Pittsburgh Turns to Drew Allar at Titans as Mike McCarthy DEFENDS Play-Calling - WGRZ",
+   "summary": "STEELERS SQUAD SHOW: Pittsburgh Turns to Drew Allar at Titans as Mike McCarthy DEFENDS Play-Calling &nbsp;&nbsp; WGRZ",
+   "source": "WGRZ",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxNWXBCNC1ES28wODdRRFRnRjR3Z0JDLVk4T21lQVYzWkpmWkxKSk1Wa1NDb2JLMjZ1TVk2Y3gzaFNOb1NJNWtTSzFnRmhMSVJucHBSZFlTMHAtWFdwSnFmanJXMnNIcWRiQTZOUk1HY2VnQVE3N2dIOE1jeEhtblBCWWZMRDlpRkFEMEozd0FUR0htNEdiTW1tbDFUT1hxd0JNYzBzYm1wMUhiT3ptRDNUWTdEa0VKMHNoMTJPUlVsdG9CWkZJR1czSDcyRzRsMUxQUmhiTjMyWE8ybC1sWWdMaFBvR18yWWVXb2J1S1liVlNTRnlUT3JoNHp6SGo3eDNqd3AycFJkNFU5NjhmM1AwdHFjaFpldURaeDFNLWo0LXdUbng5MGFmYUdnRkhKWXpBQlFkd09fcw?oc=5",
+   "time": "2026-12-31T02:56:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "2d246bb09c6d",
    "title": "5 Titans limited in Wednesday's practice ahead of Week 17 vs. Steelers - Yahoo Sports",
@@ -201,6 +291,17 @@
    "importance": "low"
   },
   {
+   "id": "7d72f40fe72a",
+   "title": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale - WMAZ",
+   "summary": "Cam Ward's MUSIC CITY MIRACLE to Break PITTSBURGH STEELERS CURSE in Tennessee Titans Nissan Finale &nbsp;&nbsp; WMAZ",
+   "source": "WMAZ",
+   "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQanV2SFpXRk0tTzREb0p3WWpfay01bXV4RWp0R08xdmpyQ3JqZ2dNT0RNZk5ZWktxWjZodDBtZTVfazhvU3A1VWdHVEV3MnIwOC14OU1lUHdsSTdGUmhEY1Z1V3hGOTNxaURhMmp6NjNrX0FGMGpNYWVGTkhmY3ZZemdTaWtRWlRremhyUDFwcTk2c2ZYMlQ0c3BLbHFfMy1YQ2xZb0tKM2VTcmxsZjBwVkZXeTM3UnFBQ2FTQnJ1T1JuZUxUMnhQWl9jZWlSelJxcC1oUThQMVhkbjJTMGRPUk5ySjNfaDdMWVhvUVRtbGhZTUNfYm5Gb19uV3BSZGxBQUVTQTJTc2l1OHNRTkhEVlpyc2RmSEhjZFhzeHVkSWxhWWZvaVFzdFBPaHNxT1kzWGZZ?oc=5",
+   "time": "2026-12-30T23:08:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "5509f7672459",
    "title": "Steelers vs. Titans, Week 17: How to watch, listen and stream - Yahoo Sports",
    "summary": "Steelers vs. Titans, Week 17: How to watch, listen and stream &nbsp;&nbsp; Yahoo Sports",
@@ -308,6 +409,17 @@
    "time": "2026-12-30T22:30:41+00:00",
    "cat": "NFL News",
    "verification": "Official",
+   "importance": "low"
+  },
+  {
+   "id": "1bb16c65b9ab",
+   "title": "Steelers vs. Titans Week 17 broadcast map: Here's what fans should know - Yahoo Sports",
+   "summary": "Steelers vs. Titans Week 17 broadcast map: Here's what fans should know &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNT2Z2NklYQjJhOTc0Y1ZmSXpxRm55c0t3aTNZTk80dnVRdG1BVTdtRWFBdmdTRG5yN3FCUzJzdWt0U3YzcFBGSHRuWjJFRkxzQm1ubzBCY29wQ0ZsdElqQjBrTmlYY0xsS1J2U2IyM25KcHBlX3ZkVmx3SlhqbnZUdzJBWjkwZw?oc=5",
+   "time": "2026-12-30T22:30:39+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
    "importance": "low"
   },
   {
@@ -2088,116 +2200,6 @@
    "source": "Still Curtain",
    "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQN2pKWXk1Z3BtYUJDbG1RczVTdTZGT3MteUNuNG9UWldfQ1UtMVNVZzBmWWl5Qmk3enBibEtSbkUwQVBnZjBrNDlBNjlXRm8weDZ0cTZwZGNhdTNuTUs3UW5sNDVmdm5CVmdBZzBjcjViTnBEeXZRWmN4S3JsR25TYjBzQjB1ZVJ5TXBHUHNIYTI1T1BqaURndTNJMEdROEZlSnZYc2I5OA?oc=5",
    "time": "2026-12-30T12:00:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d9cdf81f4387",
-   "title": "Tennessee Titans news: Steelers come to town for crucial Week 17 game - Yahoo Sports",
-   "summary": "Tennessee Titans news: Steelers come to town for crucial Week 17 game &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQczdENDFzZHhSOE9fZVM0NGFnYTlkYlFLWXNtXzZzUl9YZ2pCU1Y1dXg4MmhobXNwVmpkYTQ1RFFwVWUxVVp2TWhWUXhnZG9xdFBpc01lUHdLN0dhZDZ6YzkxUmczdHFIaVBrbVgza2RJaUNIZm1naWJ3aXMzZkhSaUVSdjltOEZrWERWMkQyZFYwQQ?oc=5",
-   "time": "2026-12-30T12:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f856f7b872ab",
-   "title": "First Call: Steelers make roster moves; penalties could be a big issue in Tennessee - TribLIVE.com",
-   "summary": "First Call: Steelers make roster moves; penalties could be a big issue in Tennessee &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BYlNpTWFBQU5QbV9hRjFDNUp0c2xlY0wtaHdrR1dyY3hKTHVRQUVYLVk1TEVpdUxtT0tyVllfelpvWnJOMkpLNFQ4WWJuemZxZlMyVlB3?oc=5",
-   "time": "2026-12-30T11:50:58+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "53d54207ef07",
-   "title": "Steelers host 7 players for workouts ahead of Week 17 vs. Titans - Yahoo Sports",
-   "summary": "Steelers host 7 players for workouts ahead of Week 17 vs. Titans &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcmpZSzQ4RWJ4bHVZdUx1MU1fU2t1Y0ZtMXFJYlNPaEx6a2V2X2drSW51aFJaT3FWMnJOTGRYUnlnX1oyZlJDczFmZnZpaVA1bWE1UVMxZTl4SGZsNkhTOS1waUFkMGtvNzhmMldsWTQ4X1BmZG1mc3luQkhuaTItMVU0M1BQRm94RG0tb0NB?oc=5",
-   "time": "2026-12-30T11:31:23+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3e39813d8556",
-   "title": "Mike Florio thinks Steelers HC Mike McCarthy might step down at the end of the season - Yahoo Sports",
-   "summary": "Mike Florio thinks Steelers HC Mike McCarthy might step down at the end of the season &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTFAzWVp6QlN0SVVHQy1pbVhwSEFvNUltaFNsTWdmcFI4Y3E3NUFFRWRZWDVTSWhXTTJRUjhsT3dQRDUtSmktOWMxT3k4bDBXU3ZmQmRrcVBsMEhYSVNCX1RBdVQzZmxpSmdUS0VhWnFMb2tVMFdEbTJvWU9QNml4ckFsa1liblZHXzlV?oc=5",
-   "time": "2026-12-30T11:30:00+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "7a1de4cebb87",
-   "title": "Cam Heyward Addresses Steelers Teammates\u2019 Comments About \u2018Culture\u2019 Issues - Steelers Depot",
-   "summary": "Cam Heyward Addresses Steelers Teammates\u2019 Comments About \u2018Culture\u2019 Issues &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPdzlWeU93U3ZKZ0YtR3pjLTAySmpJdXZMUlpNR0dGalhqN3hZN0F1RDl6UExMZnUwRGN6MThvTGNSR2lDQWFCcHBhQnljSjhodERyWVhUWXRGUEU0bVpIN0xISllZc1BEVVBVc0lMTS1zRi13ekVlakNmZnFQazQzSmZ0WnZxWEp6eEU1YU9Gczdab2dQams1R2JhNmtxX2Z3bFE4SVI2c1M?oc=5",
-   "time": "2026-12-30T11:24:57+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "2addf1672e69",
-   "title": "Drew Allar's glam girlfriend issues four-word statement after rookie's Pittsburgh Steelers debut - The Sun",
-   "summary": "Drew Allar's glam girlfriend issues four-word statement after rookie's Pittsburgh Steelers debut &nbsp;&nbsp; The Sun",
-   "source": "The Sun",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPdmxRRHNjYWVWeTlDa3N6ek1OM0pzYXF0SnFvUGVlOEREbTdHOTlOZFVzcEJxLVlTa0ZqQldqb0pnVUNnaDlkbkZuMFUyZ1hEUnM0VHhnYUlqdEVOM2RBcFoyVlF3bWZHaW1LR295S1hqQTZpS0tBOFNGTkFOTlRJREIyS185Wm9leDhXdA?oc=5",
-   "time": "2026-12-30T11:11:21+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a3cb74193647",
-   "title": "Titans vs. Steelers: 6 things to know about Week 17 - Yahoo Sports",
-   "summary": "Titans vs. Steelers: 6 things to know about Week 17 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNS3Bzb01IYlhCVVVxbjlGUF80VXhYSEVlV25JcEUycmZjcHNQSzdpd0dyV1lOZ2JEeWwtWlphTEUzMElaRXV5aTk4MmJyYVdnQkxNZTFJUC1FNnNJc0d3N0xUNHY4Sl9IMDFuX0xaYXRndWs2Y2ZyeWNfVUpaQkRad2ppZXMwUGs?oc=5",
-   "time": "2026-12-30T11:07:31+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b1af7a944b61",
-   "title": "Titans vs. Steelers: 6 things to know about Week 17 - Titans Wire",
-   "summary": "Titans vs. Steelers: 6 things to know about Week 17 &nbsp;&nbsp; Titans Wire",
-   "source": "Titans Wire",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNW1BalBsWUtaOGFMVHZXODczQkxnZGNSQ1dXNXhyYTZoWFFlY1EtWFlpVnVOaklFOHhZV3NMSnZlSFl2Sk9FR1lDN3FER1JNc2tDYlQxMTlqdTZ5V2xMTDcxQTR5YTl2OElRNkh2MlljRFBhaEpZazAwQTVsWC1xdk1KMUdldjczTVRrT1RycjV4NHY1enRKenBDakFlbURYZmpuZ0Rzb28zZjBKMDRneF9yRF94V2lCcDdvSm9PbnJPNERrZXhqTA?oc=5",
-   "time": "2026-12-30T11:07:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "eb011326fed3",
-   "title": "First Call: Steelers make roster moves; penalties could be a big issue in Tennessee - TribLIVE.com",
-   "summary": "First Call: Steelers make roster moves; penalties could be a big issue in Tennessee &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQeXg5N0RyWjNFazFUdFBDOGM5ZFkzeUtoeVJQWGUwb296MDI3TFpiT0xpSjJXMWQybWU1WTJQQmhTeTE0ZEdsTWlsWXdyYkdUYjdjZDh4ak0xUU8xalR4QjMyMXBLT0VxeTl2QllKcFY0REFRbWJJSTVQQktUajJwMGNfUUt2cjk4Wmt6TEhDZ001Q01iaDl6cHktVHJJS0FWM1hnaTVibDdOQTNCdDlJ?oc=5",
-   "time": "2026-12-30T11:03:45+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "c868f1500890",
-   "title": "Steelers Daily News & Links: Drew Allar's Special Cleats; What Happened to Jaylen Warren? - Steelers Now",
-   "summary": "Steelers Daily News & Links: Drew Allar's Special Cleats; What Happened to Jaylen Warren? &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUlJBemxDQTVYSHhxU2QzY1A0Rkp4ZDM0a29KandyQ0JOOTBlb0owaE1wcGZuVVhNRk5DSTZGS2FhZXU5RklLeW5JSmxnTnBmdFJUU3lSRzVDWDZuWXJFYVIzaHFkZC16NlZBS0dZOFNNejNZR1VKSTFCQWVZcFRheGhHRmZNMFlLbFhxM3ZEZWtfdFE2MlJ5NWl0Zk1xdFpncDAteTdrNzg2d2x1?oc=5",
-   "time": "2026-12-30T11:02:31+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
