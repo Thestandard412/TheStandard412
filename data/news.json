@@ -1,7 +1,97 @@
 {
- "updated": "2027-01-01T03:56:50.816880+00:00",
- "errors": [],
+ "updated": "2027-01-01T05:00:31.984735+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "161ef2eadd8a",
+   "title": "Bengals Win AFC North, Steelers Lose Out on First-Round Home Game - Steelers Now",
+   "summary": "Bengals Win AFC North, Steelers Lose Out on First-Round Home Game &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNTENEN0g1WVJMV1ZiMnB3VWoxMVBQa18xUUtPTzZWWVNDaXFzbEpUVDZIMWtkSC1xalpTRUdGOFdSSzZnSUJCYkdLMlhDTDlfeG92Z3ZEYms1MzN0UklKMGh6RXljaG5tVkVBVUZHdTJDaEk0c3o0bUxpcUpKYU1tSlZDdUJyczkyQXp0aHNtTDVCeTA?oc=5",
+   "time": "2027-01-01T04:52:32+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "2843cca890ac",
+   "title": "Steelers Officially Out Of Division Race As Bengals Capture AFC North Crown - Steelers Depot",
+   "summary": "Steelers Officially Out Of Division Race As Bengals Capture AFC North Crown &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPTWV0R0VXanZPMFo4SnZkR19ZMl9Ddl9zX2JpbnVLeWdBdThfVm5SbjUzNVNmM2tzMjJwbU5wbkp3X0UtNDlMdFlPWGs1OE5DelZjZVk4QS1JOV81X0VMTFQwY3BaUGNLTkQyRm1INktOcGlOcjJPaEtsWFpmQWZlQjF6U3Fvd2t3S1hydnRzSFVMOWxzRHEyeEpMZFNxQlRSbkRKWlAwT2JtdWJ6dE5B?oc=5",
+   "time": "2027-01-01T04:44:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "high"
+  },
+  {
+   "id": "2347cd6dbe84",
+   "title": "Were the Steelers eliminated from the AFC North race on Thursday night? - Behind the Steel Curtain",
+   "summary": "Were the Steelers eliminated from the AFC North race on Thursday night? &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSkFFd0t3RUtwZU9xQ2oxdDg2Nkd3Ni1wTDd2NDByTXphXzlMN0NZSi1TV3FLMGNRTHF2cWNKeUJOZmZQZE5RZEZvcFhhY3o0VkhwajNubW1OWUswWW1mQ25wbmt2TEFsRmhiWjRMc1JCWG9ZNGlxSjZFemRnSDlsd0prY3VObHJtdU9FRjhReTU5M0xFVTllcFV3OWFoWFBtNVRIOTg5dnRIcjhxakN6MUdwZ29PaEQwekxJbTk5Zjg5RFhfNGNmYlFOUE8tQ3hJR2diRWZiMHQ?oc=5",
+   "time": "2027-01-01T04:44:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "de61280b4a9a",
+   "title": "Drew Allar could join Ben Roethlisberger in exclusive Steelers club | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
+   "summary": "Drew Allar could join Ben Roethlisberger in exclusive Steelers club | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0QxdDlDVFgwaUt4NzktbUlzQUMzSVREVWZ2T2N1RkZuaEJJZlZxcWx6aVN2SFh1bzlCcXQ1S2NVOVB4Qi1TeDNDNGp0RVdHMGdUUm1WVDFXWXprLUg5Zk9heDVmUHBid05vMTVXbXliODhfcDQtQS1ycFdBcDJVX0tORVB6bWlPLWRvMHpvQmJpYnJvME1oc0NlY3FjSGZmV1VOT0UyRW5KXzdrNmJlcFFpblhWQl9OT2FmQWI2SkRBSVVQVExSM3pySFpKNWVNQVRkaUlGbHBOQQ?oc=5",
+   "time": "2027-01-01T04:30:08+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "451e9004811a",
+   "title": "Steelers news: DK Metcalf gets 100% real on Will Howard's apology after QB's disastrous start - ClutchPoints",
+   "summary": "Steelers news: DK Metcalf gets 100% real on Will Howard's apology after QB's disastrous start &nbsp;&nbsp; ClutchPoints",
+   "source": "ClutchPoints",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnhCMThWdlhDbVNBY1VUcTZ5d1FqNndYRnFMNDdtUHhBczRSWExfN3R2cU4tTWxkUDRnQ0o3bWwtVGc2TXFhdllTSlNGWUtGc0FKRmc0cXc2OVhRQ2IzSFVyVEZ4ZDVGSXBvcHctYTRxR2FMWDgxdEFWRUpYUURJQlIyamJ4clVFSHVUeGhIb2pNVnFMVnl6VU1qemxiTnRfcmRaOER6TnM2QnJ5anhtQkp3c3FVOUxSZklCZEI4OHRFQQ?oc=5",
+   "time": "2027-01-01T04:30:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3cf89983b5e8",
+   "title": "Steelers see 10 players limited in Thursday's Week 17 practice - Yahoo Sports",
+   "summary": "Steelers see 10 players limited in Thursday's Week 17 practice &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtBR3BfVDdDemJSdWt4VVNUQTV5WDByekZXRDVrcnVYWjYzcFpIZTRFZkduYlF5bGZRM201b0twUFlVOEVYM1JRQi00MG5TR2NCWlU0U3NaUUlJb2tmU1hlTS1HUHVJSERzencwcUV3OTh5THJjVVVVS0o5bl9kN08tQzhpQzNRY2Z3Tg?oc=5",
+   "time": "2027-01-01T04:22:56+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a7964ec6478b",
+   "title": "Steelers vs. Titans Week 17, Thursday injury report: What fans should know - Yahoo Sports",
+   "summary": "Steelers vs. Titans Week 17, Thursday injury report: What fans should know &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOZ2pGalFnV0picUxZRGd3bmFMLXpvRWMtcFY4UEYzbXFkS3RwcDJySDg2WmtBX3BxQ29PaF80aG1jX3dnd05IekVXaHJVdDh6Q0ZucVJDclFnSVcwTUVWLW42MGtkNHFQTzZxRi1ZUWM3cng2aV96M2VMM3lDMVZHUndBTXp5UQ?oc=5",
+   "time": "2027-01-01T03:55:00+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "e2eaf61db3bb",
+   "title": "Steelers\u2019 Will Howard Makes Feelings Clear on Losing Starting QB Job to Drew Allar - Yahoo Sports",
+   "summary": "Steelers\u2019 Will Howard Makes Feelings Clear on Losing Starting QB Job to Drew Allar &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTNMd2dlcDdXOGpnNl9VZ0RmODI4blo2Q2I5UC1GRDRnSl9yeXBsYTlERkZ2d0xVYVc1N1VPcmNhMDc2MUYxV2hzZG5WaWx3MWRaV1lmQjBGU0ROc1JSSzhpRTJjNUZqOXQ4bHBUUVF5MHVPQzgyQXAzSEVkMEpVOXlOMnc2aXZ5Yml6b1B4SmhjYUE?oc=5",
+   "time": "2027-01-01T03:37:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "edf9277f39c1",
    "title": "Steelers WR DK Metcalf Takes Blame for Will Howard Disaster - Steelers Now",
@@ -2112,94 +2202,6 @@
    "time": "2026-12-31T07:40:27-05:00",
    "cat": "NFL News",
    "verification": "Official",
-   "importance": "low"
-  },
-  {
-   "id": "f02085c313e5",
-   "title": "How former Pittsburgh Steelers quarterback Aaron Rodgers found his way back to family with wife Brittani - The Times of India",
-   "summary": "How former Pittsburgh Steelers quarterback Aaron Rodgers found his way back to family with wife Brittani &nbsp;&nbsp; The Times of India",
-   "source": "The Times of India",
-   "url": "https://news.google.com/rss/articles/CBMingJBVV95cUxOel9vWU8xQXBGZENqc1pwODlTV0FWU0JEcWNxMS05QnE3bE9IUW5vQ3VYeFNaWFBmeHN2aGV5TFJ3Vmc1azhjbllIeHVMa1o5S2FINGNqQ2RrUlZ0OGdVamkxOV9kX1I4aWpLT3BuQzN2Q01Pb0xHdzdlLUhKSlU2M0ZZRlJHckU0Si0xLUxCOUFQT2VwT0x6dkFGU0R6NjlUb3FFNmdrZDFZNnJQT2I5S2UwSUpxWXZua2JpaklhZWd0WXhBSmludF9ibzNjTzdyV0QwNTk3YmdSNTFtMHlQMENGUjFQSi1zTWx5NTBCX2JyV2VFU1l5M3JIU1lIcXpMSnNsWEgwaGJlLWFETlJoWTJhbzNHTThQQU0zZ3FR0gGjAkFVX3lxTE5mb0RsZHBZM0NCVGdPbmJpblhVTmFHUVhkUjg4b1Z3M0NKLVI5d2xnSy1TanE4bmNldGF4YTNFR3Z1UUpaUUd3TGtWSDJ0NmVnQTgzV21SRkhvM0ZKU2FqZzRMZjNmZllzNWFkNEI3cG5aRmJSZ1o5ZU9heU1LODFUdm00LTRncEpRZmV6bFc4Z3RaSm4zYjFySU85c2FyWENFOXVnR1B3ZDBIS3FwUmZFVThvSDJtb3JQb2RDdG9WT2p0elhISWRLRHI2NklpdDkwcWFvOFZ0U0p4RUdhUkN3dFFnRXZhYjhaVmlYVEVJVFEwV2U1aldkUE9mVXZvNFd6SWN2N254NFBPRUpGcTZwck85RDJFSDFCT0FtRXVWSG9KQQ?oc=5",
-   "time": "2026-12-31T07:40:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e13cb234c286",
-   "title": "Max Hurleman Fantasy Football Half PPR Ros Rankings | Pittsburgh Steelers - FantasyPros",
-   "summary": "Max Hurleman Fantasy Football Half PPR Ros Rankings | Pittsburgh Steelers &nbsp;&nbsp; FantasyPros",
-   "source": "FantasyPros",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWUzaUdqZzBtd3UyTXVDNWNjUWhDeVBTOWtIRjVyQkJ2TEkwVFhNTFpscUwtNlFQazZoZmJfYUlLa0c4WXhCNHlLZWpCSzBYU004U3lRQ0NnZzlnX3NnbG1ETGlNWTdudENQVTBzU0pTRUFkSFpnVy1aTEY1dkV2cVR2a3NNUQ?oc=5",
-   "time": "2026-12-31T07:36:04+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "cecb4f7b191c",
-   "title": "Drew Allar reveals main goal of first week as QB1 with Steelers fighting for playoff spot - Yahoo Sports",
-   "summary": "Drew Allar reveals main goal of first week as QB1 with Steelers fighting for playoff spot &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQVVplLUY5OEJOLXVjbjhTRnR0amJ1ZXVmSE9LZzRoTmQ1dENEenpRcG0tX1ZnZ2R5WWtRNURnTmlQNnpLdDNZbXNyWHFFQ2I3amFHQ3FPeTVPdFF0VGc5WTBuczZPa2dBc2N1YmMzUDZuV3FPQlJJcFlrel9yMjk4SERaM251VEFZ?oc=5",
-   "time": "2026-12-31T07:12:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b81832525c27",
-   "title": "Colin Cowherd Urges Steelers To \u2018Eat\u2019 Mike McCarthy\u2019s $60M Contract - Pro Football Network",
-   "summary": "Colin Cowherd Urges Steelers To \u2018Eat\u2019 Mike McCarthy\u2019s $60M Contract &nbsp;&nbsp; Pro Football Network",
-   "source": "Pro Football Network",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZVJ2b2h3U2NGcWEwTFFZSmh2N0xKekpFOXlsMlRuUXllTE9WbDNBUGMwOUtQU0d3QzBjNFp2M19FdHRwVVB1dS1FRV9BOUlreDIweWpHdFFNbUF1YXJ0MV9BbkNBQ1Fyc09CZ2FNVWZkRENxTmhUSTlSTVlLRzFjMXBieFlSVmRzb2xnVmFB?oc=5",
-   "time": "2026-12-31T06:53:06+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "36f5de77fc76",
-   "title": "\u2018Stubbornness Is Worse Than the Mistake,\u2019 \u2018You Don\u2019t Have a Choice\u2019 \u2014 Colin Cowherd Urges Steelers To \u2018Eat\u2019 Mike McCarthy\u2019s $60M Contract - Yahoo Sports",
-   "summary": "\u2018Stubbornness Is Worse Than the Mistake,\u2019 \u2018You Don\u2019t Have a Choice\u2019 \u2014 Colin Cowherd Urges Steelers To \u2018Eat\u2019 Mike McCarthy\u2019s $60M Contract &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOU2pJVFAxWTFOR1ktbDFJeU5lclBZMmM2cFNJNHhMUU1tTC1JV1c4NGF5NjNqVm5DVm1waWlXUHNhZTJBRF9HM0NlcTJ2ZHlLdVhSVF9MbmF2QnFaQVZZaDVHTGFuVG1FMkR6ZWx0RldPS2VGcUxRLXhZTVMzUVAxaTIxdlJuX2JLc2FDMFNR?oc=5",
-   "time": "2026-12-31T06:53:00+00:00",
-   "cat": "Transactions",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "ac4457126a06",
-   "title": "Pittsburgh Steelers Player Stats 2026 - ESPN",
-   "summary": "Pittsburgh Steelers Player Stats 2026 &nbsp;&nbsp; ESPN",
-   "source": "ESPN",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNLVRudnVtaDEtX3BRQS1SS0xtQmN0VFlwS3RidVBNNmY1NTBhQ2JSOUdXMElTdURvbjJCZnh6enIxbjBLN3NZdnZlQWthTDlDdmpyVHhIVkN6aFR3TnliYWxGTGRsaV9mTVJhVmZDRi1Xb0RZekEyMThQR1FDQlhBTDNhTDNQcWVhazQ3bjN5QlhiQ292SGxWNURQTE1kWkdaQlA4eklPaEtCN01kWVE?oc=5",
-   "time": "2026-12-31T06:51:42+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "473ddc07b700",
-   "title": "Drew Allar reveals main goal of first week as QB1 with Steelers fighting for playoff spot - ClutchPoints",
-   "summary": "Drew Allar reveals main goal of first week as QB1 with Steelers fighting for playoff spot &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNRVZodmJMRFRhS3U5ajRJWllWX3Y5aGJpZVpaYlN0RlN0bnU2RmhSaEJlNW1KU1RQTXp1bHA3MXBPSmc5V2wtWlRUdXBaTE8xZ0ZUbTdZdldoaVlUd0FETjN3V1pjYW1kU0VPYldtZmhvMXBOc3B2NWpmZVh6bk9CVlBJdEFrd3M2SGZnamk2am9QLXUzZ3FoT0tZb3V6ek5McnpLWU4zY3VqX0Z3ZkRnUFJNdERMaUgxN3Bob194bDhER0VCRVFDNEVCYjZuZUw4RWQ4R0NR?oc=5",
-   "time": "2026-12-31T06:45:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5dc9da4849eb",
-   "title": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain - Beloit Daily News",
-   "summary": "Jaguars lean on ground game and defense to beat Steelers 27-9 in a steady rain &nbsp;&nbsp; Beloit Daily News",
-   "source": "Beloit Daily News",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxOSUY0b3Y3enQ4ZWxWamp2WWQ5cGlvZGpraHpYSG5vcmF6YWFabnU1Ql9IYXBPd3FmLWxyLWFlLWwwOU1uVmlZSkRJUl9NS0Y0UXRfcG03MHRxMXJ3TjhFR0x2UF9HQk45djR5T0VzSmRISnJHRUJuT0dxb3pOUFBzbm9RdnpwcVFtV0lHT05nY3VFNXJuOVZ4WlNkZHRpcWZscDZwMy01a2FZYWFqRV9hUWZsM3psaGFQUE1DUDZ1TUhwdzVsNkVOQzBaakh0MndUbnRyRWNyS1R0aldyNlI4SjNGNnN0VTNqaVJqeEpldERvSXlwOVV2X29GYlMxZTRBVEg0?oc=5",
-   "time": "2026-12-31T06:40:50+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
    "importance": "low"
   }
  ]
