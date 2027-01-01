@@ -1,9 +1,75 @@
 {
- "updated": "2027-01-01T11:44:37.915245+00:00",
+ "updated": "2027-01-01T12:55:05.004371+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "f2d522a80eb0",
+   "title": "Why DK Metcalf Is Excited About Drew Allar's First Start - Steelers Now",
+   "summary": "Why DK Metcalf Is Excited About Drew Allar's First Start &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBBSEg2VHpBWENnTVdQY3BnS09yNmpjNlRtalVmM2ljN2lVZUNTNjh3ZEV0VnA4cVlSMjNiOV9FZ3BsbWRUbU5RZEVRQTQyNk5GY3hBLWZn?oc=5",
+   "time": "2027-01-01T12:37:49+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c16a1dd3cb16",
+   "title": "Scouting the Titans: Steelers have not lost to Tennessee since 2014 - TribLIVE.com",
+   "summary": "Scouting the Titans: Steelers have not lost to Tennessee since 2014 &nbsp;&nbsp; TribLIVE.com",
+   "source": "TribLIVE.com",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1PbG9rOGczdXJpa0pZWW0zRWc4SC1wNWhmYnpwMVFkVFZSSUFGLXJmUlI1YVFxRkh4MGRtV2plTTRCQ3M5U0hqdXE3dXdLMURQRDJxY2pB?oc=5",
+   "time": "2027-01-01T12:18:31+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8a6715c20e39",
+   "title": "Steelers vs Titans Week 17: Time, TV, & game information - Steel Curtain Network",
+   "summary": "Steelers vs Titans Week 17: Time, TV, & game information &nbsp;&nbsp; Steel Curtain Network",
+   "source": "Steel Curtain Network",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOd0hpLUZmeEtrWWc2UkFybWw5V3ZMRUpLU19NTXhXYnZ0Wmt1QnBLV05kUkRvb3NwWUNtQk5qTVljWDg0enMwWFdlVTBhTnFrUF9sVGlvZE5LSFNJS2lBdjE3ZWhqTUtLSEY3dW5PcFhPclJ0Y3RWcWMtcEJJZWdQNDlNSzhBeGZFTUh4UWN1VVNCSmpDRXhVU1BNeDlnQQ?oc=5",
+   "time": "2027-01-01T12:01:57+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "31661272f1b2",
+   "title": "4 New Year's resolutions the Steelers should make for 2027 (and stick to) - Still Curtain",
+   "summary": "4 New Year's resolutions the Steelers should make for 2027 (and stick to) &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTzhJNUt3VWR4bzI3UmtVTHM0LXJ2ZDlNc3FkTXEtcmZoYmNKa1plYlE0VWxxRGpaXzNSdXF4RGRseWZ2OVhOMk1Ncl83a204b2ZBM2Y0WTl1YkZqNXRxek04dG5HUndrZ21qaThIb0NBTUc2aHNaQU95WS02QlRFTVExSWl2eXRHQm9yZURPMjRBaVh4cTZCbThLZ2RoVS1h?oc=5",
+   "time": "2027-01-01T12:00:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "812ba6e27ca2",
+   "title": "3 Worst Moves Steelers Made in 2026 - Sports Illustrated",
+   "summary": "3 Worst Moves Steelers Made in 2026 &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQaFc0c2lvOWxsZnNjZmpQM2pKb3Z3VzRMd2RGbGxYQjdvRDU3VmJJTTBzQlozdGVpaTQ2RFlNUEloRXZSaGRya244TnFvOWNFNkdqSktmMHFfZFpMMThZRFEwSXY5ZDBnb0JiQ2UyMWx4ajV3eEF1SUotc24xQ19ab2lleHRqalE?oc=5",
+   "time": "2027-01-01T12:00:01+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f45dd024814b",
+   "title": "Steelers vs. Titans: What Channel Is the Game On? TV and Time (Jan. 3) - Fubo",
+   "summary": "Steelers vs. Titans: What Channel Is the Game On? TV and Time (Jan. 3) &nbsp;&nbsp; Fubo",
+   "source": "Fubo",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSkR1YTRSVjlFMTRzOXh6OW9ablZXWUVFcjQyVzhHTThLRGhTZ2xzc0ctVG56R3FteHA3QWFiQm9oTE9iNmVfa1hONVRIMU9VenZJTHdHLUhrQXQycW1hR1RqNFg3VXVINWxvLUlqM05yZE9LeEQtWGl4WWJQWS1GQnRMSjJONGFBcFpaZXgxSkhwQWhsVW9kT1VlT2tERmV3?oc=5",
+   "time": "2027-01-01T11:28:47+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "a996b4b1b70c",
    "title": "Becky Lynch Goes For The Jugular, Fires Brutal Shot At Ex-Steelers QB Aaron Rodgers During Pittsburgh WWE Show - ClutchPoints",
@@ -387,6 +453,17 @@
    "time": "2027-01-01T01:00:00+00:00",
    "cat": "Game Day",
    "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "44d24552c5f8",
+   "title": "What should the game plan be for the Steelers? | 'The NFL Report' - NFL.com",
+   "summary": "What should the game plan be for the Steelers? | 'The NFL Report' &nbsp;&nbsp; NFL.com",
+   "source": "NFL.com",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbXhrUE1YUll2ZTR1OUVxQ3djUmRyRXAzellWaGFUZ3Q3WXVVSWtxMGpvZXFIRGZ3UnExak95LUdjSl9KUDJSR0VXNVhyZXZzOW9pb05QRXhHa3AxVGZhcUpLS2hoWFNJVkdVQndFel9YUk82VXh1Njc1NXFYSTFTRWFQZHlUaGRkdS05dTlNY2Q?oc=5",
+   "time": "2027-01-01T00:52:38+00:00",
+   "cat": "NFL News",
+   "verification": "Official",
    "importance": "low"
   },
   {
@@ -2124,83 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQjgyNFZ1WXBnMmtTSEc3ZUw0MVYyWUtOZG9MbGVVMTdVYm9rWVNRRG1yRzhmeW1ZZzR5YTBHVmNsM0FxdERpLTZiZ0pUZjRuT2pPclVPTHg3VkNJUmg3VS1hSTNnRm1faXhpejNaWG5QTXpKXzJXWjFXOTlFeEVGc3ZiUDF3TWpUVUpPTG9R?oc=5",
    "time": "2026-12-31T13:01:39+00:00",
    "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "50c374c013aa",
-   "title": "Mike McCarthy's New Year's resolution must address the Steelers' biggest flaw - Still Curtain",
-   "summary": "Mike McCarthy's New Year's resolution must address the Steelers' biggest flaw &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmlvQl9XcTlYbS1lYUxnbFE4UW91bF9GSVRHbFVEYTdwSXY2WWR2dDVnS0RfOUdKcXlQcF9HdWFmT2RpeVVFVFAwcVhsaUw3NTNmT2pkU09WQmNDaFJXa255NzdYRnpTQ0FMekstSlFTbnJZRFJrNVZpd0xmbk94UzlaUElESzdaUWJiVThKRDFpVldWclNiRHY5ZnlrUHRBZkstdmw5MA?oc=5",
-   "time": "2026-12-31T13:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "58f1d0abfc82",
-   "title": "Drew Allar: I've got to be accurate and on time, that's the biggest thing",
-   "summary": "After making his debut late in last week\u2019s loss to the Panthers, Steelers rookie quarterback Drew Allar will make his first start when the club plays the Titans on Sunday.",
-   "source": "Pro Football Talk",
-   "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/drew-allar-ive-got-to-be-accurate-and-on-time-thats-the-biggest-thing",
-   "time": "2026-12-31T12:32:10-05:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7b11bc0721ae",
-   "title": "Steelers\u2019 Mike McCarthy reveals how Will Howard handled getting benched after 1 start - Yahoo Sports",
-   "summary": "Steelers\u2019 Mike McCarthy reveals how Will Howard handled getting benched after 1 start &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQzBMNk1fQzliSHB5bkFqRlBkV3drY1R6NXlHX2pMUTNPQ3dOYUJEVWxVdlBDUGRqcGIxSUdGYy1WM1RlY21TZ2dLTWQ0XzQyUGxvR3JTYklDYkFKZ2xLQTZjRFhXS2pjMFdHaWZNSFJDbnFNYVgwaXBpX3h3X2RSb19EcDdFSUt3YVprTXVzVnRQcGU3?oc=5",
-   "time": "2026-12-31T12:13:44+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a95df56f5c60",
-   "title": "Titans vs. Steelers: 3 key matchups for Week 17 - Yahoo Sports",
-   "summary": "Titans vs. Steelers: 3 key matchups for Week 17 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRHdPa1otemdOYVExMEQ4S1FvSXExQzZvcERKelFoZkp4bXZHMFc4YkxwWlZTU0FQVUFLNWlyWkNnLWZURmdtYV94YlV2WDJKWDlYb3J6WXdMUEFKNXF1blZwRWp0RlJ3ZWxHZFNwNHppd0k5LU03MHBuOTNvYlI0a2JrNA?oc=5",
-   "time": "2026-12-31T12:05:22+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0985c31106b6",
-   "title": "Steelers' Mel Blount Calls for Front Office, Coach Overhaul - Yahoo Sports",
-   "summary": "Steelers' Mel Blount Calls for Front Office, Coach Overhaul &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWmUzUkNxUF9WUk9oLWNQS01meUNJemNHa21wZWFuWkpqTGxkUU52WW1wOFA3aUUxMmtRam1tZVlzdkRqVWZuV2RMR1hJcHJRT1lRV05EOVNTYXlBZDhaT05TZ0pIZjRqcDZpTlJwUUo3UmpjbWl5dHU4amRZSVAxbXJOTFo2NWMyYU1TUQ?oc=5",
-   "time": "2026-12-31T12:04:49+00:00",
-   "cat": "Coaching",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "126a8ef8ad56",
-   "title": "Zach Frazier Just Got More Expensive for Steelers after Pro Bowl Selection - Steelers Now",
-   "summary": "Zach Frazier Just Got More Expensive for Steelers after Pro Bowl Selection &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQSUs4N091c2F1b3BGTEZSU2hqTnBuMHRkUGpuVmpxbUxDN2RNSGJzem1aMkVpNnJZa2M2akF3RzV2WTc3U0gzdXdfY2xwdTEtN3VaWmlNVURrSEljUFNVeDdVSUhTSk8xSjNBdml4U3Byb1BYTWJpWGtCd19sS01kRWZrSlVDbTRMRGZ5QXpCWkE5TkM3MDl6cDU2ZFBSZEha?oc=5",
-   "time": "2026-12-31T12:02:32+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f042a8167133",
-   "title": "Aditi Kinkhabwala Pushes Back on Ben Roethlisberger Over Mike Tomlin's Steelers Group Chat With Cam Heyward, T.J. Watt - Pro Football Network",
-   "summary": "Aditi Kinkhabwala Pushes Back on Ben Roethlisberger Over Mike Tomlin's Steelers Group Chat With Cam Heyward, T.J. Watt &nbsp;&nbsp; Pro Football Network",
-   "source": "Pro Football Network",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNdEJGY09ER2VYbXdOa2gxajY5ajFNakVqZ0xZdGdmUFVwcFpaTUQ0b1JnSlZVV21pVlNmRGpvVkJVZ0RNZ2JfclA2a29uSE5FR2o4MDF6OHVoa0k1QnV4SnNYSWJoaWNpUnpuNE4xZkdNV1J2WDlhWUZaX044djZNdThablZ3Znl5M3pac3lvNXFRWHk0eFQtTkw3X0pFWTZRZThCemE0YXlSQ3dSVXB1blhEbUphc1ZTVFdnQkl3ZEtUOG53VUhnT29fR2pEMHBneWtLWUltY1hzTGFZNmN1WkdBRi01YW9mQTlRUVlnc3hfVjUyTHBycnJtS2hYVkdyLXlKM21MeEdGWmNmWTJkM1AyUQ?oc=5",
-   "time": "2026-12-31T12:00:59+00:00",
-   "cat": "Coaching",
    "verification": "Reported",
    "importance": "med"
   }
