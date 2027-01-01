@@ -1,7 +1,119 @@
 {
- "updated": "2027-01-01T14:52:41.728817+00:00",
- "errors": [],
+ "updated": "2027-01-01T15:50:32.950090+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "528dd30e4bc6",
+   "title": "Drew Allar Knows How to Make Steelers WRs Happy - Steelers Now",
+   "summary": "Drew Allar Knows How to Make Steelers WRs Happy &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3WEZzaWlSVkZhMnVyQ3lxWkwyR01qazNYWmZZcm1ZODRYNko5TTBsZXZDVzd1Qm1tR3RKMTQ1ZTlrU3J6VzRaMEdQQmcxNk5lVUk4M3dR?oc=5",
+   "time": "2027-01-01T15:38:19+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "5f23818bdbc2",
+   "title": "Why Pittsburgh\u2019s Week 17 Trip to the 3-12 Titans Could Be a Trap - Yahoo Sports",
+   "summary": "Why Pittsburgh\u2019s Week 17 Trip to the 3-12 Titans Could Be a Trap &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQYWhidW1MSnB4cktiTFVjbWp3clhtZTJCVGVJeHJ3Vm9LZXdDbFFwMFo1R0FJRTFvZUxiV3JnamRTTjE2YzZCamZyTUFMMjZZUmhPdGpieWY2NG9lRzdRWXFVY0JFQldkaXotRWFRU0o0ald1X1pCS1pKRU12TUVyb0xCdlRhZDdZcG9VSg?oc=5",
+   "time": "2027-01-01T15:35:32+00:00",
+   "cat": "Game Day",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "f4c936212de2",
+   "title": "\u2018No Regrets\u2019: Former Titans LB Reflects On Terrible Towel Stomping - Steelers Depot",
+   "summary": "\u2018No Regrets\u2019: Former Titans LB Reflects On Terrible Towel Stomping &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOYUN5Z0VWcUhrZG9zRmVza1BBYjBlYm44RUxnQ3ZnTlpVbkZKUl9VYlpEQjgwU1N6V2U3aEpzYW9DWWhZNDRyOUlXcFkyTFI2V3NYRm1zR3B1X2FPUHVjbndnZzdkLVVzd2YtUEJQeHJGalJOSzVqUGxHSExkbkhRUzQxREgwM3k3RV9TZXQzOEZZSmxCUGFSQ3VkUFduc1E?oc=5",
+   "time": "2027-01-01T15:34:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3a208c1080d3",
+   "title": "'I'll Say He Gets 120 Yards': Analyst Predicts DK Metcalf Has Season-Best Game Against Titans - Steelers Depot",
+   "summary": "'I'll Say He Gets 120 Yards': Analyst Predicts DK Metcalf Has Season-Best Game Against Titans &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQzRlcnFoZ0hwdUFiQU9TZlVwN0JtWUxNQjFmXy1udTlvN2N5QnNtNG93ZU5sbFB5cG1YdWNZZlJJT3ctZFFGdWtGVUgwSG12OF9oRWpsejNFVWZiS2tBaXU5OFBMbTVfWGFlaWFILWkycDh5U0VFRzVXMzRHSTl5TVIybnJjSXVWLUx3U2xqN3lKX0NtLTlqT2Y1MDVERHRiZFMxUHUzdWxnOU1jNmVLZlpQcVlGTGl2WTNJanNJdjBzdw?oc=5",
+   "time": "2027-01-01T15:34:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a5c38bdffc86",
+   "title": "Highly Scouted Steelers Target Declares for Draft - Steelers Now",
+   "summary": "Highly Scouted Steelers Target Declares for Draft &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5nelprWUpGdzBwcXVVVW1UT3BLckUzOENURGNya1l0TkxQdWJuVG5WTGdrVy1VWnowY3lacHk3aDBGVEE3aGhpUTBIY0tNQVk3bURaUTFkRkQwRnotMXhWd0xvWDhZNlQyZkNWV1ZEYzdkVVo4aGhYWTh0ZDAyWnc?oc=5",
+   "time": "2027-01-01T15:27:32+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a557ddb84dcd",
+   "title": "The Leadership Divide Holding the Steelers Offense Back - Yahoo Sports",
+   "summary": "The Leadership Divide Holding the Steelers Offense Back &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQaU5uLVlJdE1GZ09fODhHUEFTdkNORTF4WEo4VkUxRDlZQ3Job25zR1V0bkNwQ3Y5SXpmS1ZZUHBuWlR0SjQxRkkzdFE3QVJkYTJtMXkyZVNyajhjOXU0X0tlSUtscjk5cnVCUDBnbjA4dGhpUU9uZldXMVdmZlRtQWJrZzhSdzZnMm5nMFRGUVN2Z2RSYkFucTlCSQ?oc=5",
+   "time": "2027-01-01T15:25:28+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "3628050ef2eb",
+   "title": "Why Patrick Graham Refused to Erase Mike Tomlin's Culture - Yahoo Sports",
+   "summary": "Why Patrick Graham Refused to Erase Mike Tomlin's Culture &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVlZwbnVZdENPWDBWdzN0cUFuaGphbFFzR1k2aURUMnJqMlhOVHlxWjJrNDE1S05UdDBSZHVxS2JFOVdJQzByWDNnY00yWVNSbHIwUDRfVGFZYU1iOVhBVG9TWFhOT2l6dFBoTUplcTVYQ0RGbHhPSVZGU3E3ckI2Y2ZnUWtzZjBycUlLTGN3?oc=5",
+   "time": "2027-01-01T15:09:00+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "82a54662776d",
+   "title": "Bell: Drew Allar Is Mike McCarthy\u2019s Last Lifeline - Steelers Now",
+   "summary": "Bell: Drew Allar Is Mike McCarthy\u2019s Last Lifeline &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE55eC12cEdnYldTcnh6RW5uYkNvRXdaRFo2Vy0tSEIwQmpxMnU4bEpOa21ZSGtNXzVmdFJHUVAxU1FfTDdRNHNHWlNfUEZkNHRtTzV3b0pXMnVMOTBqNWZfdzhHWlZRSmVtNHppcWpUcHN5MllsY1pQSkhkMA?oc=5",
+   "time": "2027-01-01T15:06:15+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "ee190344e0f6",
+   "title": "'Everybody's Allowed Their Opinion': Cam Heyward 'Can't Focus On' Reports Mike McCarthy Has Lost Locker Room - Steelers Depot",
+   "summary": "'Everybody's Allowed Their Opinion': Cam Heyward 'Can't Focus On' Reports Mike McCarthy Has Lost Locker Room &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPakd4SzdzMGNqdUV5RVc5ZWgzYWZzcExTeDYxOF91Rl9Jd2NyVTM2QmJiMUViSkg2MGpOdVloMUdGNjZvdjFsNWJORl8tekZhSVY0bjZ3a1dJc3ZDdm1zYUh3RnU3b3pmTlIyOUVtdkxfa3plUVJTYmJGOEtIMXFZNlI1OWpWVHRZS1NpaE9HWTFpNmYyMXE1cmpLMVFERWJ5Uy1xdHJfRThEeVRCRkRVM0dXa3hlZ0hLb1JKTmJrRGpfTUktdGpfLTJHU2RBLVVoSVE?oc=5",
+   "time": "2027-01-01T15:04:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "8b3c9447c9ed",
+   "title": "Mike McCarthy's struggles could force Steelers to rethink coaching patience - Still Curtain",
+   "summary": "Mike McCarthy's struggles could force Steelers to rethink coaching patience &nbsp;&nbsp; Still Curtain",
+   "source": "Still Curtain",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa1luSmhQeE5wZ3dQb0FzcV82RWtqam5ucW9aWndqWWRxZFdQbHJsdEVCb3FUNW9Bb3ZHWWFCOGpSTU9KWVpZREhSdXNNenBRVlBkUUZkOGhrRWlLM1BxaVdSSk1VdU5HYzEtLXZTX2JPWU05eEJFcWRLWTByUFRmblF1MEc2YWhwRGlwdG5kazBlUTlyUDczanM3UTE2NzRlQjhTUTBR?oc=5",
+   "time": "2027-01-01T15:00:00+00:00",
+   "cat": "Coaching",
+   "verification": "Rumor",
+   "importance": "med"
+  },
   {
    "id": "66b20c33900c",
    "title": "Week 17 NFL odds, picks, predictions: Computer model backs Steelers and Eagles",
@@ -58,6 +170,17 @@
    "importance": "low"
   },
   {
+   "id": "9b3c4bb0a25e",
+   "title": "Drew Allar Sees Benefits Of Waiting Before Making First Start: \u2018I\u2019ve Hit The Ground Running\u2019 - Steelers Depot",
+   "summary": "Drew Allar Sees Benefits Of Waiting Before Making First Start: \u2018I\u2019ve Hit The Ground Running\u2019 &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQcnc2TEYweFQ5dm4xZmd6WEM4OVpjTExSalRLVE9sWFY5MEVhR2VDeWVRelE1OG1qS3Q2YUN3dGhKc241UWo1aGpfT3FQZWFwdUtVdlliVHhRbFU3WGR4Q0J5ZG5OU195TVFrWXdZY1hpdHhub0dfSXJvUEJ5TUZJR2g3LTJOS2RYaVFibHFwTEhZUHAtU2xCRjBHZEN6OW1GU0RmaDZTVk5kODM3UWhXSXlvYVlKUFRGdmYxQ2pSbDQ?oc=5",
+   "time": "2027-01-01T14:04:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "edc0a0836685",
    "title": "5 Steelers to Watch Against the Tennessee Titans in Week 17 - Steel City Underground",
    "summary": "5 Steelers to Watch Against the Tennessee Titans in Week 17 &nbsp;&nbsp; Steel City Underground",
@@ -67,6 +190,17 @@
    "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
+  },
+  {
+   "id": "aa8d9f85e866",
+   "title": "Ex-NFL GM calls on Steelers to re-sign Aaron Rodgers for huge comeback | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
+   "summary": "Ex-NFL GM calls on Steelers to re-sign Aaron Rodgers for huge comeback | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdmo0blk4a1laV2E4SjNPZUhUSW9OdjNPdUplaC1uYXN1N21hWUlSQTB3RlVzTDFiaGdVSmlteHJTbERSNUdXOTBMS1VvdnZPZUFLT3llMjRSVmpFblRsN25fZk5KMUpubVlNVlctNmpBWEw4aGlwOTBWWHFBcGU1ZnVMUkg2aXJWQWNPdGloUW5IZVpzNlYybHZiVWZtNUE4UWlVVEJ4Ynd2WWJnbDRyS3BfaWY3WjNDdVRNdVBTV3lPVmp3eS1PZ3Y5UWtKa0NaeEhiTWMwaFNFYWM?oc=5",
+   "time": "2027-01-01T14:00:26+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "high"
   },
   {
    "id": "9b61fb215e36",
@@ -2067,138 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE04Q0pTaHl2RjZBZ2hlTV83R1B1VkNLOE9GdU00dnhmT193MTROLTBjX0tQYXFMSVQtTnU2anAydHM2MUllM2Y4MHFDOXY4X2VrQVl0NHVtd1RObEI5YWh5c0FpMGIycEFacktMRlktd2FZNHFHbXVyOUZhcEo5Wm8?oc=5",
    "time": "2026-12-31T15:01:23+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "050805af429e",
-   "title": "Only 62% of NFL experts pick Steelers to beat 3-12 Titans - Centre Daily Times",
-   "summary": "Only 62% of NFL experts pick Steelers to beat 3-12 Titans &nbsp;&nbsp; Centre Daily Times",
-   "source": "Centre Daily Times",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9tZ0YyYjBTdThoYUNkbmdvdDhJNzlIMVUxbWpfbmRWb2tMYUlhbE1PalBxdDh3Ym15Z0FJdnVoVzladFFmWWFEME5DYUZhWldMZ2gzY0thRVBUMDI2Nzc4aENYcUJ3VlE?oc=5",
-   "time": "2026-12-31T15:01:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b0fbb1bb711f",
-   "title": "5 Draft Targets Steelers Must Watch in CFP Quarterfinals - Sports Illustrated",
-   "summary": "5 Draft Targets Steelers Must Watch in CFP Quarterfinals &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPNFRwREJ2MXBaLUlEcGplWUdZR1l2bGE3bHlZLWRxajR0Tkg1XzM0R1gtejNYYWZ1OUd2OU5OVmhHeXVJNVdLeXBQR2hUY3Q3Y2wzNlhoaWtSbjc3Nkx2ckdTWmNCMEQ4eEJwcG5IeC1lMUtHNFBZTG9pVko0V2t5MTJOaWlYVU9FaW5HYUgxeFZFeUNTYy1EdEhya0dWcjRaNHJV?oc=5",
-   "time": "2026-12-31T15:00:03+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c697275f0934",
-   "title": "Steelers who desperately need the New Year after a brutal 2026 season - Still Curtain",
-   "summary": "Steelers who desperately need the New Year after a brutal 2026 season &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOS0U2WW9WWVdJNXkyQ292cmVwLW9nMVVGcno0T1h5bWsyWFJWaVJCMFh1LXZ5MHBsNUlYWl81cWdhRXpPcGxDTnJtalNfR2V0STFWbVE4SElNanFydnRTX0NLdV9Cbm1haUtLUENnRy1YQmVaMmsxVjktUzZOdlV3WDF3RllSQTBMMTc1ZGRrMm42UWNOVzBFSGV6ZHZWbmxTWHo5Q2FqRERTTGNi?oc=5",
-   "time": "2026-12-31T15:00:02+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d5d5f3872e1b",
-   "title": "Arrow Up for Pat Freiermuth Injury Return - Steelers Now",
-   "summary": "Arrow Up for Pat Freiermuth Injury Return &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dEdkcFRRMzFQa1c1ZnZ4aHlNcF9KZzJTRjZEY2dQSzBUeWctNUVwbnU0YUE3X2tUM19rWE5RSEJKdTlYbzEtZVRibWE2SU1KRWZOeXo1Qnh3cXQ3VVExZzlKemwySGhpYmxhX3oyVE1yRlJL?oc=5",
-   "time": "2026-12-31T14:57:32+00:00",
-   "cat": "Injuries",
-   "verification": "Reported",
-   "importance": "med"
-  },
-  {
-   "id": "6f4bf8fb66de",
-   "title": "Bengals vs. Ravens prediction: Can Baltimore play spoiler as Cincy hopes to clinch AFC North?",
-   "summary": "The Bengals can clinch the AFC North division title on \"Thursday Night Football,\" but the Ravens are coming off a surprise win against the Steelers",
-   "source": "CBS Sports NFL",
-   "url": "https://www.cbssports.com/nfl/news/bengals-vs-ravens-prediction-spread-preview-how-to-watch/",
-   "time": "2026-12-31T14:54:23+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "66375d50673a",
-   "title": "NFL: Carolina Panthers at Pittsburgh Steelers - The Lufkin Daily News",
-   "summary": "NFL: Carolina Panthers at Pittsburgh Steelers &nbsp;&nbsp; The Lufkin Daily News",
-   "source": "The Lufkin Daily News",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQc2VzQk4wWHgtbjBIRV9PSU9QZ2F1VnpqUzdhNzVucUc4UWV3YXVINEJOZUh2SUlwdm9EbzIxdjJ5amtMTUJGMklvazVrNDNDb2dFZkloOF9LWEV0ME5YYnRqOFFpMGxoQklXUUxHZ29hQ0lTUEFHSTRINEZYeGNndlo4QTdLTE5oYTFkYUhWVXcyMkF1UXYzc01fZTVDcndwQlhHM0daVzRKeWRCWkRReFBrdWRwbl9HUXQyV0RtUnNhRmVDUVZRY0FWUW15dDluTGdtZEpKVQ?oc=5",
-   "time": "2026-12-31T14:52:05+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c6d9239ea59f",
-   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - The Daily News | Texas' Oldest Newspaper",
-   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; The Daily News | Texas' Oldest Newspaper",
-   "source": "The Daily News | Texas' Oldest Newspaper",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxONS1oS0JiSGprVUhWbFdoOHFpYkZOTVVLWDFkejRLMXNIYlBEb1JTZ1J0SEFuLVFmbjBGWXA3WDNMSlU2OFNqZTM0QUdITWJNQVp1bnJYbE9ZR29CcFRsNWZGaFM3dGZJSW1oUnBCZUxkWHJmS0thNEF2NFJaRFhVNnd4TXJPMUZnVjFTeS1wSE5kTkYxNHh1X2psWW1KNDd4SGU2TV9RWmNEd1lNd3Y5S0FRTU1EQ2o4ZmEtOWFKQzZYLXVFY2lXdjYzeXZFZEhWM3dVUUZXVjI1ZmwyaTNQcUpzTVdtaDhzbkFtMmdVS3FqVXZBY0JHZE9CUnFHWXNT?oc=5",
-   "time": "2026-12-31T14:52:01+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "861ed7b03636",
-   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - Fresno Bee",
-   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; Fresno Bee",
-   "source": "Fresno Bee",
-   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5TekFIbFVMUXpUYXN5ZXl2WTFVQnVHNlpBSS1QN3ZCclc5VW5Ha29uTUI1anQzSTZBcnZCX0libEFNakVINzhLQ3I1T1RRNGtabS1oTkxNcnZiU3Zkc1oyV3MybGpqR3J5QUE?oc=5",
-   "time": "2026-12-31T14:51:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "7eb95ec12735",
-   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - Columbus Ledger-Enquirer",
-   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; Columbus Ledger-Enquirer",
-   "source": "Columbus Ledger-Enquirer",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1UelpvYkVqWllPTC1xbWJDemhCMzBCbnFyNXRIVHlPT1cyVUJWdjdILUdRYTVDa2hVX0JiZk8xQndCa1ZaeUJZVEhidHg2Q25RcXVVR1lLako0RE9Rcl9wUmZHb0FleDV3bFo1eDlLTjhaUQ?oc=5",
-   "time": "2026-12-31T14:51:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "0bdc5cd7c82c",
-   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - Bellingham Herald",
-   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; Bellingham Herald",
-   "source": "Bellingham Herald",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SX3VUUXhtRU9xLTM0T3ZFWm1NVXJUQjlzcWJ4cUUwVzhrQld6V0NPODVIb05qbGNhcUR5OGw3cDROQ0lFYWY4eDZHMXVJbVdHR1hXdE9iTXVIOEs2OWM0YnRvNGVjVTJTZllIYkFHTnJIQVE?oc=5",
-   "time": "2026-12-31T14:51:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9cbef4bf49cd",
-   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - Raleigh News & Observer",
-   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; Raleigh News & Observer",
-   "source": "Raleigh News & Observer",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE05UXRwVkVxTF9vaHJBd0ZUcGZVUTdYTUcxT3pBNk1ZXzlGN2c4YWZ1YVJxQVZLdmMxZU95cVZlTjN3ZHFySVRXaW51VG9qV3Y0RXVFNG92MEV6U1VWQWpaOEN1dU9kemtmbVZEWFp3?oc=5",
-   "time": "2026-12-31T14:51:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ae8ed97aa433",
-   "title": "Steelers' T.J. Watt, Zach Frazier named to 2027 Pro Bowl - Yahoo Sports",
-   "summary": "Steelers' T.J. Watt, Zach Frazier named to 2027 Pro Bowl &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNT242NjZXVVY3cWc0R285dHp4aFdpMm05X1RTS3kya1QxcjRHa3JtZmJ4Y2hlM3ZUVmhyam5NY0hCUExBRG9yU01zOTJ1MDJaT01GMTdDVklIbm5oQ3B1QkRrZWFxYVdPdUluUVZVZS1IaUduelFzLTZ2VGRObHF5Ug?oc=5",
-   "time": "2026-12-31T14:49:16+00:00",
-   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   }
