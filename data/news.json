@@ -1,9 +1,119 @@
 {
- "updated": "2027-01-02T16:39:34.790433+00:00",
+ "updated": "2027-01-02T17:36:12.532211+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "fc0cb5b8ecdb",
+   "title": "NFLPA Starts Battle With Steelers Over Aaron Rodgers Contract - Sports Illustrated",
+   "summary": "NFLPA Starts Battle With Steelers Over Aaron Rodgers Contract &nbsp;&nbsp; Sports Illustrated",
+   "source": "Sports Illustrated",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNNXQ4Y3NYMlRqUmpqU0JHekpwUm1lYUJxTlFkWDMzZUl0NlNHTW9xTExpUnk2OHFrVzR3bmlST0dOSVlEY1RNcTBJTUVBVmkwZ2JERGJXQjFJZTc5ZVFnbWF4ODhFYjFjQXZFVk5xLTdBamd1QXRacjJtME5UM2hsRFA4d0plZHM1ajRZTjhkbnJleEM5eTN3d2c3bGY3WUhP?oc=5",
+   "time": "2027-01-02T17:29:54+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "76107a53555f",
+   "title": "NFLPA files grievance against Steelers over Rodgers' unpaid salary - theScore",
+   "summary": "NFLPA files grievance against Steelers over Rodgers' unpaid salary &nbsp;&nbsp; theScore",
+   "source": "theScore",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQR3N4cEN5a2FScGtRVl9mcldnUGh4bW1EUm5uc29jZ3h5dTJLUGV5Wlo0M3VSa1F2OG9qQ2Yxb0VkX25DYlczUnFRajV3a2dBT21JdHdYd05QdjY1eEczTzZHWWg5QjBlLWtNbmVfdUVNdnR3X2xyeWNmUjNDNmFDWS1WdkQ5LVBvd1pwRmlocS14RlRYSVZMVGVmTllLRGJGdXlzcG43ejJ1Mms?oc=5",
+   "time": "2027-01-02T17:24:36+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "cb33f79db1f4",
+   "title": "Potential Steelers First-Round QB Target Enters Draft - Steelers Now",
+   "summary": "Potential Steelers First-Round QB Target Enters Draft &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS182UWk3OE5pb2Etb09SZ2xVYkh1QlpBdC1Wc1d3WVAzZzFodXhQQ2sxUHV0UmFyOG85MWtPbnRzTEtkT0dOZjJYazIxSGhXeGUtT05YV280cWFoS0k0bTNYN2czSUNLY2t2NkRwaEQ0a0xEWmZyYnA1dWdheDhnMGU0Mks?oc=5",
+   "time": "2027-01-02T17:22:32+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6b8610f39a5b",
+   "title": "NFLPA files grievance after Steelers refuse to pay Aaron Rodgers money he is owed, per report - CBS Sports",
+   "summary": "NFLPA files grievance after Steelers refuse to pay Aaron Rodgers money he is owed, per report &nbsp;&nbsp; CBS Sports",
+   "source": "CBS Sports",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbXc1OVBYTnFDX2JZTzFwU29MelBkeVFvaS1TdjJOb19SV2RXRkJrNl9BR0xwOGphYVlPWFVCY1hheERNQWllbEl3WG9qTGtEZWlFbVdOU0o3MGU4eENsZnQ3Q3haT3h0S0JyQnY5WFVJbVhMMWtVZnBmcTRXN1JyaHh6a1BadjRHNXIxNVA2dUZselRFUDJ3dS1Tck1Tb0w4dW1uRTJZYk9KWTJqZjdZVw?oc=5",
+   "time": "2027-01-02T17:11:56+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "9f3c3e2d3554",
+   "title": "NFLPA files grievance after Steelers refuse to pay Aaron Rodgers money he is owed, per report",
+   "summary": "The union wants to recover around $7 million in guaranteed money promised to the veteran quarterback before his contentious release in late November",
+   "source": "CBS Sports NFL",
+   "url": "https://www.cbssports.com/nfl/news/nflpa-files-grievance-after-steelers-refuse-to-pay-aaron-rodgers-money-owed/",
+   "time": "2027-01-02T17:11:56+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "acc07a08de25",
+   "title": "Steelers Spin: Who Drew This Up? - Steelers Depot",
+   "summary": "Steelers Spin: Who Drew This Up? &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ibEdVVzZFMDdVeHF5NXM2SXI4Y0dIMlZjdHkxa1QtYzZyRDdyMGVTYkM4MlRyTEVvQ2hVRlpVMnhzbnBZSl9DRTgwZm5JQjItZEVpbHlTNEdLRDQ3UHJOLUE3cHNZQnNwMVNidGY2VDYyVW8?oc=5",
+   "time": "2027-01-02T17:05:03+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4aa7a9926b59",
+   "title": "Giants Are Still Pursuing Aaron Rodgers - Steelers Now",
+   "summary": "Giants Are Still Pursuing Aaron Rodgers &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WR0NaS3E4aFF6QTZ5RGFpaVpKTFpEOWR4Q3pCUE1KVjdYb3dsZDNZOHBSamFkc2p5cms1S0s0OWpOS1JxeGhlNUR2b1VuUm56cmpIZXU2ck5EdGtUTjJTNTNMWTFPTFV0cHM0ckx3R2htQQ?oc=5",
+   "time": "2027-01-02T17:02:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "4d01f88a8fc6",
+   "title": "Steelers linked to 2 NFL head coach options if Mike McCarthy is fired | See link below \u2b07\ufe0f \ud83d\udcf8 Kirby Lee, IMAGN IMAGES via Reuters Connect - Facebook",
+   "summary": "Steelers linked to 2 NFL head coach options if Mike McCarthy is fired | See link below \u2b07\ufe0f \ud83d\udcf8 Kirby Lee, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPMkRlM3JkaC1SR2VzN1QxazRaYW5uSDBmZ1NsYmswRHhLSzlCVzBmdVAzZE43WWxROVJTMnFLU2N1NjFoOVFERWs2aXZlbm14NHlXU0E3ZFRWR2U4WFBwRnB5RXRvRzVfWWFsRnh5NXBSRGYzdGN0UVU4eU5GRi0ybzBoaGNjdlA0RWRKcTFmTkJYa1g4a0g0Y09maHBkaFZzQWZYa1JPQm9qN2ZleExRQjVDbW1FQXgtdy1NVGVVRzhsZlhJTUFSOFBFc3NIMUdOZzQtUnIyQjNNZw?oc=5",
+   "time": "2027-01-02T17:00:13+00:00",
+   "cat": "Coaching",
+   "verification": "Rumor",
+   "importance": "med"
+  },
+  {
+   "id": "69c99516b657",
+   "title": "NFLPA reportedly files grievance for Aaron Rodgers, accusing Steelers of not paying remainder of 2026-27 salary - Yahoo Sports",
+   "summary": "NFLPA reportedly files grievance for Aaron Rodgers, accusing Steelers of not paying remainder of 2026-27 salary &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQa2tWM01FaUkyR0Z2S3ZtRWx6c1hWVmpxYS1Takp4cnVkSzE0ZVY3Q0toQkcxbUtLc0pzUzhuelo5RzNiSFVFdnlELVhlWVBCVnpYQVBRVkxMZmtqRnZ3MlpnbkVJcGFZZXBpOW9pMDZmNWF4dFZ1ZldhZXlZdThETlRQd09GTnIxWTE4RGZ6ekVDbXI2bG52MDRVbldibnZfMERaQncxUWgzUDBfdldkOEV1Y25mYUNwQ0xPZGtvYVhaY0JSTG9fRThwT21nWGl0cDZYUGpuRUV2T2VOUWF3YU40dzFtZWFJd3BYNzdYUzlUTk5Q?oc=5",
+   "time": "2027-01-02T16:44:10+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "43b6bb6f0312",
+   "title": "Aaron Rodgers Grievance Filed by NFLPA, Steelers Accused of Violating CBA Over Contract - Bleacher Report",
+   "summary": "Aaron Rodgers Grievance Filed by NFLPA, Steelers Accused of Violating CBA Over Contract &nbsp;&nbsp; Bleacher Report",
+   "source": "Bleacher Report",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxObzdVX2VHY1JRMWhSLTV6anhWMUgyV2VZWFFKTFBDX3JMeVVlZjVxeDdUT3lDRFo3N2F3MUI5QzdVeE1OZTNhcm1ITWlTU0pfUkxYN0U5ZHBVYnA0a3QxbDJFVUVNdmZLay1pVF9nVWRfdURDXzVpVVdxblM1MnVmekI4T25GN1JIdGl0MUZ2cHZQcnV3Z0ZjWDZXR2VSZVBOb21ncUVwYU5rbjVHNVZvV09GNVZQMjducngtZFkxWmhiRjQ?oc=5",
+   "time": "2027-01-02T16:40:40+00:00",
+   "cat": "Transactions",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "6ed54ffea3b8",
    "title": "NFLPA reportedly files grievance against Steelers for not paying former quarterback Aaron Rodgers - CBS News",
@@ -22,6 +132,28 @@
    "source": "Steelers Depot",
    "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOYmJHSDBGaDNPUDVpNW4yMUQ3amZVaS12SmhfRkZkM0d2enpjTWRNcFlnbHJrcjRYdGhOajZBNUFIdDVrYlQ5WnRZTGR5YzFSZW01WjVTNnBucmQ3Q3R0VVFMM2x6OVM1S2szZ1dxd2pQcU9DekVPOHJwN0tPNkFSdTNFN0RoU1YxMUZ1bU1NWGpVRHJ3c3dxaQ?oc=5",
    "time": "2027-01-02T16:35:03+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6d80c8cd8681",
+   "title": "Steelers vs. Titans to make history as Tennessee bids farewell to Nissan Stadium - Diario AS",
+   "summary": "Steelers vs. Titans to make history as Tennessee bids farewell to Nissan Stadium &nbsp;&nbsp; Diario AS",
+   "source": "Diario AS",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRnVUUlJZTUo2MnEwZTJlTEFpd04zV2hLZVE0bnpCbVR2S3JVcnlzbGJCUHVHRkI5c0pkWlI4ZjZWZHgySDM5Y0xWWU5XbnM0VDFfUkNzQ1RnMk1TTjlYanYxY3JhZHh4bU1leWlVNFRrMkFGclRncmhVYnhGSEdZczAtbWFFYnExaU14ZjFWYVJsc1RFN3ZRVVVSUWJkNG1vZTNBMGNNbnRWRnVPeFc4RW530gHGAUFVX3lxTFBzTXMwLW1jUVZPalRiU1FYdllRbWVaRjRlWFdLM0tKb0tUZHduYVUtbVVNS29FRjdldWVaVU1jc2lOWkFJRXRhemc3SVhIbGVRU2NiY0EyWi1mSEoyeTY0NWY4TjREeHp2WnJiOGtGZ190SHF4dUlhNFBmTUE3OWV5U1EtT2xUTUFsSmtTYi1US3BiRmxfVzI0alN3WWZYaXFXMTRGV21LTDZ6UzNVTXotNWY5XzZ0VGdPdlJkVndDVUp6RURBUQ?oc=5",
+   "time": "2027-01-02T16:30:52+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "31b84556098e",
+   "title": "More Aaron Rodgers Drama for Steelers - Steelers Now",
+   "summary": "More Aaron Rodgers Drama for Steelers &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE0yS2lfWXVheHVvWmZfVVFoWHNHd2taR05CeEpfLVFhZ2hPenVuaDdGeWhpYmszSEVxbVNvdlVhekJVbk9YOGczRGVBMHBMVFcyUEswS2ZpRzFGRmtyQzI3ZW1MWGFKa3U4cWlIRDBRNA?oc=5",
+   "time": "2027-01-02T16:12:32+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -71,6 +203,17 @@
    "importance": "low"
   },
   {
+   "id": "64eb694f60dc",
+   "title": "NFLPA files grievance against Steelers over Aaron Rodgers treatment - Yahoo Sports",
+   "summary": "NFLPA files grievance against Steelers over Aaron Rodgers treatment &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUGp6eGJET1g1MF91UmlLVkg4WldPd2o5VFE3RGFCN3phTUpjRnRSbDZEdjQwcDgxbE1NNndaRGJYQXZ1czNkUUt0dzVIcWZXTi1hV2gwNmItX1p5VGo3bDdfNUlEVFAyT2dlbjhKTWRmRlk3eDYxdFp3amJaeG1nY1VXZnUxTllsRXE4NWhZdkxjRXNTR1E?oc=5",
+   "time": "2027-01-02T15:53:59+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "ef00148f1945",
    "title": "Steelers Vs Titans X Factor: RB Jaylen Warren - Steelers Depot",
    "summary": "Steelers Vs Titans X Factor: RB Jaylen Warren &nbsp;&nbsp; Steelers Depot",
@@ -115,6 +258,39 @@
    "importance": "low"
   },
   {
+   "id": "ddccecdb44ca",
+   "title": "Report: NFLPA files grievance against Steelers after refusing to pay Rodgers - Sportsnet.ca",
+   "summary": "Report: NFLPA files grievance against Steelers after refusing to pay Rodgers &nbsp;&nbsp; Sportsnet.ca",
+   "source": "Sportsnet.ca",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWTZEMmRUM0JBSGE2SFQ3ZFlPZ05SV2dvVnN5TDNHbWxVWkJLcUhtbUtkSEdsRlJ2b1NjM0JTU1NQanlsSHl3OXh4SWJZT0RnZUozUnJqdm5Nd1hfeGo1LWNsdi1IU2JDZXNRSWhRMVdQeWp6UnZqY2dyd3huRDh1eWNMMmc0Uzh3T0FGSjc0UUJOSi13czFRZXFrSmNZVUtFc3NZbDRPREZCb2lwU2ZHOGpBRQ?oc=5",
+   "time": "2027-01-02T15:24:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "fb1a609fd6e3",
+   "title": "People inside Pittsburgh Steelers think their offence actually have a different opinion about Mike McCarthy - Yahoo",
+   "summary": "People inside Pittsburgh Steelers think their offence actually have a different opinion about Mike McCarthy &nbsp;&nbsp; Yahoo",
+   "source": "Yahoo",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMjJBWVRwTDkya2NzRHlFLXF1Z1FmUEVYbHpXb3JxUUdnb2dWR3dqODM4UW55cDQyU21KSDBTQ1ZiZTFOcUNvWTNrSE00djhkZS1JUURMdEhib0IyYlM3VjFBNmFqbENLdXNBd29icVVRZlNEb3NmUWRXeXYyVWVPT3V2b1dNaDB1dFFkeXlzR0Q?oc=5",
+   "time": "2027-01-02T15:20:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "af1438ac2f97",
+   "title": "Report: NFLPA files grievance for Rodgers against Steelers - theScore",
+   "summary": "Report: NFLPA files grievance for Rodgers against Steelers &nbsp;&nbsp; theScore",
+   "source": "theScore",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOT182ZWo4UEg2TnRYQkdOdFJmVmRjMnVNRXhzSDVNVVY0MnZHQktrQW1IdkFLSS03b2F3RDljbU1PdzhQWnhJenVaczAxZkhzV2R2V1E5NmxHZ1I5VzhkUXhmUXNvVmE5UElpSGt2NjFwLVBhZEJaLW5jejEyeWp1azRVengxQWs1ZVRMVHYwbDVjZ0h6SVVaQXRJRldFcjAy?oc=5",
+   "time": "2027-01-02T15:18:29+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "1cdbee8fc5e7",
    "title": "NFLPA files grievance against Steelers for not paying Aaron Rodgers\u2019 remaining salary - The New York Times",
    "summary": "NFLPA files grievance against Steelers for not paying Aaron Rodgers\u2019 remaining salary &nbsp;&nbsp; The New York Times",
@@ -142,6 +318,17 @@
    "summary": "Aaron Rodgers, NFLPA file grievance against Steelers &nbsp;&nbsp; Behind the Steel Curtain",
    "source": "Behind the Steel Curtain",
    "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQXBuNmtEUDlRZFdPM3JwS1o3QUtubnBGa0EzYlFRWUE3TWNVYmo0blN0YVVQSmduRzJUMnVyQURyRUFaYm9ydGx5YjdyRUhjQTlFTGw2Y1publVjU2NDWjFBZFFaNjdwNThNSkhDdUI3LW9obDZ3eTM2Rkl2UVJaa2FrNWhmSDQxNjJUVE9yWXkwaUNUWDEyTXlCeUlyVUZ1S0pRVVJGMHRkUGxzQnVmY3NucU53Q0VQUmlXR3N3?oc=5",
+   "time": "2027-01-02T15:01:07+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "46dd80ca3724",
+   "title": "Aaron Rodgers, NFLPA file grievance against Steelers - Yahoo Sports",
+   "summary": "Aaron Rodgers, NFLPA file grievance against Steelers &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOdjUybG9hWEwxcXlXUDJRXzJuaUphQS1xcUEyVW9NWWtvbjNWYnZoUFM1VkxMZ1BzMVRzU1JhaFRwMGozcE5qY2t6V3hzMVZzbWNQTW1GdkhsMUMxOFFUUmZ5X0V3STRzaTRPTjlhUEJFZFRPQUl2QUMxZmhNbHR3ZW0xX3pXYlZ0NHVSS3F2Sjk?oc=5",
    "time": "2027-01-02T15:01:07+00:00",
    "cat": "NFL News",
    "verification": "Reported",
@@ -335,6 +522,17 @@
    "importance": "low"
   },
   {
+   "id": "51f98d803063",
+   "title": "Titans vs. Steelers: Week 17 staff picks and predictions - Yahoo Sports",
+   "summary": "Titans vs. Steelers: Week 17 staff picks and predictions &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSHc4N3V0N2FYNi10eXpCenBOQl9pcmNnZW1lSDNITTl0c0YyVDQzRXRTR3FlNGwtekliSXI4dGtEVlMyMnNlOHBQNEpoNmFrRm15RWVFRUF3YUo4QmhtMXQzeldMN3V6UW0xdmplV3F0TWVEdGh3ZGEybFBVVnA3YlNxaHk2dw?oc=5",
+   "time": "2027-01-02T14:18:39+00:00",
+   "cat": "Coaching",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
    "id": "23ec8e270a1b",
    "title": "Tennessee Titans vs. Steelers: Week 17 staff picks and predictions - Titans Wire",
    "summary": "Tennessee Titans vs. Steelers: Week 17 staff picks and predictions &nbsp;&nbsp; Titans Wire",
@@ -364,6 +562,17 @@
    "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTGNPLVp6ZWVfYi1ZMUltWnI1ZHJ1b3k5VW9wb082cm40R2x1RnRreldXVFVVamZZbDZUSm9UOGgyNXQzQVhqLV9uRVhWVDBXN05hby1CR2NfcGllV3ZFb0VqSThTaXh5TGFESXVlYzVVOXpHZUtWTmd4WWpyQUZ2MzNud1VpYjI5SWNGTl9oRmdhdXVZb1hHYTBJdFRuNHduTmxVeFZNTnZTcXZrMlE?oc=5",
    "time": "2027-01-02T14:01:43+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "6c37791bacb0",
+   "title": "Insider Says Mike McCarthy 'Handcuffed' Steelers QBs, but the Reality is Much More Harsh - Yahoo Sports",
+   "summary": "Insider Says Mike McCarthy 'Handcuffed' Steelers QBs, but the Reality is Much More Harsh &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNZERDc1ZNZTNnQjRFSXhzbGplZ0FCNFptTnQ1WDIzLTdlOU9PM3lmTkxGbU5rZGJIdEhOYTE1a1cxd092R1Axb1JsQXdwVzVOOG9nVnZMb3kxVldfV1FSTHZhVFRTM2swcEtuMldEdVVMSXoxWk9wTmhBRXptLU9VODVIRXJqZktKcHA2M3AyRnQtaHY5?oc=5",
+   "time": "2027-01-02T14:00:00+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -1991,215 +2200,6 @@
    "source": "Steel Curtain Network",
    "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQZEdpZ2JtNlFyMVFyVDhGQWg5MEFxZENHek1Sd2FEeUg4N1k4ZzJMd3d1MlhJQTM5Mzc3a1kza0g3ZzlRZkxtR25oOURveGd3TURneFlJM3ZObHhTcHFTaTgweHZGRjE1WEg1NTdCTk5RWXFHMnZJVkV1RGtjeVZTWGwtZF9GVWo3LVo3RVZpamRlVlVlODFybTJ5TWlPX1dOYUE?oc=5",
    "time": "2027-01-01T18:01:59+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "5187488bccb2",
-   "title": "Pittsburgh Steelers @ Tennessee Titans - www.hitc.com",
-   "summary": "Pittsburgh Steelers @ Tennessee Titans &nbsp;&nbsp; www.hitc.com",
-   "source": "www.hitc.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxONlpYQWE5NFAySVRRU2l1OGZNVmZtNkJ0VzhDZl9NX0daOGZVcktuWDc1ZWJ6d2ZtckFaRmNRam41WHMyUzg5WVNOcXp2R0ViVFRudnBMOWY4SnR6S3hnRlhVRGJId25Dc0lPM3hXYzdFZ2ZuWHRwQ2MwMm1JYV9WMjlkQ2lUX2Yzak11eDJXWQ?oc=5",
-   "time": "2027-01-01T18:01:21+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ad6df0547418",
-   "title": "Tennessee Titans vs Pittsburgh Steelers - www.hitc.com",
-   "summary": "Tennessee Titans vs Pittsburgh Steelers &nbsp;&nbsp; www.hitc.com",
-   "source": "www.hitc.com",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNa3EtdWszQjVacU03NkdCeFpjZDRBaXhVOWtfa2pIU3FYeW4zTUV6TXVIXzdlaGVMRDBfY2I1M0swNTl3bFBla0RoenBqNVZ3WUJLalBBRXRKVDQwN1d6QzJ3MUczLTFMZU1zbThSYS11MjV0OFBFMmZHaGkydTFqdUxWN3FINEJEdWVFRTc3UQ?oc=5",
-   "time": "2027-01-01T18:01:16+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "47d03e122052",
-   "title": "Titans OC Brian Daboll on Challenge of Preparing for Steelers Defense - Yahoo Sports",
-   "summary": "Titans OC Brian Daboll on Challenge of Preparing for Steelers Defense &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMFF5VWJKNW5ka3hVbl9wQ0NPbXprNlV0cWNHT0k1WFZFdWlPa2hkb0NSZmRPVHVmSWpZVHpTQl9NUVhnZll4NjQya3pXZlpibWwwcHdQTjZfSG12aHgwanVWOFh3el8tdkVvZ1dWNWJ4S3ZydUp3N01EMEM4MHJGMEVPeGU0UU5IYWt6STRn?oc=5",
-   "time": "2027-01-01T18:00:28+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "ec677e2b44f9",
-   "title": "5 facts to know about Steelers QB Drew Allar before NFL debut | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
-   "summary": "5 facts to know about Steelers QB Drew Allar before NFL debut | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOUNya281cG9ZM3l4ekFYU1RiMmtSVFRMcmZXNW0xSjdGVHh1U0Y1dm1keHpHYzllV042bzZMVGZXS0JtUVlRS3d2WUxiV1pZeUNtZU1CSGoxeU04YzRHSW9OZ2lsVEdkdllSUHRkdmthTlRMZ3Rva1JlMXpjMHdWenhvU3pxbVZlcXZKWkZvMnpCVzQxMkduYktvSklQbEpKc21DazZ6aUFsQzBWWDQwWkpta3VrNXhaY3lwemRrZVRIVzJ6MFpyNHdxYlRXeDQ1M0tzTGdqd0VNZw?oc=5",
-   "time": "2027-01-01T18:00:17+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "bd36258cc5df",
-   "title": "Steelers' T.J. Watt Quietly Winning DPOY Again - Sports Illustrated",
-   "summary": "Steelers' T.J. Watt Quietly Winning DPOY Again &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQekszNVlXcURjeHNmOHBoQXpQakdSRVloVllJazNpdWhCNTBmVWhUVGNVbFZWM2xmZzN6VUR3VFVuV3lhdTBTZDVUel9YQ0ZFdWJBWE5EQURhaENvMGZuSVhLSVE2anU3aFI1OFBJcjgzeC05QVFoNGU0QXR3ZWlpX1BiOHlhYXE2LUFWZVJpVmNOcm84cVE?oc=5",
-   "time": "2027-01-01T18:00:01+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "742bbe063f24",
-   "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee - New Castle News",
-   "summary": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee &nbsp;&nbsp; New Castle News",
-   "source": "New Castle News",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNSlhiZ0szTmk2eV91VDByM2g5T0l4a3RDNkdoZkJqMHlCeDNUV1ladDF2a3lIWDdEaHlTZ2l1MWx5QUx3UmtQMm9aUmdkd1NKVENkUW1qNGloTkpWVTF0WjB5dWNVa0ZYMkkweUlqQzVQNlhkSDVkbXBBY0lrTndnOWdoRmZGR2JsQzg2NFZSZER1ZkZQanhXNFRnUmNwalR6dFo2T1pvdE1xZmV4c1pkek1fYng3YndTWG95Mk0tZWhQWVVvWkZfbEpCa2paenQ1bEtFRzNYbVM4M0FKbURtb3NDWFY4aWJLV0d3UmxqQUpNOTBhUl9ZcTFSUzFDRndVQnVvVmZTM3UwTWpJTVRtQll2Yw?oc=5",
-   "time": "2027-01-01T18:00:00+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f8c2d17159cc",
-   "title": "Steelers Have 4 Critical Matchups Against Titans in Week 17 - Yahoo Sports",
-   "summary": "Steelers Have 4 Critical Matchups Against Titans in Week 17 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYXFhX2UtU1pzY3VtYkY3am1HZ2xEQmY1ak5mek5vY2xDNG9SVFRtdkFTZE5RVk1ScnVqbFRUS2k0aUY4NVZPelhNTEpGTmNlaENKWmpmNTdfblAtVUZjcWk4X0p6RExxRjlmNFEyeEhmUXpvZi1lNGFHdGMyLU9USEVFXzRWQXpNcU5PRWNXS3ZYV00?oc=5",
-   "time": "2027-01-01T18:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b8978421d85e",
-   "title": "Quick Hits on the Titans From Friday of Steelers Week - Tennessee Titans",
-   "summary": "Quick Hits on the Titans From Friday of Steelers Week &nbsp;&nbsp; Tennessee Titans",
-   "source": "Tennessee Titans",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPNGdEaF9PeWhYV0hYQzNuV0g1anV3MjRZODJweDl2ck1VdmU1aTlXZEN0Ni1UUVZwWXFUMFNodVlpZlMxYU5WMGM3YzJBNE00WE53OGxoSXdvWEFzMFhzZ0d4N2ZaZ0JmMHZyb0FuVnZLbHh3RW5WUnFTajlHVUI5TlZ0eS10UE9DTHBNODdjblZuMUYw?oc=5",
-   "time": "2027-01-01T17:58:57+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a555c3c760b3",
-   "title": "Steelers\u2019 Watt, Frazier named to Pro Bowl - Herald-Standard",
-   "summary": "Steelers\u2019 Watt, Frazier named to Pro Bowl &nbsp;&nbsp; Herald-Standard",
-   "source": "Herald-Standard",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTllIVE5PeEdadTNHVHNBRU52elRwUjNSVzdPUW5zRzZzRlRlTlFNOVZuRG1sNExqalY4ZEQtbGc3dHFwZnQ5MDIyb29rVmRuLXlqVm52R1phbWFHb0VHY1NpTWg5LVc4VUtDalVHVGFtak16VUJUcjJkNUk1aVY5MTBuWnBZVVBPYmxOZF9FV3lmTDVo?oc=5",
-   "time": "2027-01-01T17:48:43+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "fe97662e0fe6",
-   "title": "What Do Steelers Need Most in 2027? | Steelers Morning Rush - Yahoo Sports",
-   "summary": "What Do Steelers Need Most in 2027? | Steelers Morning Rush &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQWmxfTzJVRU10R3pLNXJfbDl5SHV6YmNwLVRKOXpIaHpZNWlEQkhrMmtkUmQ5WGxwVGZUR0l0WjQ4Q0N1aTliY1JqZVZ0NUQ2QUoyVkh5UDUydUxVMHlZQUNVcHJkMkZDWXZyWFVCQUZjS2RyUjN3ck1LRTNKNXNtQkpsb0E3YmljSG5LdGp0aUFiZw?oc=5",
-   "time": "2027-01-01T17:48:28+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "c1530c0be1c5",
-   "title": "Carnell Tate Out vs. Steelers: Why Titans Must Rely on Run Game, Even Nick Singleton, to Win - Sports Illustrated",
-   "summary": "Carnell Tate Out vs. Steelers: Why Titans Must Rely on Run Game, Even Nick Singleton, to Win &nbsp;&nbsp; Sports Illustrated",
-   "source": "Sports Illustrated",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMjJ6aURmOTRHa2Y5NW1tS21kaThRbFdBdE54S2ZjSGVrQzFuYkdlTXJPbUM1S0Juc1hvU01iZ0I1RGpNVlhzN19JQUtGUTBCUWZ1UFM2TzJFek5WeWJWQXJKd0YtUVBOX0hHTXlLRzdyUEJxTC0tbFVzNEp1WGhaRTBCT3NibEpaXzJSUVd1SlBLaDliYUhveDNsWEtSeEZBNllXSTdwZW45QXg4c2dyTE5wVlVFR3dZenNIbl9YV0JieW92Szctd2tvYW5fZGdFWUE?oc=5",
-   "time": "2027-01-01T17:46:50+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "56b264cdac53",
-   "title": "\u2018Really Good Play\u2019: Analyst Credits Steelers\u2019 D-Line For Performing With Backups - Steelers Depot",
-   "summary": "\u2018Really Good Play\u2019: Analyst Credits Steelers\u2019 D-Line For Performing With Backups &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNYWtEaW1FcWxPQ2RvYXRpM3EwOWVUU251bThMaEFLUXRTV21IZTlkTGpXLWRKdG1nTTBRdG5tcUpYNzczS0o4RUZiendoM01RNFduMElGV1I0UVNBcENYMm1acEhBWWp1RFBBcDF0MVNCckhQSFNiTEN5M2R3UnlpS3VhVWVTVUQtUWZrOHZrU0NsZTk4TXlwbTIzejc1UktvdG9OQi1sWnRiZTNlckhKQg?oc=5",
-   "time": "2027-01-01T17:35:20+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "61aefd3ac413",
-   "title": "Four Questions With The Depot Crew: Previewing Week 17 Steelers-Titans Matchup - Steelers Depot",
-   "summary": "Four Questions With The Depot Crew: Previewing Week 17 Steelers-Titans Matchup &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNazl6Sk5IY2I0bFgxTFlNUllkcXNPa0hpakVjODVvVVpxOURRaWRLREVqV05oSV8yd1lLUHVYb194eS1CMnhYc1RFaU1vVk0tdHN6WGxhbzhySHo5R1NfTTltdXg5NlFMNm9PN25qR1Z1ckVWNjFfYmRpbVJtQWR1dVBkdTRBWXZlamJPUzRsS2x6OHlxVWZia2lVX0RtQkVMVTNRS2hEd2tNYU0wNXQ0Ql93?oc=5",
-   "time": "2027-01-01T17:04:59+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "74292e44758b",
-   "title": "3 keys for the Steelers to beat the Titans in Week 17 | See link below \u2b07\ufe0f \ud83d\udcf8 Gary A. Vasquez, IMAGN IMAGES via Reuters Connect - Facebook",
-   "summary": "3 keys for the Steelers to beat the Titans in Week 17 | See link below \u2b07\ufe0f \ud83d\udcf8 Gary A. Vasquez, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQMTN1WDd4b1M4dzlTT0YyTUllS2lySGozZ0xQUEl3d1A5OG01TmQ1Y1JnQXpnN3JlQWdzcHZXZ0Y0QzEtX0FJcmFPTXBpOW1vY0xWLXdVSFFWUTUxS3ppVWptSi1NRFQyY0NmY0JwaTBER1VjQXBZdmxyOVZWamxvLWdfendIcTJkMHM3X1NGVkN2ZDBPWUtBTzFOQnNXaEU5WEF0VVdyWUd0Tmh5Ul80QVlmcnNRNzN3amw5R0ZDS1hFTFBzOGtTaS00N1E2TFV4enhVaVVOTkd6WEhxSEFmcV9QTElVQQ?oc=5",
-   "time": "2027-01-01T17:00:15+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "4c0592b83b02",
-   "title": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers - Behind the Steel Curtain",
-   "summary": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers &nbsp;&nbsp; Behind the Steel Curtain",
-   "source": "Behind the Steel Curtain",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdzhuMEhPdV9lVVkzVWxIZE10QUw5QXgxMmo3NFV3NVpNamhndG9jWjhJNkZweDBkRjNibnc5b296WThUZVVhbWFxYVV2Y1JzQ0plMmUyM0g4MV9CT1RLS0JVaUtZY1Q3alRlYXlTX1BPa2tMUERVV214ZkJWclZ5aWNpU2hLRk41ZzJvQzhJanJ0MzRHUzFrOGVSTkZoN3FIdWNGY1p4SHRJVUV1dVpXMW5MVXR3R3U4SVlqbWlsUTUtMTBsNXpUVzBUSldsd2UzZW9vTE1WLTk?oc=5",
-   "time": "2027-01-01T17:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "9943d105e311",
-   "title": "Steelers' playoff hopes could take a dramatic turn in Week 17 - Still Curtain",
-   "summary": "Steelers' playoff hopes could take a dramatic turn in Week 17 &nbsp;&nbsp; Still Curtain",
-   "source": "Still Curtain",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPV1d1dkhrWFFod1FiOFlIb3k0V3VoWkw5U2V3TGNYSWhZS3FwcEJrNWRKUkJmdDlsaThrTHhOTklQWXFIQUZHNjlGYU1WRjRTU3lIVWJEYnduNWRSNG1ENTd2UGlYazJUSF9lc0l2SVRNa3FKOHdxN0RqakpxWUpFTkFqUFA3RHpOUk5COXh6a2ZkTU9fYWs5ZWtqLVhUajEy?oc=5",
-   "time": "2027-01-01T17:00:00+00:00",
-   "cat": "Game Day",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "1cbc68bb4903",
-   "title": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers - Yahoo Sports",
-   "summary": "Steelers WR DK Metcalf apologized to Will Howard after loss to Panthers &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQLVY1U1p1TzNOSXJuOGhrWnJSQ25GckVwMWhkdW9HeHRYNkczeWRLOVJLcUdNU3hiNXR0b3B1aGxra2VTaFdoQW93V0oxckpuMTV5U1RkMThIUDI1dUp1M0pwWnZrbXFTNHN3ZmhpZE00MjhWLXpYTkxJX3RXbzZaaUNJQ0ZFOUNmZ1NPSjU2RQ?oc=5",
-   "time": "2027-01-01T17:00:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8618a689acb2",
-   "title": "Titans face worsening odds against Steelers in Week 17 - Titans Wire",
-   "summary": "Titans face worsening odds against Steelers in Week 17 &nbsp;&nbsp; Titans Wire",
-   "source": "Titans Wire",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOSDZpdUxzcUl6Yk1iWXpTaTk0dHh1a1BMZk1WeUNCNGUyNXhjTU1tZjBfQkgzU1ZxU3pEb0xWeGI2dzREbHNab0daZ3phMHpvdDJZTGU1UWJpT01zN285Sk5JbkZDb00zeERCVW5pTC1LZ083Vi1WRDJCMHRXNVdZZnUwanhTS211RDBOTVlGNHBxc3BFbEkyM0h4cE1TTE1VbTlUTm5zY3FUUHBzd2dOVHJQTDVNTE9zQ1pFMXBIUWxfN1JneGdjQzQzUG0wRTZpbFZ2Rkk4dlFmVUlM?oc=5",
-   "time": "2027-01-01T16:53:00+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b97a00dbc0ad",
-   "title": "Steelers receive brutal reality check regarding Mike McCarthy's future - AOL.com",
-   "summary": "Steelers receive brutal reality check regarding Mike McCarthy's future &nbsp;&nbsp; AOL.com",
-   "source": "AOL.com",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVFVqQ1VrSGlURnB4RUhEMUhuTmt4b2dZRGVlT0hEVjZqS2VObjNvTG9HOEcybU9BS0lIOHBSQ1UzRzFuYU9sRXJUZDd2al9wUi14akFReXc0YVNqdGdqYVBOZFFwX2poR293Z3d4NEpZQkRMdFJhUVZHdnNEQUItbE9LcS1pVUFR?oc=5",
-   "time": "2027-01-01T16:45:15+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
