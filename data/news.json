@@ -1,7 +1,20 @@
 {
- "updated": "2027-01-02T07:55:45.255001+00:00",
- "errors": [],
+ "updated": "2027-01-02T08:46:04.845205+00:00",
+ "errors": [
+  "ESPN NFL: no element found: line 1, column 0"
+ ],
  "items": [
+  {
+   "id": "aefa15e0af2c",
+   "title": "Mike McCarthy Is 'Tone Deaf' on Steelers Offense Problems, Joe Haden Says After Panthers Loss - Pro Football Network",
+   "summary": "Mike McCarthy Is 'Tone Deaf' on Steelers Offense Problems, Joe Haden Says After Panthers Loss &nbsp;&nbsp; Pro Football Network",
+   "source": "Pro Football Network",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVTZnX2hpN3c0VExOLUk4UnBXRmh0S3RvRGhPZGpVTl9iUUlLa2xVNE9hRmR6VU9ESU1qeWJVOWpZQmdYLUtkVHdWYXdsMEJJS2JuUFFNVFRfTWU4Vm5OX05COUZ0XzBlOHNzVG5SZ0g2TUZTaHI4eWFkZ1NkaUpHdWlaSHRfaU1XZzY1WDFweTFHTXM5LV9NcVJxdG0xaGRRY2pqeEYtd3UwM2xZMVVhaHMxcTVhU09sNmc?oc=5",
+   "time": "2027-01-02T08:34:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "1bce75f355ad",
    "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - The Daily News | Texas' Oldest Newspaper",
@@ -10,6 +23,17 @@
    "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTU1BTUlyM3owempyc1dxYm1uUmVSekRPdUN3ODdJaW5jeUY5MTlzN3hnU2JaWHJSYzZpeUppUjNpV0RzcFhtRWJ0NzNHcjBNcHV0V0JzQmJ2WTJDQTFmUi1DbFQtOHBKRFB1VXAwdE50akZOOUZXcERGWDMyaUdPOVF0clFDZ1FzeVNnT3A4eG4xdGRZNE5hT2pEV3hRaE1HM0drQ2xKcm5VMjdRZnBTTUt5cHZsM0Q3dE14VGEwNEU3QTQteDhkdElZNE82NWF0OF9aeU4wRzJqSjF4MUN6X0pYS2N5SVRKSU1sakdwXzZab0xjb3lVVkJVZFRzUzhE?oc=5",
    "time": "2027-01-02T06:23:02+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "b6a766cdcc27",
+   "title": "January 3, 2027: Tennessee vs Pittsburgh: Fourth Quarter Spread Pro Football Prediction Market - Robinhood",
+   "summary": "January 3, 2027: Tennessee vs Pittsburgh: Fourth Quarter Spread Pro Football Prediction Market &nbsp;&nbsp; Robinhood",
+   "source": "Robinhood",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM0RzRndUWUJQdmQ4ZW1CZnFVYmZKVkV0Y3dHWjdSY3hTTlBQX1lIOC1CbDl5Nldtcml0bHZfdXpFUlZ1ZG1zdmRrNjVLclJNNDc4QXJpNGh6Z1Jra0Y1SE5pX0Fsc0V1ZG9QU3ZGXzgtS0Z1ZndpVGhMa21xb2w2VHg4dXIyb0ZqeGN0MUVwMnU3dzhIY0VTSE9kSnZhRXl0R2dDZjc5Yw?oc=5",
+   "time": "2027-01-02T05:59:22+00:00",
+   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   },
@@ -230,6 +254,17 @@
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNY2EwMkg3dUdIZ2dySEtsQlpncUEwM0tuWXI4MTVXZGpXaV9fMFJFUjBVS2lMcUI4MllFa2xKcXFoTGVWeVZkMlFFTUdfU0J2ZkdKMXQzQl9UTXVPZHZsUUVpcDVReGU4XzFrVElUbFR2eUVOdlhaYTV4ejZ6MTVOaHJPOFlWY3NLblBGdA?oc=5",
    "time": "2027-01-02T00:30:00+00:00",
    "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "41792d87c838",
+   "title": "Pittsburgh Steelers Team Needs Ahead of the 2027 NFL Draft - NewsBreak: Local News & Alerts",
+   "summary": "Pittsburgh Steelers Team Needs Ahead of the 2027 NFL Draft &nbsp;&nbsp; NewsBreak: Local News & Alerts",
+   "source": "NewsBreak: Local News & Alerts",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNUHRkVUo4M2VYclI2eFBuSmVTeTJJR2UtcXZfOXUxVjhUWGtMXzZ0NkpDUmdvRGpjNkM3TjBPblVCRnJHUEJNd2ZVNi02dEV2cURWWUJUQ0hVMWRDUlRSd2k3MHM4RVFzS0UyOWwyOEdhVFdFc29qUk0yWURCSmpBT25VdmxMelhUbXpqcURHODE4M29iMm5RX2FjMG5HTmtEMnFuSkdMQ1Ziamlod29hRERmZ3JzMXpkS01PYlRVeTZfRWQwS3JTcW9QWXZiM2N4Ymc?oc=5",
+   "time": "2027-01-02T00:29:18+00:00",
+   "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
   },
@@ -537,6 +572,17 @@
    "source": "Steelers Now",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1za3RUeEV5TlBqQ2FncHBKeThHenBpSTFFdFlhUWdidEl0MlY2eWNfOHRYTXN3TnBnRXBHakxMQkVGdm4wTEkwLW1obW1jUkdIcGFBWGM2Uzh3T3dSN3lheVpiNjlnLVp1c1Jr?oc=5",
    "time": "2027-01-01T21:05:08+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
+  {
+   "id": "14b1143af271",
+   "title": "Steelers vs. Titans Week 17, final injury report: Game statuses revealed - Yahoo Sports",
+   "summary": "Steelers vs. Titans Week 17, final injury report: Game statuses revealed &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQc2hiclMwOWZRSTNBY3ZOTS1KVlhMUHJQRVZlV2NvN3FWXzdsUE1lSFhsckMyNXRBNTBxeHduWVZFV1A0VWdQQkIzR0tNYmhxNWZNb3dPcThLd3phOFVRSThPZmZrOWhwbkdaRjhBTjdySEd2WGg5N3JWcy1SMzl4X0g4a2xsdw?oc=5",
+   "time": "2027-01-01T21:00:45+00:00",
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
@@ -2154,50 +2200,6 @@
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQWTNMd2dlcDdXOGpnNl9VZ0RmODI4blo2Q2I5UC1GRDRnSl9yeXBsYTlERkZ2d0xVYVc1N1VPcmNhMDc2MUYxV2hzZG5WaWx3MWRaV1lmQjBGU0ROc1JSSzhpRTJjNUZqOXQ4bHBUUVF5MHVPQzgyQXAzSEVkMEpVOXlOMnc2aXZ5Yml6b1B4SmhjYUE?oc=5",
    "time": "2027-01-01T03:37:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "edf9277f39c1",
-   "title": "Steelers WR DK Metcalf Takes Blame for Will Howard Disaster - Steelers Now",
-   "summary": "Steelers WR DK Metcalf Takes Blame for Will Howard Disaster &nbsp;&nbsp; Steelers Now",
-   "source": "Steelers Now",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9OdHh1MG8tblI1XzhBajNVSVE2WEpRVUNrSFdYbm9rZlYzS0xfc2FfSDFzdUVzdUlHODhhNG0wYnNVRFpycDg4OXl2eDN2ZjAtN2FOZ2hn?oc=5",
-   "time": "2027-01-01T03:20:21+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b4d4702f998e",
-   "title": "Two Steelers selected to 2027 Pro Bowl; fewest since 2014 - Yahoo Sports",
-   "summary": "Two Steelers selected to 2027 Pro Bowl; fewest since 2014 &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzBvbVdpdDg0dGludHpQSktyMi1nazVNUll3WXpONk9aNDJ0Sks5Tm9CQnR6Sk05RFZpamNQX1BKemZKYzViSkpkbDBvZERPb1g5SlZqZ0dUcTZmN09Yd3RGTHBzRHBhTkpRUW1ETmdUcXJoU0t2ZmZvN0FDUFdLUmY0UWtJT1FNTkQw?oc=5",
-   "time": "2027-01-01T03:02:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "a04b00631525",
-   "title": "Two Steelers selected to 2027 Pro Bowl; fewest since 2014 - WPXI",
-   "summary": "Two Steelers selected to 2027 Pro Bowl; fewest since 2014 &nbsp;&nbsp; WPXI",
-   "source": "WPXI",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNaHdYSktmMWNVV3BLTGVnM2UwWkxDX2xzM1Etay1EOEVlYlJaZjV3bk5qMW1mbEs0WjEyWVFzT0p1LUp4Q3lnaHVndTBzeVRyT2xwSWl5a2ZEdU1la1FKODQ1VjlOLXhkWGl5cWVzQU5SM2locm9pMEpZbW80bW5feVZtRHlpbndjV1BKcHM2MV9tbUNITV9JUnBHME9yQ3RHTDg2WE1PeUpvT3hHTnN3VzFnNmJzbExiajVkYlJ0WFBmMWZMakZWMHh1OVhqUdIB4gFBVV95cUxPWnVvY3lTU296UEhHNHpMOXlpTHE5NFpoUEVTNkxpdWpEbVZQaDEzSUJ1TTRfY1oyLXBDWENOV254ZnVfTy1xNjltRUMzdXhCTGx1Sk1WMDgyZmg0VUlvb3dMSXlQTlk2X1dIaUxnbUR4UWMyU2RIRk5nTmtKeXlRVWFRTkJqRUtZdDU2SGdSTmZfTk03UExLZHUxYk9kdlNYSy1NRWJINGs2WjNOa2E0TGRMcWhwZDB6XzYxV0NMTjhDOVRkQ0dnRmpLUThWTGdEWGwzdlJoQzZSQ1o3OEFCU2FB?oc=5",
-   "time": "2027-01-01T03:02:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "d0049ece5343",
-   "title": "Steelers center, former WVU standout Zach Frazier picks up Pro Bowl honor - WCHS",
-   "summary": "Steelers center, former WVU standout Zach Frazier picks up Pro Bowl honor &nbsp;&nbsp; WCHS",
-   "source": "WCHS",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWg3aWpPOXp3aGVLZFBfbUY2NkRDd0pwWWRscHdxcHRRRFlqd1hxdVl5UDYyc2ZtRUI3bV9VTmFLV2h5UHk5ZUQxOTFWTXdQX241aWdGdXhHNXBFNEZ5MGVvSllYV21rMC1ZSnZobzFQc2t2QXQ3QXRFd2lzTkFKZE5aNjZhX084NWJtbkw0WnY5cTJ2TldVUTE1WUZHUQ?oc=5",
-   "time": "2027-01-01T02:35:33+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
