@@ -1,9 +1,18 @@
 {
- "updated": "2027-01-02T06:55:33.418002+00:00",
- "errors": [
-  "ESPN NFL: no element found: line 1, column 0"
- ],
+ "updated": "2027-01-02T07:55:45.255001+00:00",
+ "errors": [],
  "items": [
+  {
+   "id": "1bce75f355ad",
+   "title": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event - The Daily News | Texas' Oldest Newspaper",
+   "summary": "Steelers, QB Drew Allar hope to make Titans' stadium farewell an unhappy event &nbsp;&nbsp; The Daily News | Texas' Oldest Newspaper",
+   "source": "The Daily News | Texas' Oldest Newspaper",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPTU1BTUlyM3owempyc1dxYm1uUmVSekRPdUN3ODdJaW5jeUY5MTlzN3hnU2JaWHJSYzZpeUppUjNpV0RzcFhtRWJ0NzNHcjBNcHV0V0JzQmJ2WTJDQTFmUi1DbFQtOHBKRFB1VXAwdE50akZOOUZXcERGWDMyaUdPOVF0clFDZ1FzeVNnT3A4eG4xdGRZNE5hT2pEV3hRaE1HM0drQ2xKcm5VMjdRZnBTTUt5cHZsM0Q3dE14VGEwNEU3QTQteDhkdElZNE82NWF0OF9aeU4wRzJqSjF4MUN6X0pYS2N5SVRKSU1sakdwXzZab0xjb3lVVkJVZFRzUzhE?oc=5",
+   "time": "2027-01-02T06:23:02+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "e860a48b8d83",
    "title": "Why Playoff Odds Models Might Be Lying to Pittsburgh Steelers Fans | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
@@ -626,6 +635,17 @@
    "summary": "Steelers players could decide fate of Mike McCarthy &nbsp;&nbsp; Yahoo Sports",
    "source": "Yahoo Sports",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSWxlNGozNThjUHR5SmtjdEo1cFhnYWRaNXkyblZ1bWJZR3lBZUlJV2lxUjZMOHM3Zk1ET2pfSDFQeTRFdFZpSE5WV3g4RG50djFOZkNjN0x5RmkyTWZZNG5IWUhuclNmaEt1dTlTRFItamNoN0EyNGt6cFluaWhGbGdwMFlOTWNyeno1OUxoRzM?oc=5",
+   "time": "2027-01-01T20:19:42+00:00",
+   "cat": "Players",
+   "verification": "Rumor",
+   "importance": "low"
+  },
+  {
+   "id": "4181eb83959f",
+   "title": "Steelers players could decide fate of Mike McCarthy - Behind the Steel Curtain",
+   "summary": "Steelers players could decide fate of Mike McCarthy &nbsp;&nbsp; Behind the Steel Curtain",
+   "source": "Behind the Steel Curtain",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVUMtZ1NwSVVhQWVaNHB5U3d0ZnVZQVJmdzJCUDhYSGh0MnZJOHVXLXhwYXlreHNTWWNwT0tDbEttSjBSdG10YzVNS1dtSlM2bjNROGVWUnk0dlFaY0oxMklKY0VFMk1tdDVmZjRjeHJWaFNXUWx5aHlEVE1aN3B5ZHVuVGswR2VDRGFHbkNlU3o0OFc2ZXJSb2xRVUtXQUVRZ0NHREYzSXh0a2dIRXZHV0xkSHRCSDNmM1BXZ2lB?oc=5",
    "time": "2027-01-01T20:19:42+00:00",
    "cat": "Players",
    "verification": "Rumor",
@@ -2007,6 +2027,17 @@
    "importance": "low"
   },
   {
+   "id": "f25d5738fc41",
+   "title": "Steelers Week 17 playoff picture: Odds, remaining schedule, AFC North standings - USA Today",
+   "summary": "Steelers Week 17 playoff picture: Odds, remaining schedule, AFC North standings &nbsp;&nbsp; USA Today",
+   "source": "USA Today",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQR2Q1Q2xiQUVhZFBndXVNcU1sNjFMdUV4YUluMXZpbmJ2aWllelFoWXdhb255eGxuaS1HNzFGYlk2TWRPQUFGUTJ1NFFtczJGWHVOSFZvNmxQSnFqLUpIYTFEdnpaaUdXWVZYQjhwLUhab25KQ2RJbC1vZ2tLYkVQNHNjNldNdERtYnZLcmFDNTZwdkFMRWVZcno5Qm83c0stOUV6Y2hob1Rja2lMSEpUWC1RRk45dUtIeFZjV05CWVV5V2J2WHRTWHVGMFdQNC1rSlZpWTVMOVNxb0dj?oc=5",
+   "time": "2027-01-01T04:54:00+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
    "id": "161ef2eadd8a",
    "title": "Bengals Win AFC North, Steelers Lose Out on First-Round Home Game - Steelers Now",
    "summary": "Bengals Win AFC North, Steelers Lose Out on First-Round Home Game &nbsp;&nbsp; Steelers Now",
@@ -2167,39 +2198,6 @@
    "source": "WCHS",
    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOTWg3aWpPOXp3aGVLZFBfbUY2NkRDd0pwWWRscHdxcHRRRFlqd1hxdVl5UDYyc2ZtRUI3bV9VTmFLV2h5UHk5ZUQxOTFWTXdQX241aWdGdXhHNXBFNEZ5MGVvSllYV21rMC1ZSnZobzFQc2t2QXQ3QXRFd2lzTkFKZE5aNjZhX084NWJtbkw0WnY5cTJ2TldVUTE1WUZHUQ?oc=5",
    "time": "2027-01-01T02:35:33+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f23a638bcf04",
-   "title": "Depot After Dark: Polamalu At Vegas Bowl, Steelers' Pro Bowl Jerseys, NHL Team Pokes Fun At Steelers - Steelers Depot",
-   "summary": "Depot After Dark: Polamalu At Vegas Bowl, Steelers' Pro Bowl Jerseys, NHL Team Pokes Fun At Steelers &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQSFIxalNqYl96YlYyenJlWWF4YkxYSE9zbktscTZTSFZYZE5ZSmFWX2RYNEpScDQ4WU1HcGs5RWRpcFQ0VFYtOXlTS0k3YjRoZy1SaThnbkc0bnZrb2t5dFh4TTNXekNvcmtxLUZLZ3gwV3g3M09IdUplcU9wVnB3Uk8tbWJMMWhHWXF4ZVI2dmRsNUFFcFg3dXFkbHFrMV9Za29rTFMwdGxFMGQ5S2RGTmdEWUNUdmdsVkNnek9WVl9iWER1TmF1YzJEdw?oc=5",
-   "time": "2027-01-01T02:04:59+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "461745ce2547",
-   "title": "New QB target emerges for Steelers following Vikings release | See link below \u2b07\ufe0f \ud83d\udcf8 Vincent Carchietta - Facebook",
-   "summary": "New QB target emerges for Steelers following Vikings release | See link below \u2b07\ufe0f \ud83d\udcf8 Vincent Carchietta &nbsp;&nbsp; Facebook",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNT1pramdwRTZKNWh6d3k3bzd4RVVkeDNna0FSOTJ1TUV6RV9kLURxM3c2S1laOW9XbE1nbUVQVW5ISGpyalI5Ykk2OUljZU5MelRMbk5BeFJvMktKSDJjZHFhekstUWVXTHNkV3dMNGx2d1UyQnlIVFNpMlphZ2F4NGRkMFdqVU1XNDhZMkJHb01fNF9UdUF3dDhrVGxJU1dzM053XzRyZ1Z4OTlXdHFBTVdXbHVMUTlDNzVFeWNxYnlIR3FjcjloTlk0SXZMMXRMdXVXVV9CUDZfLTFBdTdIMG1WellSUQ?oc=5",
-   "time": "2027-01-01T02:00:16+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "825ae48c2cae",
-   "title": "Chris Long says Aaron Rodgers looks \u2018dumb\u2019 for his Pittsburgh Steelers decision - Yardbarker",
-   "summary": "Chris Long says Aaron Rodgers looks \u2018dumb\u2019 for his Pittsburgh Steelers decision &nbsp;&nbsp; Yardbarker",
-   "source": "Yardbarker",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZS1QdXBHQzBHRTlSS05XRERuZnppY2M3cGIxRUJjSmdWSTlYNng4SkcycEY2LXdvQldINVBNOV9DbkhDdmh1ZUtGS3FMRTJnV3RrRWoydjljaDR1X2lkSEU1MUJOTV9CVlUyRzlXMnhBRFR5UTdTYlBkMEFNM1QwNkthYVd2LVRJQzRkWEJxLXNUb2hISFZEbFE2czVVaGFyTnBISmpNM1Q1NHdQOGY2TEdJcGt2Z0FLbVljajVkYUcwQVd6aEtFRXZIck1CS1hh?oc=5",
-   "time": "2027-01-01T01:33:24+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
