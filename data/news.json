@@ -1,9 +1,42 @@
 {
- "updated": "2027-01-02T02:49:37.801051+00:00",
+ "updated": "2027-01-02T03:49:18.107489+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "e506781c6d45",
+   "title": "2026 sports stories of the year: BG wins another state title; major changes with PSU, Steelers - Altoona Mirror",
+   "summary": "2026 sports stories of the year: BG wins another state title; major changes with PSU, Steelers &nbsp;&nbsp; Altoona Mirror",
+   "source": "Altoona Mirror",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeXdENlNfNmZWRmVBUDBpaS1EOTJ2NDVGRnZkUFJzVlAwVWtHUWZndjctRjItWU9iYmJTZGpnZVdNMUpwdXh4R3J2SFZRamsyWEJNak9MamRkOFYyWDFLYTMxMDg3RDhBNjVaaHBfeTg1SmxXZUdscjljYkdDQTBTSWJFSFBlSWlDcHdrd0NVeVRFczdjc2l4dEhYeWdhN25nU05kdnF3YjlaazJiQm5YOExYUElaVGNGd2RQQmsycWFwYmpGYlVJckZ4LTZHc1BZczNpOVNST29QWHRFWFNlVVc4MUM?oc=5",
+   "time": "2027-01-02T03:45:18+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1dd905efc247",
+   "title": "How Did Penn State Pressures Prepare Drew Allar? | Steelers Practice Report - Steelers Now",
+   "summary": "How Did Penn State Pressures Prepare Drew Allar? | Steelers Practice Report &nbsp;&nbsp; Steelers Now",
+   "source": "Steelers Now",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0zRE1SMU5SRVI3Zi0wSnowSVlPbm05QlFnVG1CZVcyUFlRN1VTQnZFQzFmLTBpQ0VhNWxWZzhYSWtKNUJmMWVMMTBlN1JhR05OOHg2SmxR?oc=5",
+   "time": "2027-01-02T03:34:26+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "c66cc7cc2d77",
+   "title": "Steelers Friday injury report: Major boost for Drew Allar | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
+   "summary": "Steelers Friday injury report: Major boost for Drew Allar | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPeHZfTF9ZR0R5RkFWSWNxMzV4TDdjY3IwMGsxbi10TUU4dTgyd2xrWk9BT1ltemo4TVhxbU9wMVcycjc1MUJzTHBtZEJXa2IxRVZFaV9xRXl3NTUtZjUtSkRNTVRJdEJwLURkQmpteDV5OU0zZjBsUUhwYXJ1N1lnUUc5RGhNUlJYZXQ5SEpKaW5udE9jS1Z2X2x0SDJUcEFqTUoyaHJEaVRJSWdFam9mNTQ4Ml9jcjl6SmxJbWtUQ1RYeDNXRTh2SWRSY3R1ZU5qMk5vMFJmbHAyVkwyd2VydWdPWTQ?oc=5",
+   "time": "2027-01-02T03:00:07+00:00",
+   "cat": "Injuries",
+   "verification": "Reported",
+   "importance": "med"
+  },
   {
    "id": "ed2854731e0a",
    "title": "Steelers could see coaching changes after all - Yahoo Sports",
@@ -166,6 +199,17 @@
    "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMTdUeC1vdG5WWjBOVEpCSVpxSmNtT09jaHNwR1BueGQxSXE1bDFHSkdKSmFmZm1LWnNhTW9tM1Foang4MDVMbjlTRWNsNTZlWUFXM3Jzekpqa2x4ci1YNjFpYjA5VDJmeVVZUVdReTJDR1FtN1FxNjc5Y2JuaXltdUN1YXRNcWlBcWdJbzEzYmxGM0dUeWtzUTBSUDg5ZDZURXZSbDYwbVVrZkxOcnFmU2pUeHZFazQy?oc=5",
    "time": "2027-01-01T23:35:29+00:00",
    "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "1b8f14edf840",
+   "title": "Steelers Bring In Another Quarterback, More Receivers For Tryout - Steelers Depot",
+   "summary": "Steelers Bring In Another Quarterback, More Receivers For Tryout &nbsp;&nbsp; Steelers Depot",
+   "source": "Steelers Depot",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNWWl3RFBWOGgzXzFXaFhialdBRzVINmlHWHBoSzI2TDRiaGJldjM5RDNUTlZ3S2g3aEd4UE9wZXdmbmJlMVZiSm04Q1YtRjBHMEtMRGVyXzAzd1YtRFlNalZiU2tMR3hiRXNrNlp4NnFGbVZjenl3dFExX1dVaW5Xc01JRW95NHMxUzZ5LVQ5SndJSzRCQWZJX09VS1hxUGVC?oc=5",
+   "time": "2027-01-01T23:35:00+00:00",
+   "cat": "Players",
    "verification": "Reported",
    "importance": "low"
   },
@@ -696,6 +740,17 @@
    "cat": "Injuries",
    "verification": "Reported",
    "importance": "med"
+  },
+  {
+   "id": "cfbf00750c71",
+   "title": "Steelers Get Star TE Back, Could Get Mason McCormick Too - Yahoo Sports",
+   "summary": "Steelers Get Star TE Back, Could Get Mason McCormick Too &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk42bVdpT21lVERsYXhncEVETDdDeWgtbTJLNmpITnpwWVhFYVhsNkN0MldrRW9TSzhBN0g3V0hadHVWU09Tbl9NVm5Obnp0TnRMN3l1QUVtcW1iT21JOVBaYzdVU1dzRXplTkNTUVZncVprck5jUzc5TzFvOFVzNzdINmh5eHc?oc=5",
+   "time": "2027-01-01T19:07:51+00:00",
+   "cat": "NFL News",
+   "verification": "Rumor",
+   "importance": "low"
   },
   {
    "id": "941a6dec852f",
@@ -2148,61 +2203,6 @@
    "cat": "Transactions",
    "verification": "Reported",
    "importance": "high"
-  },
-  {
-   "id": "bdd44257c667",
-   "title": "Titans Defense Scouting Report: Can Pittsburgh Finally Take Advantage? - Steelers Depot",
-   "summary": "Titans Defense Scouting Report: Can Pittsburgh Finally Take Advantage? &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWDVBd1FObjF6VURiR2JJdC1jb1VwRy1YMFIzQ00wZ0dhcGlPWG91NGgtanE3VEtiY1JxRnFicTNBdHd6Vk1vNmxEV2dyQWdCX3JlQWJKZzBIb0lIa095a2RQWUJES3NIZXlvTWdDbDhrSV9vdTBwR3BFb3IyZWwzSVpaV0x2S0dhQ2NjaDNoeTdINnhKNTY0TXNsQk9kS0N5NThvQ21n?oc=5",
-   "time": "2026-12-31T23:43:45+00:00",
-   "cat": "Game Day",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "98592bdd0ff9",
-   "title": "'Wouldn't Make Sense': Richard Sherman Would Be 'Really Shocked' If Steelers Lose To Titans - Steelers Depot",
-   "summary": "'Wouldn't Make Sense': Richard Sherman Would Be 'Really Shocked' If Steelers Lose To Titans &nbsp;&nbsp; Steelers Depot",
-   "source": "Steelers Depot",
-   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNd1FDdktJMnd6Y3dTUm5oMU5KSXJuWG1Wem13bVA3aGgyajBRWGNlT2NfaF9PYTJxdEVERnE2amhOX29oNHJsU2lvc25YeGc2cGlNSkVTQlExZk9jNVUyX1Azdkd2RFQxQ2pvMWJIY0M4TWJxdEJteXczT1I4Yk1GZzZHcFh4dVRyZF8ya1NEd1lfU1FIWG51dkkxSFNIX0tVMF9VMDdnX2E4ZVNYR3E4b2V5ZUdVLWowQ1dKUQ?oc=5",
-   "time": "2026-12-31T23:35:19+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "b4b83fc694f0",
-   "title": "\u2018Not going to sit here and sulk about it\u2019: Steelers\u2019 Will Howard focuses on being a good teammate after benching - TribLIVE.com",
-   "summary": "\u2018Not going to sit here and sulk about it\u2019: Steelers\u2019 Will Howard focuses on being a good teammate after benching &nbsp;&nbsp; TribLIVE.com",
-   "source": "TribLIVE.com",
-   "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQQUlReGtOaVkzbUpycm1HZnlOa3ZuX2FVRVl4c2oxdEkyX3Z6Ukl4UFNRRGhabV9LVzJjZGdnWXhtRFByT0l6V3B2NkY3b0ZiajdfNXJXdXpmMjE0WUx6WkZaWjVJdEthTVRDSmFmX0VQa2w2dm1XQ2gzTHFUS1NxRk9BaFJzaGJ1bUZTVEpZV294QkFIRzVoOHlaaVhIbHhkUDJvSWhiLXJWU0tvdlJyOFBqUTBrY0JDdTZIV3ZlUGI2aFA4SWp2a0g0VVBhejhEQV9v?oc=5",
-   "time": "2026-12-31T23:17:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "566fbdb63471",
-   "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee - The Killeen Daily Herald",
-   "summary": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee &nbsp;&nbsp; The Killeen Daily Herald",
-   "source": "The Killeen Daily Herald",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSk9RTE5xeVFoX1QydnlUQkFnd0lVMnZjVzNZWWdaOXdaRXE5Q1JtNnBjQ0RvbUNCaEx5Ym85TDJQUHdaUDNLWGZrb0plWDFyMGZtOTdVZDIzVm5pOW5PUTU3RDkxUjIxV3V3c25JaVdjSXZPVzdFMzJJTlF2ZTNpZTQ5ckU0VTh6T1FNSjJ4NjE2VzNQVVRqazdWZlV4ZDg4Y2lRQ3UxYm9GOGo2YkRHWUYwSU1ib2lubGs3X3hpTThubTM1NWxSMGViajJGWmZQVWk2aVlqUmZvM2YtcWZ0NWdNb0JicGMtYWNPWVJEWjA3ZlVGYmFZ?oc=5",
-   "time": "2026-12-31T23:00:47+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "e35e983ebc3a",
-   "title": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee - Herald Bulletin",
-   "summary": "Steelers' playoff hopes rest on rookie QB Drew Allar starting with trip to Tennessee &nbsp;&nbsp; Herald Bulletin",
-   "source": "Herald Bulletin",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPaWFQWV84clpvUXFYYm9sRkdCSHE4eGlldXlSbS1UVU9naXQ2eXlUWU45NS1DRERCV2l1U0Z4Z0NkQU1WRFc3OU0zMVN3bFRxN1VLaGpvdHFPQ2ZpMFh4Rnd5Qjh1UUxNUDVpdzZ0TTZScjdJcUVuUFRtQ194QjgyOEl2ejhXSnJwT2FZR0o5SWlVa19QZHhTclRIencwenFSTm80T1FOMmtCRU5iOVFWQ3ViZHZSYkhlUDdDdVl0S2ZfN0RkanFqUlduSmtYVEZtWmNXd0hQX253SnFhbUdVaDl5bHVtSXh6WTdwdGdRZzFNNVM2QjFHQjdGVkc3WHFzVzU5eWJkODRhVUFTVEZIaEVwYVdrdw?oc=5",
-   "time": "2026-12-31T23:00:47+00:00",
-   "cat": "Players",
-   "verification": "Reported",
-   "importance": "low"
   }
  ]
 }
