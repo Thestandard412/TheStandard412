@@ -1,9 +1,53 @@
 {
- "updated": "2027-01-02T09:40:57.459794+00:00",
+ "updated": "2027-01-02T10:38:43.155434+00:00",
  "errors": [
   "ESPN NFL: no element found: line 1, column 0"
  ],
  "items": [
+  {
+   "id": "2f337ce9dc02",
+   "title": "Steelers set to make NFL history in Week 17 vs. Titans - Yahoo Sports",
+   "summary": "Steelers set to make NFL history in Week 17 vs. Titans &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNelJVMHlwMG9iZnlnQ1paTkRmWkhsNjFONS1NMTlOTEJqSWZyOEpORkxhVC1vT2g3amluN3NydnFQQjY2Q19wMzJaajF0UGtXb1AtOG1kazg3V2FRLWZCQVFSWVVXaF9WQXJtbGQzbjY3NW1tMmI2Yl9pVFp4TjFMX0ZzQ1hBeGtrR2c?oc=5",
+   "time": "2027-01-02T10:05:13+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "f1ab6856bed4",
+   "title": "Titans vs. Steelers: 6 keys to victory in Week 17 - Yahoo Sports",
+   "summary": "Titans vs. Steelers: 6 keys to victory in Week 17 &nbsp;&nbsp; Yahoo Sports",
+   "source": "Yahoo Sports",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZzFIVWpaLW1jdGwtamZJWWVGMk5GNDZrNkpqcUVvTVJLSkIxN0ZXMUkteFpCbUE5ZGp1UzFqN0NxVGp5a3ItaTdzZkV5em9WNDlfdVRuQUlLU0pPdGZtLXlUNVFnd0FHSER4MlZuazAwS2pYYU9KUzFkTlpNWk82WENYWkY?oc=5",
+   "time": "2027-01-02T10:04:28+00:00",
+   "cat": "Game Day",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "21c9c2be6f56",
+   "title": "Payton Wilson, Patrick Queen are Steelers' best ILB duo in years | See link below \u2b07\ufe0f \ud83d\udcf8 Charles LeClaire, IMAGN IMAGES via Reuters Connect - Facebook",
+   "summary": "Payton Wilson, Patrick Queen are Steelers' best ILB duo in years | See link below \u2b07\ufe0f \ud83d\udcf8 Charles LeClaire, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
+   "source": "Facebook",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSmpmbFp1Q0liZS1iLVVUX0VVeXJNM1NCWEVrd2hMejZ3VG9KM0RmZXlSSFVjdFZrd2pnd0FURHFtT2FXcDN6dy1EWk1tc2FFOFBJWjFpeXotOFNibkhTbHdDbnk5SFBCeHo1M1FQS0F5TGhyNm5wUmx0M0gyS2tEeWU5WThxNGZRWFJBR25HdWtaZU9YMDdTOVJpRm16a2dsVDdNbTN1dkNwRXpLM0h3V3FYT1lvZ1o1MnlNWVdjWm1pc3NvZEdIVTRlZXNtM2VyTFN6V2w5eUlfZw?oc=5",
+   "time": "2027-01-02T10:00:10+00:00",
+   "cat": "Players",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "39e5c4700d51",
+   "title": "\u2018It\u2019s over\u2019 \u2013 Steelers fans react as \u2018Fire McCarthy\u2019 chants break out during Penguins game - HITC",
+   "summary": "\u2018It\u2019s over\u2019 \u2013 Steelers fans react as \u2018Fire McCarthy\u2019 chants break out during Penguins game &nbsp;&nbsp; HITC",
+   "source": "HITC",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQU09pNHVRMU9ZRHFVOFRmLWhLSmhhUENYdWZlZC1YM0I2TWhaSE1oam12VlFGVkJaOURFQmg0cFo5ME9zUk5rS016ZlZ2ZzB4djBIY2R4SFZyMVJzLUFVelVkcjRRY0p1QVVjNm9qb0JvUWJiZEJlZDJfVUM4SVV3elkxd3JsbE9MNExUaFZEUl91RDZ3djNmQ1dfTllraHhybjZ5YTB5Rlc?oc=5",
+   "time": "2027-01-02T09:20:00+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
   {
    "id": "9ca2036bc9d2",
    "title": "Week 17 Injury Report | Titans vs Steelers - Tennessee Titans",
@@ -209,6 +253,17 @@
    "source": "Facebook",
    "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYU9zajN1ZHZMT1FhNVVtN1UyamMyUzRuc3JxNkFnZENNWXNuNjE1TU5DV2VxVVRmY1pGb0FEdGJ6anhlMUZIRmptd3NGSG10cHNINlc3bW9fSHBGMms0MGJxM3ZHQ2VqR0o3OEtlMDBUOW5RaWlEMHNBSnpQaGt3QWFLMVRyY2pEek9oZTRVQi16SkhEMmtBY09wOWktc3RqTmpMZFJNbVJGZnNqb1VFS3g0bndJOUZFQVg2Ymh4U3ZHZks1b09KcmFFWE5YNi1jZGJST3NCOVdjRjA?oc=5",
    "time": "2027-01-02T02:00:11+00:00",
+   "cat": "NFL News",
+   "verification": "Reported",
+   "importance": "low"
+  },
+  {
+   "id": "a6047c4bae5e",
+   "title": "Steelers 6-6 Bears (Dec 13, 1992) Video Highlights - ESPN",
+   "summary": "Steelers 6-6 Bears (Dec 13, 1992) Video Highlights &nbsp;&nbsp; ESPN",
+   "source": "ESPN",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDS3JDajhwR3VORnVfUDJhczR6RFphc3hKTlRLR19hTUxodmVOV0NPbmZJN3VoQ1lWeTZ6ZmppOG51cktJY2dfSjJuLVRDblhrbE1TSjhXdDUtZFk?oc=5",
+   "time": "2027-01-02T01:44:09+00:00",
    "cat": "NFL News",
    "verification": "Reported",
    "importance": "low"
@@ -2146,61 +2201,6 @@
    "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOSkFFd0t3RUtwZU9xQ2oxdDg2Nkd3Ni1wTDd2NDByTXphXzlMN0NZSi1TV3FLMGNRTHF2cWNKeUJOZmZQZE5RZEZvcFhhY3o0VkhwajNubW1OWUswWW1mQ25wbmt2TEFsRmhiWjRMc1JCWG9ZNGlxSjZFemRnSDlsd0prY3VObHJtdU9FRjhReTU5M0xFVTllcFV3OWFoWFBtNVRIOTg5dnRIcjhxakN6MUdwZ29PaEQwekxJbTk5Zjg5RFhfNGNmYlFOUE8tQ3hJR2diRWZiMHQ?oc=5",
    "time": "2027-01-01T04:44:00+00:00",
    "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "8ee5f6685458",
-   "title": "Were the Steelers eliminated from the AFC North race on Thursday night? - Yahoo Sports",
-   "summary": "Were the Steelers eliminated from the AFC North race on Thursday night? &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNVp4bDdwbmJ6VW1Wa1hVQzEwbHI4ZVZnQU1vSFJlS2xNaGpTWUNLNjI4aXVGX0llVDJnQTQwLVhmX0hsNHk1Z3IzRlNFSEl0Q3dlb1pJZll4YzhrSGRZbUh0U3M2Vm5Cenp6aXBtM2tteVpnbExVMlN1N3Z3NDB6WkI0LWdtZDBpODRjVWUydUU?oc=5",
-   "time": "2027-01-01T04:44:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "f0f29f44537e",
-   "title": "Pittsburgh Steelers 2026 NFL Playoff Simulator - The Athletic - The New York Times",
-   "summary": "Pittsburgh Steelers 2026 NFL Playoff Simulator - The Athletic &nbsp;&nbsp; The New York Times",
-   "source": "The New York Times",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZUtLTFItOWg5azJGcS1fTF9sQ2N1RlNaZ1VuOVdLZTBQTnZFMWdxVnlIUS1Na3c0R205c1hLQ0JzejRTRmJ2a2F3ZU5tM1N1ejh2NnAxMjhhdlFXdENMcW1uV1V3eFRublo1WFl2cVBQOHdMOHVUNjl0NVBDUVZDQ0NmUlZudkRKVTROOFQ4WjVUWm1GdTZHU0g0X3FRby1EX2twZ0x2WGlWdmgtc1NQX0lhRmM5LU1hZE44?oc=5",
-   "time": "2027-01-01T04:42:25+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "de61280b4a9a",
-   "title": "Drew Allar could join Ben Roethlisberger in exclusive Steelers club | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect - Facebook",
-   "summary": "Drew Allar could join Ben Roethlisberger in exclusive Steelers club | See link below \u2b07\ufe0f \ud83d\udcf8 Barry Reeger, IMAGN IMAGES via Reuters Connect &nbsp;&nbsp; Facebook",
-   "source": "Facebook",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNc0QxdDlDVFgwaUt4NzktbUlzQUMzSVREVWZ2T2N1RkZuaEJJZlZxcWx6aVN2SFh1bzlCcXQ1S2NVOVB4Qi1TeDNDNGp0RVdHMGdUUm1WVDFXWXprLUg5Zk9heDVmUHBid05vMTVXbXliODhfcDQtQS1ycFdBcDJVX0tORVB6bWlPLWRvMHpvQmJpYnJvME1oc0NlY3FjSGZmV1VOT0UyRW5KXzdrNmJlcFFpblhWQl9OT2FmQWI2SkRBSVVQVExSM3pySFpKNWVNQVRkaUlGbHBOQQ?oc=5",
-   "time": "2027-01-01T04:30:08+00:00",
-   "cat": "NFL News",
-   "verification": "Rumor",
-   "importance": "low"
-  },
-  {
-   "id": "451e9004811a",
-   "title": "Steelers news: DK Metcalf gets 100% real on Will Howard's apology after QB's disastrous start - ClutchPoints",
-   "summary": "Steelers news: DK Metcalf gets 100% real on Will Howard's apology after QB's disastrous start &nbsp;&nbsp; ClutchPoints",
-   "source": "ClutchPoints",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNRnhCMThWdlhDbVNBY1VUcTZ5d1FqNndYRnFMNDdtUHhBczRSWExfN3R2cU4tTWxkUDRnQ0o3bWwtVGc2TXFhdllTSlNGWUtGc0FKRmc0cXc2OVhRQ2IzSFVyVEZ4ZDVGSXBvcHctYTRxR2FMWDgxdEFWRUpYUURJQlIyamJ4clVFSHVUeGhIb2pNVnFMVnl6VU1qemxiTnRfcmRaOER6TnM2QnJ5anhtQkp3c3FVOUxSZklCZEI4OHRFQQ?oc=5",
-   "time": "2027-01-01T04:30:00+00:00",
-   "cat": "NFL News",
-   "verification": "Reported",
-   "importance": "low"
-  },
-  {
-   "id": "3cf89983b5e8",
-   "title": "Steelers see 10 players limited in Thursday's Week 17 practice - Yahoo Sports",
-   "summary": "Steelers see 10 players limited in Thursday's Week 17 practice &nbsp;&nbsp; Yahoo Sports",
-   "source": "Yahoo Sports",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOWtBR3BfVDdDemJSdWt4VVNUQTV5WDByekZXRDVrcnVYWjYzcFpIZTRFZkduYlF5bGZRM201b0twUFlVOEVYM1JRQi00MG5TR2NCWlU0U3NaUUlJb2tmU1hlTS1HUHVJSERzencwcUV3OTh5THJjVVVVS0o5bl9kN08tQzhpQzNRY2Z3Tg?oc=5",
-   "time": "2027-01-01T04:22:56+00:00",
-   "cat": "Game Day",
    "verification": "Reported",
    "importance": "low"
   }
